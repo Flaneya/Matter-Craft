@@ -13,14 +13,6 @@
     "curseForgeHash": 2809995661,
     "modrinthHash": "453e2c12f8726d1af243988a1a571e44574e93fb"
   },
-  "!cleanroom-relauncher-0.5.0.jar": {
-    "jarName": "!cleanroom-relauncher-0.5.0.jar",
-    "modId": "cleanroom-relauncher",
-    "name": "Cleanroom Relauncher",
-    "version": "0.5.0",
-    "curseForgeHash": 2029300353,
-    "modrinthHash": "0d26adc98350d3caea8bddfcf46764737e3e747d"
-  },
   "!configanytime-3.0.jar": {
     "jarName": "!configanytime-3.0.jar",
     "modId": "configanytime",

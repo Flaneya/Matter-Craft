@@ -1,18 +1,42 @@
 # Matter-Craft
 
+> **⚠️ ВНИМАНИЕ: Это старая сборка.** Загружена в репозиторий как резервная копия, так как не должна была лежать на облаке. Обновления этой версии, скорее всего, **не будет**. Используйте на свой риск.
+
 Modpack based on HBM for Minecraft 1.12.2.
 
-## Import into Prism Launcher
+## Импорт в Prism Launcher
 
-### GitHub Release (recommended)
+### GitHub Release (рекомендуется)
 
-1. Open **Releases** and download `Matter Craft 1.0.9 MMC.zip`.
-2. In Prism Launcher choose **Add Instance → Import** and select that ZIP.
+1. Откройте **Releases** и скачайте `MMC-Matter-Craft-v1.0.9.zip`.
+2. В Prism Launcher выберите **Add Instance → Import** и укажите этот ZIP.
 
-This is a native MultiMC/Prism instance archive. It includes the mod files, including HBM Nuclear Tech Community Edition, and imports with the pack icon and instance name `Matter Craft v1.0.9`.
+Архив — нативный MultiMC/Prism instance. Включает все моды, включая HBM Nuclear Tech Community Edition, импортируется с иконкой сборки и названием `Matter Craft v1.0.9`.
 
-### CurseForge download variant
+### Порядок ресурспаков
 
-To have Prism download HBM Nuclear Tech Community Edition from CurseForge instead, open the repository's **Actions** tab, download the `Matter-Craft-1.0.9-Prism` artifact from the latest successful **Build Prism import archive** run, extract the artifact ZIP, then import the enclosed `Matter Craft 1.0.9 - Prism.zip`. GitHub retains this artifact for 30 days.
+Ресурспаки включены в сборку. Чтобы они работали корректно, установите их в Prism Launcher в следующем порядке (сверху вниз = приоритет):
 
-Do not use **Code → Download ZIP** for Prism import; GitHub's source archive is not itself an importable modpack.
+1. **Matter Craft v1.0.2.zip** — основной пак сборки (высший приоритет)
+2. **ModernityExtra-v1.1.2.zip** — дополнения Modernity
+3. **Modernity-f3-3.10.2.zip** — базовый Modernity
+4. **ModernityAdjunct-f3-1.6.zip** — adjunct для Modernity
+5. **Modded_Legendary_Tooltips_1.0.zip** — легендарные тултипы
+6. **BloomTech-1.2.0.zip** — BloomTech (низший приоритет)
+
+В `options.txt` порядок уже задан правильно.
+
+### Язык по умолчанию
+
+Русский язык (`ru_ru`) включён в настройках по умолчанию. При первом запуске Prism Launcher должен использовать русскую локализацию автоматически.
+
+## Что сделано в следующем релизе
+
+- Удалён мод `!cleanroom-relauncher-0.5.0.jar` и все его упоминания из конфигов
+- Исправлен порядок ресурспаков — основной пак сборки теперь имеет высший приоритет
+- Русский язык (`ru_ru`) включён по умолчанию
+- Иконка и название инстанса `Matter Craft v1.0.9` вшиты в архив импорта
+
+---
+
+**Не используйте Code → Download ZIP для импорта** — исходный архив GitHub не является импортируемым модпаком.
