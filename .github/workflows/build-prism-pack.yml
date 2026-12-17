@@ -1,0 +1,30 @@
+name: Build Prism import archive
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Check out pack
+        uses: actions/checkout@v4
+
+      - name: Build CurseForge-compatible archive
+        shell: powershell
+        run: .\tools\build-prism-pack.ps1 -OutputPath (Join-Path $env:RUNNER_TEMP 'Matter Craft 1.0.9 - Prism.zip')
+
+      - name: Upload import archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: Matter-Craft-1.0.9-Prism
+          path: ${{ runner.temp }}/Matter Craft 1.0.9 - Prism.zip
+          if-no-files-found: error
+          retention-days: 30
+          compression-level: 0
