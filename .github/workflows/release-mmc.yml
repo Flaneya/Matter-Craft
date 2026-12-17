@@ -1,0 +1,26 @@
+name: Publish Prism MMC release
+
+on:
+  push:
+    tags:
+      - v1.0.9
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - name: Check out pack
+        uses: actions/checkout@v4
+
+      - name: Build native MMC archive
+        shell: powershell
+        run: .\tools\build-mmc-release.ps1 -OutputPath (Join-Path $env:RUNNER_TEMP 'Matter Craft 1.0.9 MMC.zip')
+
+      - name: Publish GitHub Release and upload MMC.zip
+        shell: powershell
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create '${{ github.ref_name }}' "$env:RUNNER_TEMP\Matter Craft 1.0.9 MMC.zip" --title 'Matter Craft 1.0.9' --notes 'Import this native MultiMC archive in Prism Launcher using Add Instance → Import.' --verify-tag

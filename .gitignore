@@ -9,9 +9,6 @@
 /minecraft/TombManyGraves/
 /minecraft/config/cherishedworlds/favorites.dat
 
-# Download this mod from CurseForge when importing the Prism archive
-/minecraft/mods/ntm-ce-2.5.0.2.jar
-
 # Logs and generated runtime caches
 /minecraft/*.log
 /minecraft/*.dll
