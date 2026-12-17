@@ -22,7 +22,9 @@ try {
     New-Item -ItemType Directory -Path (Join-Path $stagingRoot 'minecraft') -Force | Out-Null
     [System.IO.File]::WriteAllText((Join-Path $stagingRoot 'instance.cfg'), $instanceConfig, (New-Object -TypeName System.Text.UTF8Encoding -ArgumentList $false))
     Copy-Item -LiteralPath (Join-Path $repoRoot 'mmc-pack.json') -Destination (Join-Path $stagingRoot 'mmc-pack.json')
-    Copy-Item -LiteralPath (Join-Path $sourceRoot 'icon.png') -Destination (Join-Path $stagingRoot 'icon.png')
+    $launcherIcon = Join-Path $sourceRoot 'icons\icon_256.png'
+    Copy-Item -LiteralPath $launcherIcon -Destination (Join-Path $stagingRoot 'mattercraft.png')
+    Copy-Item -LiteralPath $launcherIcon -Destination (Join-Path $stagingRoot 'icon.png')
 
     $trackedFiles = & git -C $repoRoot ls-files -- minecraft
     if ($LASTEXITCODE -ne 0) {

@@ -18,10 +18,10 @@ jobs:
 
       - name: Build native MMC archive
         shell: powershell
-        run: .\tools\build-mmc-release.ps1 -OutputPath (Join-Path $env:RUNNER_TEMP 'Matter Craft 1.0.9 MMC.zip')
+        run: .\tools\build-mmc-release.ps1 -OutputPath (Join-Path $env:RUNNER_TEMP 'MMC-Matter-Craft-v1.0.9.zip')
 
-      - name: Publish GitHub Release and upload MMC.zip
+      - name: Replace MMC.zip on GitHub Release
         shell: powershell
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create v1.0.9 "$env:RUNNER_TEMP\Matter Craft 1.0.9 MMC.zip" --title 'Matter Craft 1.0.9' --notes 'Import this native MultiMC archive in Prism Launcher using Add Instance, then Import.' --verify-tag
+        run: gh release upload v1.0.9 "$env:RUNNER_TEMP\MMC-Matter-Craft-v1.0.9.zip" --clobber

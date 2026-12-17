@@ -44,6 +44,7 @@ $manifest = @'
 try {
     New-Item -ItemType Directory -Path $overridesRoot -Force | Out-Null
     [System.IO.File]::WriteAllText($manifestPath, $manifest, (New-Object -TypeName System.Text.UTF8Encoding -ArgumentList $false))
+    Copy-Item -LiteralPath (Join-Path $sourceRoot 'icons\icon_256.png') -Destination (Join-Path $stagingRoot 'icon.png')
 
     $trackedFiles = & git -C $repoRoot ls-files -- minecraft
     if ($LASTEXITCODE -ne 0) {
