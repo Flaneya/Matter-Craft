@@ -1,0 +1,31 @@
+{
+	x: 3.0d,
+	y: 0.0d,
+	dependencies: [
+		"f0d1e082"
+	],
+	tasks: [{
+		uid: "74bcc121",
+		type: "item",
+		items: [{
+			id: "hbm:capsule_sing_tiny",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6c618b24",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_gh336"
+		},
+		count: 3
+	}]
+}

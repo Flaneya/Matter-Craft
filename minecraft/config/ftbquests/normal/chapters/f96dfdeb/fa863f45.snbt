@@ -1,0 +1,32 @@
+{
+	x: 3.5d,
+	y: -3.0d,
+	description: "Запихнуть в &3фитогенный светильник",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"8d544542"
+	],
+	tasks: [{
+		uid: "db5af77f",
+		type: "item",
+		items: [{
+			Damage: 323s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalexpansion:augment"
+		}]
+	}],
+	rewards: [{
+		uid: "86d36f3c",
+		type: "item",
+		item: {
+			Damage: 162s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 2
+	}]
+}

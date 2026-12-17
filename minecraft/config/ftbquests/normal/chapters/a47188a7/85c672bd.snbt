@@ -1,0 +1,25 @@
+{
+	x: -2.0d,
+	y: 1.0d,
+	shape: "diamond",
+	tasks: [{
+		uid: "5c26b3aa",
+		type: "item",
+		items: [{
+			item: "hbm:cobalt_boots"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "ebc04c40",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_cobalt"
+		},
+		count: 2
+	}]
+}

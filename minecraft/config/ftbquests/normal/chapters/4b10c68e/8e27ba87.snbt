@@ -1,0 +1,29 @@
+{
+	x: -3.0d,
+	y: -1.5d,
+	description: "Работает как &3шалкер&7",
+	dependencies: [
+		"b27ede8d"
+	],
+	tasks: [{
+		uid: "59878049",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:crate_iron"
+		}]
+	}],
+	rewards: [{
+		uid: "88bdefcd",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 2
+	}]
+}

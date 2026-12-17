@@ -1,0 +1,29 @@
+{
+	x: -1.5d,
+	y: -0.5d,
+	description: "Хранит &3опыт",
+	dependencies: [
+		"325ee34f"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "82513e99",
+		type: "item",
+		items: [{
+			tag: {},
+			id: "thermalfoundation:tome_experience"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "f0d59591",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:emerald"
+		}
+	}]
+}

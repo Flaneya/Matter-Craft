@@ -1,0 +1,32 @@
+{
+	x: 0.0d,
+	y: 0.0d,
+	description: "Для &3демонтажа&7 и &3смены&7 стороны механизма",
+	text: [
+		"Моментально демонтирует механизмы мода з сохранением энергии."
+	],
+	dependencies: [
+		"a77ed13f",
+		"a940c39a"
+	],
+	hide: 1b,
+	size: 1.5d,
+	tasks: [{
+		uid: "aff5fc3f",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:wrench"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "b77d9c0f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	x: 7.5d,
+	y: -3.0d,
+	description: "Создаёт сингулярность",
+	tasks: [{
+		uid: "1eec6dcd",
+		type: "item",
+		items: [{
+			item: "hbm:grenade_black_hole"
+		}]
+	}],
+	rewards: [{
+		uid: "1e4335b7",
+		type: "item",
+		item: {
+			id: "hbm:grenade_black_hole",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

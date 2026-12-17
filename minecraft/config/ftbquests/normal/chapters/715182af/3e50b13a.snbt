@@ -1,0 +1,42 @@
+{
+	x: 4.5d,
+	y: 0.0d,
+	description: "Использует &520 RF/t&f",
+	text: [
+		"Пилит деревя."
+	],
+	dependencies: [
+		"754b7117",
+		"ef1a169e"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "a8646b28",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 5"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "f0e1a7db",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "a59cc013",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

@@ -1,0 +1,24 @@
+{
+	x: -3.0d,
+	y: -3.0d,
+	description: "Повышает шанс взлома замка до 100%",
+	tasks: [{
+		uid: "d794d4b2",
+		type: "item",
+		items: [{
+			item: "hbm:jackt"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "de720617",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_steel"
+		}
+	}]
+}

@@ -1,0 +1,28 @@
+{
+	x: -1.5d,
+	y: -3.0d,
+	description: "Нужен для спавна &3визера",
+	dependencies: [
+		"281660ac"
+	],
+	tasks: [{
+		uid: "64b78a4f",
+		type: "item",
+		title: "Песок душ",
+		items: [{
+			item: "minecraft:soul_sand"
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "824ecf91",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:soul_sand"
+		},
+		count: 2
+	}]
+}

@@ -1,0 +1,61 @@
+{
+	title: "Литий",
+	icon: "hbm:ore_gneiss_lithium",
+	x: 2.0d,
+	y: 0.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "94564cd6",
+		type: "item",
+		title: "Литиевая руда",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ore_gneiss_lithium"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreLithium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreLithium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "4c285e61",
+		type: "item",
+		title: "Куб лития",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotLithium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotLithium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "7f6afb2a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:lithium"
+		}
+	}]
+}

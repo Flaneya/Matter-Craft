@@ -1,0 +1,46 @@
+{
+	x: 4.5d,
+	y: -2.0d,
+	description: "Использует &520 RF/t&f",
+	text: [
+		"Из &5Растительность&f --> &3Биотопливо&f.",
+		"Передрабливает всякие &3Слитки&f и &3Блоки&f."
+	],
+	dependencies: [
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "4da1ba2c",
+		type: "item",
+		items: [{
+			Damage: 3s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "a3372516",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		}
+	},
+	{
+		uid: "7ae2ef47",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

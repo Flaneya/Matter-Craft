@@ -1,0 +1,29 @@
+{
+	x: 5.5d,
+	y: -1.5d,
+	description: "Нужен для &3автокрафта&f.",
+	dependencies: [
+		"00346a5a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "b088157e",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:crafting_storage_16k"
+		}]
+	}],
+	rewards: [{
+		uid: "2c7f974d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:crafting_storage_16k"
+		}
+	}]
+}

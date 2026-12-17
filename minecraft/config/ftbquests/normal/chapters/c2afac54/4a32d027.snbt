@@ -1,0 +1,74 @@
+{
+	x: 2.0d,
+	y: 1.0d,
+	description: "Ускоряет механизмы из-за &3уменьшении температуры",
+	text: [
+		"&3Вода&f - ускоряет на 20%.",
+		"&3Криотеум&f - ускоряет на 60%.",
+		"Можно использовать несколько на один &3механизм&f.",
+		"Работает на устройства мода &3Thermal Expansion&f ."
+	],
+	dependencies: [
+		"5e74dfd5",
+		"db7b154e",
+		"8d544542"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "c62e7608",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 2s,
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Facing: 3b,
+				SideCache: [B;
+					0b,
+					1b,
+					1b,
+					1b,
+					1b,
+					1b
+				]
+			},
+			id: "thermalexpansion:device"
+		}]
+	}],
+	rewards: [{
+		uid: "4bce38da",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 3
+	},
+	{
+		uid: "0e2e4f0a",
+		type: "item",
+		item: {
+			Damage: 129s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	},
+	{
+		uid: "a85c0b8e",
+		type: "item",
+		item: {
+			Damage: 128s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

@@ -1,0 +1,33 @@
+{
+	x: 6.5d,
+	y: -0.5d,
+	description: "Ловит мобов как в покемонах (Одноразовый)",
+	text: [
+		"Дополнительно можно выкачать ресурсы с моба в &3центробежном разделителе&f.",
+		"Можна использовать блоком &3Инкапсулятор существ"
+	],
+	dependencies: [
+		"277b7849"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "0c771171",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalexpansion:morb"
+		}]
+	}],
+	rewards: [{
+		uid: "c25fe6b1",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:ender_pearl"
+		}
+	}]
+}

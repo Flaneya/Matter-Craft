@@ -1,0 +1,62 @@
+{
+	title: "Красный краситель",
+	icon: "minecraft:dye 1 1",
+	x: -2.5d,
+	y: -1.0d,
+	description: "Для покраса и разделения",
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "d31979e8",
+		type: "item",
+		items: [{
+			item: "minecraft:red_flower"
+		}]
+	},
+	{
+		uid: "92d3c53e",
+		type: "item",
+		items: [{
+			item: "minecraft:red_flower 1 4"
+		}]
+	},
+	{
+		uid: "261969c8",
+		type: "item",
+		items: [{
+			item: "minecraft:double_plant 1 4"
+		}]
+	},
+	{
+		uid: "22c04a80",
+		type: "item",
+		items: [{
+			item: "minecraft:beetroot"
+		}]
+	},
+	{
+		uid: "380f3b15",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:flower_1 1 5"
+		}]
+	},
+	{
+		uid: "2fafa0eb",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:plant_1 1 10"
+		}]
+	},
+	{
+		uid: "b76169a8",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:flower_0 1 11"
+		}]
+	}],
+	rewards: [{
+		uid: "ac2a38ec",
+		type: "item",
+		item: "minecraft:dye 1 1"
+	}]
+}

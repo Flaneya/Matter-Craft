@@ -1,0 +1,24 @@
+{
+	x: -1.5d,
+	y: 7.0d,
+	dependencies: [
+		"70df330f"
+	],
+	tasks: [{
+		uid: "c560118e",
+		type: "item",
+		items: [{
+			item: "hbm:machine_bat9000"
+		}]
+	}],
+	rewards: [{
+		uid: "b67c89a6",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:machine_bat9000"
+		}
+	}]
+}

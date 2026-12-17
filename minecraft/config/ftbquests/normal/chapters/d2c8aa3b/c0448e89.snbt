@@ -1,0 +1,43 @@
+{
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "mekanism:ingot"
+	},
+	x: 1.5d,
+	y: 3.0d,
+	description: "В &3Металлургическом наполнителе&f --> &5Алмаз&f + &5Обсидиановая пыль&f.",
+	text: [
+		"В &3Осмиевом компресоре&f --> &5Пыль очищеного обсидиана&f + &5Осмий&f."
+	],
+	tasks: [{
+		uid: "a301e503",
+		type: "item",
+		title: "Любой &3обсидиановый слиток&f",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotRefinedObsidian"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotRefinedObsidian"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "28e3b48b",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

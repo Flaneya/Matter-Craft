@@ -1,0 +1,34 @@
+{
+	x: -2.5d,
+	y: -0.5d,
+	description: "Нужен для крафта &3расширений",
+	text: [
+		"И для крафта &3энергетической ячейки&f."
+	],
+	dependencies: [
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "f112b927",
+		type: "item",
+		items: [{
+			Damage: 515s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}]
+	}],
+	rewards: [{
+		uid: "34894cb6",
+		type: "item",
+		item: {
+			Damage: 161s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

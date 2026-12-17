@@ -1,0 +1,53 @@
+{
+	x: 0.5d,
+	y: 4.0d,
+	description: "&3Ядро&f телепорта.",
+	dependencies: [
+		"d6a56422"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "5518db76",
+		type: "item",
+		items: [{
+			Damage: 11s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "e489d8c2",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:dye"
+		}
+	},
+	{
+		uid: "0e3620a4",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	},
+	{
+		uid: "c751dbd6",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		}
+	}]
+}

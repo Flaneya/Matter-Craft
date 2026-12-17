@@ -1,0 +1,18 @@
+{
+	x: 3.0d,
+	y: 1.0d,
+	tasks: [{
+		uid: "79820f07",
+		type: "item",
+		items: [{
+			item: "mattercraft:precipice"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "58ec8837",
+		type: "item",
+		item: "minecraft:iron_ore"
+	}]
+}

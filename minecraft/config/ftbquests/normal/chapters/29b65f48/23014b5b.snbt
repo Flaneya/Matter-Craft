@@ -1,0 +1,23 @@
+{
+	x: 9.0d,
+	y: -5.0d,
+	description: "Создаёт облачный осадок",
+	tasks: [{
+		uid: "ff545b14",
+		type: "item",
+		items: [{
+			item: "hbm:grenade_cloud"
+		}]
+	}],
+	rewards: [{
+		uid: "70193b8b",
+		type: "item",
+		item: {
+			id: "hbm:grenade_cloud",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

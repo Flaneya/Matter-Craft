@@ -1,0 +1,38 @@
+{
+	x: 1.0d,
+	y: 2.5d,
+	description: "Для хранения энергии.",
+	dependencies: [
+		"3566351a",
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "059abe00",
+		type: "item",
+		items: [{
+			item: "thermalexpansion:frame 1 128"
+		}]
+	}],
+	rewards: [{
+		uid: "fe1fa16b",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "dbdbd5a4",
+		type: "item",
+		item: {
+			Damage: 131s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

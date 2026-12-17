@@ -1,0 +1,32 @@
+{
+	x: 3.0d,
+	y: -5.0d,
+	description: "Строительный блок",
+	text: [
+		"Можно тоже вернуть в глину",
+		"В основном декор +некоторые крафты"
+	],
+	dependencies: [
+		"db28cf9c"
+	],
+	tasks: [{
+		uid: "8493bcba",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:brick_block"
+		}]
+	}],
+	rewards: [{
+		uid: "19e7ece7",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:brick_block"
+		}
+	}]
+}

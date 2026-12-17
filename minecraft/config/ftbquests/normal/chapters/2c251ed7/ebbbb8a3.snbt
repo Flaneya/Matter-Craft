@@ -1,0 +1,33 @@
+{
+	title: "Начало",
+	x: -2.5d,
+	y: -2.5d,
+	description: "Мы не знаем как тут оказались но ясно одно нам нужно объединить усилия для выживания!",
+	size: 1.5d,
+	tasks: [{
+		uid: "5d77ab61",
+		type: "dimension",
+		dim: 0
+	}],
+	rewards: [{
+		uid: "e11ae926",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:sapling"
+		}
+	},
+	{
+		uid: "1b5480b5",
+		type: "item",
+		auto: "enabled",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone_torch"
+		}
+	}]
+}

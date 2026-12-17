@@ -1,0 +1,43 @@
+{
+	icon: {
+		Damage: 8s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "thermalfoundation:ore"
+	},
+	x: 3.5d,
+	y: 0.5d,
+	description: "Сплавы: &3Нету&f.",
+	hide: 1b,
+	tasks: [{
+		uid: "797a4a67",
+		type: "item",
+		title: "Любой &3мифрил&f",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotMithril"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotMithril"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "ae58cc75",
+		type: "item",
+		item: {
+			Damage: 136s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

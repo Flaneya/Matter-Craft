@@ -1,0 +1,16 @@
+filename = 'randomtweaks-1.12.2-2.8.3.1.jar'
+name = 'RandomTweaks'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12', '1.12.1', '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'e5d2502bf33a670b17908e9f6b650fd0daa07cb5'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 3204340
+project-id = 258205

@@ -1,0 +1,23 @@
+{
+	x: 7.5d,
+	y: -2.0d,
+	description: "Визуально дёргает блоки, больше 2 могут ломать блоки",
+	tasks: [{
+		uid: "72b1d0f5",
+		type: "item",
+		items: [{
+			item: "hbm:grenade_pulse"
+		}]
+	}],
+	rewards: [{
+		uid: "70070987",
+		type: "item",
+		item: {
+			id: "hbm:grenade_pulse",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

@@ -1,0 +1,28 @@
+{
+	x: -1.0d,
+	y: 2.0d,
+	description: "Есть режимы:",
+	text: [
+		"Майнер - вскапывает жилы",
+		"Шёлковое касание - добывает то что обычным не выпадает"
+	],
+	tasks: [{
+		uid: "eca4762b",
+		type: "item",
+		items: [{
+			item: "hbm:alloy_pickaxe"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "624377a7",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_advanced_alloy"
+		}
+	}]
+}

@@ -1,0 +1,26 @@
+{
+	x: -1.5d,
+	y: 1.5d,
+	description: "Усиливает спавн зомби.",
+	dependencies: [
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "b34f130f",
+		type: "item",
+		items: [{
+			item: "cyberware:beacon"
+		}]
+	}],
+	rewards: [{
+		uid: "8550d775",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

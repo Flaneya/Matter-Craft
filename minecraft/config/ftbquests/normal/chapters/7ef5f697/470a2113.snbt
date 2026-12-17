@@ -1,0 +1,24 @@
+{
+	x: 0.5d,
+	y: -0.5d,
+	hide_dependency_lines: 1b,
+	tasks: [{
+		uid: "345ac47b",
+		type: "item",
+		items: [{
+			item: "hbm:cobalt_pickaxe"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "fe087ca0",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_cobalt"
+		}
+	}]
+}

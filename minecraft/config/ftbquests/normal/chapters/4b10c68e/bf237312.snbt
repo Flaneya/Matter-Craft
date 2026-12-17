@@ -1,0 +1,30 @@
+{
+	title: "Наковальня &47&f Уровня",
+	x: -1.0d,
+	y: 1.0d,
+	description: "7 Уровень - Добавляются рецепты Динейтрониевой составной пластины и DNT-обшивки брони.",
+	dependencies: [
+		"8fc57090"
+	],
+	tasks: [{
+		uid: "39602c6f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:anvil_dnt"
+		}]
+	}],
+	rewards: [{
+		uid: "44e35704",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_dineutronium"
+		},
+		count: 3
+	}]
+}

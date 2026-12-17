@@ -1,0 +1,38 @@
+{
+	x: -3.0d,
+	y: -2.5d,
+	dependencies: [
+		"81b8aa27"
+	],
+	tasks: [{
+		uid: "1d6f0268",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:safe"
+		}]
+	}],
+	rewards: [{
+		uid: "e77925d5",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_advanced_alloy"
+		},
+		count: 2
+	},
+	{
+		uid: "893adfee",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_lead"
+		}
+	}]
+}

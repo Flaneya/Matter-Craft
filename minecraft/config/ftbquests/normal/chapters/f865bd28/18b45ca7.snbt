@@ -1,0 +1,47 @@
+{
+	title: "Убийство &3Близз&f",
+	icon: {
+		Damage: 2048s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "thermalfoundation:material"
+	},
+	x: 0.0d,
+	y: -1.5d,
+	shape: "diamond",
+	description: "Берёт из статистики персонажа",
+	can_repeat: 1b,
+	tasks: [{
+		uid: "4996f008",
+		type: "kill",
+		title: "Убить &61 &3Близз",
+		icon: {
+			Damage: 2048s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		entity: "thermalfoundation:blizz",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "07918503",
+		type: "item",
+		auto: "enabled",
+		item: {
+			Damage: 2048s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	},
+	{
+		uid: "437d09cd",
+		type: "xp_levels",
+		auto: "enabled",
+		xp_levels: 1
+	}]
+}

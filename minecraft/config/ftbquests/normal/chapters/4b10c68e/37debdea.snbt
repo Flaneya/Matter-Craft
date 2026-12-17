@@ -1,0 +1,27 @@
+{
+	x: -7.0d,
+	y: 4.5d,
+	description: "5x5 есть на 1 блок нижняя часть, открываеться от редстоуна",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"70df330f"
+	],
+	tasks: [{
+		uid: "44dfb5c3",
+		type: "item",
+		items: [{
+			item: "hbm:secure_access_door"
+		}]
+	}],
+	rewards: [{
+		uid: "d670e593",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:block_steel"
+		},
+		count: 2
+	}]
+}

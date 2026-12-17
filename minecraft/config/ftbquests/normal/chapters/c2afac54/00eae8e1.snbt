@@ -1,0 +1,69 @@
+{
+	x: 3.0d,
+	y: 0.0d,
+	description: "&3Автокрафт",
+	dependencies: [
+		"bc7adb52",
+		"84ebcc12",
+		"a77ed13f"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "ebfda89b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 11s,
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Facing: 3b,
+				Level: 0b,
+				SideCache: [B;
+					1b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				]
+			},
+			id: "thermalexpansion:machine"
+		}]
+	}],
+	rewards: [{
+		uid: "34ffef76",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "ea40a375",
+		type: "item",
+		item: {
+			Damage: 129s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	},
+	{
+		uid: "f3819ef9",
+		type: "item",
+		item: {
+			Damage: 128s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 2
+	}]
+}

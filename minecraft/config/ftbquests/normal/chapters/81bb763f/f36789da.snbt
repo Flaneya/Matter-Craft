@@ -1,0 +1,67 @@
+{
+	title: "&3Радужный&f рюкзак",
+	x: 1.0d,
+	y: -2.0d,
+	description: "Даёт эфект &3скорость&7 2 и &3прыгучесть&7 2",
+	text: [
+		"При ускорении создаёт &3частицы&f звука."
+	],
+	dependencies: [
+		"325ee34f",
+		"aac785f1"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "aa005529",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 57s,
+			tag: {
+				Items: [],
+				LeftTank: {
+					Empty: ""
+				},
+				LastTime: 0,
+				RightTank: {
+					Empty: ""
+				}
+			},
+			id: "travelersbackpack:travelers_backpack"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "45281a6d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:leather"
+		}
+	},
+	{
+		uid: "057f7e39",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:glass"
+		},
+		count: 2
+	},
+	{
+		uid: "265cd49a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

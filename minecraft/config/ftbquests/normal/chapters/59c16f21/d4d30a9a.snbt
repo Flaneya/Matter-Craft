@@ -1,0 +1,31 @@
+{
+	x: -0.5d,
+	y: 1.5d,
+	description: "Хранилище бесконечное",
+	dependencies: [
+		"26bc5c6a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "4b2e6ee2",
+		type: "item",
+		items: [{
+			Damage: 5s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:tooltables"
+		}]
+	}],
+	rewards: [{
+		uid: "d22cf597",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:planks"
+		},
+		count: 3
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	x: 1.5d,
+	y: 4.0d,
+	shape: "diamond",
+	description: "Отсылка на &3The Binding of Isaac",
+	tasks: [{
+		uid: "14556486",
+		type: "item",
+		items: [{
+			item: "hbm:plan_c"
+		}]
+	}],
+	rewards: [{
+		uid: "de3be3ec",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:plan_c"
+		}
+	}]
+}

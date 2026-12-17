@@ -1,0 +1,30 @@
+{
+	x: -3.5d,
+	y: 1.5d,
+	shape: "diamond",
+	dependencies: [
+		"09d6384b"
+	],
+	tasks: [{
+		uid: "d8c98425",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:diamond_gavel"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "b3bc85a6",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		}
+	}]
+}

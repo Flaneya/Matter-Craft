@@ -1,0 +1,61 @@
+{
+	title: "Рюкзак &3книжной полки&f",
+	x: -0.5d,
+	y: -3.0d,
+	description: "Усиленый ефект книжной полки для &3стола зачарования",
+	text: [
+		"Нужно &62&f рюкзака для максимального зачарования на &3чародейском столе&f."
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"aac785f1",
+		"dad9a6ba"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "4773bf06",
+		type: "item",
+		title: "Рюкзак &3книжной полки&f",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 15s,
+			tag: {},
+			id: "travelersbackpack:travelers_backpack"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "dafa8878",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:leather"
+		},
+		count: 3
+	},
+	{
+		uid: "e0aaea31",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:glass"
+		},
+		count: 2
+	},
+	{
+		uid: "393bfec9",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

@@ -1,0 +1,26 @@
+{
+	x: 0.0d,
+	y: 2.5d,
+	description: "Бросить в воду &3Заряженный кристал истиного кварца&f &6+&f Незер-кварц &6+&f &4Редстоун&f --> &22 Изменчивый кристал&f.",
+	text: [
+		"Нужен для различных крафтов."
+	],
+	tasks: [{
+		uid: "a1373b95",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 7"
+		}]
+	}],
+	rewards: [{
+		uid: "c28e4c4b",
+		type: "item",
+		item: {
+			Damage: 7s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:material"
+		}
+	}]
+}

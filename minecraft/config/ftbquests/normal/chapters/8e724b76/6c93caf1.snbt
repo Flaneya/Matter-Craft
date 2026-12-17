@@ -1,0 +1,27 @@
+{
+	x: 2.5d,
+	y: 0.5d,
+	description: "Хранит чертежи кибер-имплантов.",
+	dependencies: [
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "8ed643af",
+		type: "item",
+		items: [{
+			item: "cyberware:blueprint_archive"
+		}]
+	}],
+	rewards: [{
+		uid: "3dc7da16",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 2
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	x: 0.5d,
+	y: -0.5d,
+	shape: "diamond",
+	dependencies: [
+		"5b794d0b"
+	],
+	tasks: [{
+		uid: "64f56996",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				charge: 2500000L
+			},
+			id: "hbm:ajro_plate"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,32 @@
+{
+	x: -1.0d,
+	y: -0.5d,
+	description: "Нужен для крафта &3механизмов&7 что не потребляют энергии и &3модификаторами",
+	dependencies: [
+		"a940c39a",
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "78525e23",
+		type: "item",
+		items: [{
+			Damage: 512s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}]
+	}],
+	rewards: [{
+		uid: "cf225a2c",
+		type: "item",
+		item: {
+			Damage: 512s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

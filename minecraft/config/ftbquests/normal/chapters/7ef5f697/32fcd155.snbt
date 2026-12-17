@@ -1,0 +1,23 @@
+{
+	x: 1.0d,
+	y: 2.0d,
+	tasks: [{
+		uid: "c2427ead",
+		type: "item",
+		items: [{
+			item: "hbm:cmb_pickaxe"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "36e2603e",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_combine_steel"
+		}
+	}]
+}

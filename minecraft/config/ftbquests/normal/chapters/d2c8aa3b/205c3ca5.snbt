@@ -1,0 +1,35 @@
+{
+	x: 0.5d,
+	y: -1.5d,
+	description: "&2+Скорость производства&f &4+Потребление энергии&f.",
+	text: [
+		"В 1 механизм = 8 модификаторов."
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"ef1a169e",
+		"a940c39a",
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "611afd23",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:speedupgrade"
+		}]
+	}],
+	rewards: [{
+		uid: "7e6e9e65",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:speedupgrade"
+		}
+	}]
+}

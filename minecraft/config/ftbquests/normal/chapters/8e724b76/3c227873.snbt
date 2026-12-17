@@ -1,0 +1,24 @@
+{
+	x: -1.5d,
+	y: 0.5d,
+	description: "4 слоя &23x3x3&7 а потом 6 слоев &21x1x1&7 по центру",
+	hide: 1b,
+	tasks: [{
+		uid: "77eddbf2",
+		type: "item",
+		items: [{
+			item: "cyberware:radio_post"
+		}]
+	}],
+	rewards: [{
+		uid: "ac4bca84",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 2
+	}]
+}

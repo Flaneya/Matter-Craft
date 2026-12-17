@@ -1,0 +1,30 @@
+{
+	title: "Наковальня &a4&f Уровня",
+	x: -3.0d,
+	y: 0.0d,
+	description: "4 Уровень - Ферроурановый сплав. Появляются рецепты проводов, Реактивной и Лунной обшивки брони, Градирни, улучшений 3 уровня и утилизации Ядерного реактора, Универсального чипсета, его сборки и частей РБМК.",
+	dependencies: [
+		"8fc57090"
+	],
+	tasks: [{
+		uid: "4f0689db",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:anvil_ferrouranium"
+		}]
+	}],
+	rewards: [{
+		uid: "96b87b3b",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_ferrouranium"
+		},
+		count: 3
+	}]
+}

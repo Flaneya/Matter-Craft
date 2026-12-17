@@ -1,0 +1,47 @@
+{
+	title: "Убийство &3эндерменов",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:ender_eye"
+	},
+	x: -2.0d,
+	y: -1.0d,
+	shape: "diamond",
+	description: "Берёт из статистики персонажа",
+	can_repeat: 1b,
+	hide: 1b,
+	tasks: [{
+		uid: "911647f9",
+		type: "kill",
+		title: "Убийство &610&3 ендерменов",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:ender_eye"
+		},
+		entity: "minecraft:enderman",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "f5ae5858",
+		type: "item",
+		auto: "enabled",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:ender_pearl"
+		},
+		count: 3,
+		random_bonus: 3
+	},
+	{
+		uid: "bf9ce359",
+		type: "xp_levels",
+		auto: "enabled",
+		xp_levels: 1
+	}]
+}

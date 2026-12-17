@@ -1,0 +1,28 @@
+{
+	x: 0.5d,
+	y: -1.5d,
+	description: "&3Подбирает&7 и &3удаляет&7 пердметы",
+	hide: 1b,
+	tasks: [{
+		uid: "1220e5da",
+		type: "item",
+		items: [{
+			Damage: 100s,
+			tag: {
+				Accessible: 1b
+			},
+			id: "thermalexpansion:satchel"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "926fb596",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

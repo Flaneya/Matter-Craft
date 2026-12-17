@@ -1,0 +1,43 @@
+{
+	x: 3.5d,
+	y: 3.0d,
+	description: "Хранит &5400kRF&f",
+	dependencies: [
+		"c3cdd909",
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "3bc1e84b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:energytablet"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "d1b76d01",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		},
+		count: 2
+	},
+	{
+		uid: "64026511",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

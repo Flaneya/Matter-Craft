@@ -1,0 +1,23 @@
+{
+	x: -2.0d,
+	y: -5.5d,
+	shape: "diamond",
+	description: "Строительный блок",
+	text: [
+		"Можно вернуть в гравий"
+	],
+	tasks: [{
+		uid: "e8563d26",
+		type: "item",
+		items: [{
+			item: "minecraft:stonebrick"
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "c9d8c6dc",
+		type: "item",
+		item: "minecraft:stonebrick",
+		count: 4
+	}]
+}

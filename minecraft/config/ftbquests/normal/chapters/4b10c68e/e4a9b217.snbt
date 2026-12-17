@@ -1,0 +1,24 @@
+{
+	x: -5.0d,
+	y: -2.5d,
+	shape: "diamond",
+	tasks: [{
+		uid: "5f363746",
+		type: "item",
+		items: [{
+			item: "hbm:bobmazon_weapons"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "9e8c315a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_nugget"
+		}
+	}]
+}

@@ -1,0 +1,21 @@
+{
+	x: -8.5d,
+	y: -2.5d,
+	tasks: [{
+		uid: "4da0057e",
+		type: "item",
+		items: [{
+			item: "hbm:crane_router"
+		}]
+	}],
+	rewards: [{
+		uid: "8d749401",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:crane_router"
+		}
+	}]
+}

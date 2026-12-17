@@ -1,0 +1,31 @@
+{
+	x: 2.0d,
+	y: 2.5d,
+	description: "Вмещает &632&f канала, не подключаеться напрямую к некоторым механизмам, &3визуально&f показывает сколько каналов подключено по проводу.",
+	dependencies: [
+		"696906ec"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "97257f7d",
+		type: "item",
+		items: [{
+			Damage: 76s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:part"
+		}]
+	}],
+	rewards: [{
+		uid: "b168321a",
+		type: "item",
+		item: {
+			Damage: 76s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:part"
+		}
+	}]
+}

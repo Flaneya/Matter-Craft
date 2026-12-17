@@ -1,0 +1,61 @@
+{
+	title: "Кремний",
+	icon: "galacticraftcore:basic_block_core 1 8",
+	x: -2.0d,
+	y: 1.0d,
+	shape: "diamond",
+	description: "Копать на &3земле&7 и &3венере",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "fd2a1e31",
+		type: "item",
+		title: "Кремниевая руда",
+		icon: "galacticraftcore:basic_block_core 1 8",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreSilicon"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreSilicon"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "783e120a",
+		type: "item",
+		title: "Кремний",
+		icon: "galacticraftcore:basic_item 1 2",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "itemSilicon"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any itemSilicon"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "a83a3b41",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 2s,
+			Count: 1b,
+			id: "galacticraftcore:basic_item"
+		}
+	}]
+}

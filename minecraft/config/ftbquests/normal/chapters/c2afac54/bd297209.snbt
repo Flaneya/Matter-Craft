@@ -1,0 +1,68 @@
+{
+	x: 6.0d,
+	y: 1.0d,
+	description: "&3Воронка&7 только для жидкости",
+	dependencies: [
+		"3566351a",
+		"5e74dfd5",
+		"8d544542"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "7f79fb13",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 6s,
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Facing: 3b,
+				SideCache: [B;
+					2b,
+					1b,
+					1b,
+					1b,
+					1b,
+					1b
+				]
+			},
+			id: "thermalexpansion:device"
+		}]
+	}],
+	rewards: [{
+		uid: "e473440f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 3
+	},
+	{
+		uid: "1950d764",
+		type: "item",
+		item: {
+			Damage: 129s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	},
+	{
+		uid: "e8d307c5",
+		type: "item",
+		item: {
+			Damage: 128s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

@@ -1,0 +1,33 @@
+{
+	x: 8.0d,
+	y: 3.5d,
+	description: "Показывает &3крафт&f процесора.",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"f16a7b03",
+		"a940c39a",
+		"696906ec",
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "9ca15fa1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:crafting_monitor"
+		}]
+	}],
+	rewards: [{
+		uid: "53d58b0f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:crafting_monitor"
+		}
+	}]
+}

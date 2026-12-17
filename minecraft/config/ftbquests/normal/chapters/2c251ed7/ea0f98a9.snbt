@@ -1,0 +1,38 @@
+{
+	title: "&3Тепличное&f стекло",
+	x: -1.0d,
+	y: -5.0d,
+	description: "Нужен для выращивание растений в любой сезон года",
+	dependencies: [
+		"3566351a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "f6bc70c9",
+		type: "item",
+		items: [{
+			item: "sereneseasons:greenhouse_glass"
+		}]
+	}],
+	rewards: [{
+		uid: "68c565d8",
+		type: "item",
+		item: {
+			Damage: 6s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:dye"
+		}
+	},
+	{
+		uid: "9cb9888f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:glass"
+		}
+	}]
+}

@@ -1,0 +1,21 @@
+filename = 'PymTech-1.1.1 Release Unofficial.jar'
+name = 'PymTech Unofficial'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'PymTech-1.1.1 Release Unofficial.jar'
+
+[download]
+hash = '63502d9746c69030082b464e834cc08201c378b6'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6909380
+project-id = 1329487
+
+[[x-prismlauncher-dependencies]]
+addonId = '1322862'
+type = 'REQUIRED'

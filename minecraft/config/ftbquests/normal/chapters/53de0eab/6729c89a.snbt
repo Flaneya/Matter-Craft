@@ -1,0 +1,31 @@
+{
+	x: 1.0d,
+	y: 3.5d,
+	description: "Ускоряет &3выращивания&f семени.",
+	dependencies: [
+		"f16a7b03",
+		"696906ec",
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "39803fa8",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:quartz_growth_accelerator"
+		}]
+	}],
+	rewards: [{
+		uid: "7ef5c93f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:quartz_growth_accelerator"
+		}
+	}]
+}

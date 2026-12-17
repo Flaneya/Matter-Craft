@@ -1,0 +1,30 @@
+{
+	x: -1.0d,
+	y: 1.0d,
+	description: "Позволяет летать",
+	text: [
+		"Для ускорения использовать фейерверк."
+	],
+	dependencies: [
+		"b78a94d0"
+	],
+	tasks: [{
+		uid: "74dd49ad",
+		type: "item",
+		items: [{
+			item: "minecraft:elytra"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "fab66d1c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:elytra"
+		}
+	}]
+}

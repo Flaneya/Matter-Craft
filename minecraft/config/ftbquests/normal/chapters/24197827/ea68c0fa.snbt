@@ -1,0 +1,67 @@
+{
+	title: "&6Сера",
+	icon: "hbm:ore_sulfur",
+	x: 4.0d,
+	y: -2.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "ade73a70",
+		type: "item",
+		title: "Любая &6серная&f руда",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ore_sulfur"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreSulfur"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreSulfur"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "a4cf135f",
+		type: "item",
+		title: "Любая &6сера",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:sulfur"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "dustSulfur"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any dustSulfur"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "90d46c89",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:sulfur"
+		}
+	}]
+}

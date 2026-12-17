@@ -1,0 +1,16 @@
+filename = 'LucraftCore-2.5.16.jar'
+name = 'Lucraft: Core Unofficial'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '47e979a8e3834e3ac0a6c553cfb257fa9c3ad893'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6918706
+project-id = 1322862

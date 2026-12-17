@@ -1,0 +1,22 @@
+{
+	x: -1.0d,
+	y: 3.0d,
+	text: [
+		"Для крафта разных вещей"
+	],
+	dependencies: [
+		"60961349"
+	],
+	tasks: [{
+		uid: "a93f687e",
+		type: "item",
+		items: [{
+			item: "hbm:hadron_core"
+		}]
+	}],
+	rewards: [{
+		uid: "05b798f8",
+		type: "item",
+		item: "hbm:ingot_schrabidium"
+	}]
+}

@@ -1,0 +1,36 @@
+{
+	x: 2.5d,
+	y: 0.0d,
+	description: "Хранит &340 000 mB",
+	text: [
+		"У 4 раза больше хранит жидкость."
+	],
+	dependencies: [
+		"f63a8fff"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "11a6d3d5",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 1s,
+			tag: {},
+			id: "thermalexpansion:reservoir"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "bb925a95",
+		type: "item",
+		item: {
+			Damage: 162s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

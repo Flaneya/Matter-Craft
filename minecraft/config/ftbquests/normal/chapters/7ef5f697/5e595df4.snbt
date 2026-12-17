@@ -1,0 +1,29 @@
+{
+	x: 2.5d,
+	y: 0.0d,
+	dependencies: [
+		"4941f075"
+	],
+	tasks: [{
+		uid: "e67389c5",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:cobalt_decorated_shovel"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6d240650",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_cobalt"
+		}
+	}]
+}

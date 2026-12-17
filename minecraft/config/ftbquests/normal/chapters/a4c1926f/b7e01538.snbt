@@ -1,0 +1,29 @@
+{
+	x: 3.0d,
+	y: -3.0d,
+	description: "Нужен для создания &3зелий",
+	dependencies: [
+		"72284716",
+		"26e77911"
+	],
+	tasks: [{
+		uid: "e9d658d7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:brewing_stand"
+		}]
+	}],
+	rewards: [{
+		uid: "83169959",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:blaze_rod"
+		}
+	}]
+}

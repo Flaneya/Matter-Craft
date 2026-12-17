@@ -1,0 +1,30 @@
+{
+	x: -0.5d,
+	y: -2.0d,
+	description: "Отсылка на &3Terraria",
+	dependencies: [
+		"9eef9e2e"
+	],
+	tasks: [{
+		uid: "b7e47f22",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:volcanic_pickaxe"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "fb01e59c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:gem_volcanic"
+		}
+	}]
+}

@@ -1,0 +1,39 @@
+{
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:nether_star"
+	},
+	x: -1.5d,
+	y: -1.5d,
+	description: "Нужен для крафтов",
+	dependencies: [
+		"277b7849",
+		"5624ac37"
+	],
+	tasks: [{
+		uid: "eb5c5360",
+		type: "kill",
+		title: "Убийство &3визера&f",
+		icon: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:skull"
+		},
+		entity: "minecraft:wither",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "f2624551",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:nether_star"
+		}
+	}]
+}

@@ -1,0 +1,35 @@
+{
+	x: 2.0d,
+	y: -0.5d,
+	description: "Передрабливает руды в &3пыль&f.",
+	text: [
+		"Нужна &3рукоятка&f.",
+		"Можно сверху подключить &3кабель&f, будет тратить энергию на дробление руд."
+	],
+	dependencies: [
+		"05bf5fef",
+		"5fa2b906",
+		"26e77911"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "c55037b4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:grindstone"
+		}]
+	}],
+	rewards: [{
+		uid: "65894555",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:quartz"
+		}
+	}]
+}

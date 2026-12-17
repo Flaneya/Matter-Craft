@@ -1,0 +1,16 @@
+{
+	x: -1.5d,
+	y: 0.5d,
+	tasks: [{
+		uid: "499451ec",
+		type: "item",
+		items: [{
+			Damage: 32000s,
+			tag: {
+				Accessible: 1b
+			},
+			id: "thermalexpansion:satchel"
+		}],
+		ignore_nbt: 1b
+	}]
+}

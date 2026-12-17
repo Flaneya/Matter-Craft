@@ -1,0 +1,66 @@
+{
+	title: "Рюкзак &3дракона&f",
+	x: 0.0d,
+	y: 1.5d,
+	description: "Даёт ефект рюкзаков - &3кальмара&7, &3свинозомби&7 и даёт ефект &3сила&7 и &3регенерации",
+	dependencies: [
+		"d78445a4",
+		"87cbeda2",
+		"aac785f1",
+		"2be4a62b"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "08856d9d",
+		type: "item",
+		items: [{
+			Damage: 22s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "travelersbackpack:travelers_backpack"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "51ef111a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:leather"
+		}
+	},
+	{
+		uid: "9a329d12",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:glass"
+		},
+		count: 2
+	},
+	{
+		uid: "c985099c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "f3dbf7c1",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:obsidian"
+		}
+	}]
+}

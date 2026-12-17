@@ -1,0 +1,23 @@
+{
+	x: 2.5d,
+	y: 1.0d,
+	description: "&3ПКМ&7 для поднятия &3животного&7, &3врага&7 и &3игроков",
+	hide: 1b,
+	tasks: [{
+		uid: "a2cd9b27",
+		type: "item",
+		items: [{
+			item: "tconstruct:piggybackpack"
+		}]
+	}],
+	rewards: [{
+		uid: "840cdf70",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:leather"
+		}
+	}]
+}

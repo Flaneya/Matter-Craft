@@ -1,0 +1,42 @@
+{
+	x: 3.5d,
+	y: 2.5d,
+	description: "&3Lv&f5 предметов мода",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"d5a14fd5",
+		"f6bf2daa",
+		"32b95f2b"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "c005d7c6",
+		type: "item",
+		title: "Любой &3эндериумный слиток&f",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotEnderium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotEnderium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "4a3bdb62",
+		type: "item",
+		item: {
+			Damage: 167s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

@@ -1,0 +1,40 @@
+{
+	x: -1.0d,
+	y: 1.0d,
+	description: "Очищает &3шаблоны&7 и настраевает &3крафт&7 в шаблоне",
+	dependencies: [
+		"904a99b8",
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "03f47d24",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ae2stuff:encoder"
+		}]
+	}],
+	rewards: [{
+		uid: "95be607a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "8f483750",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		}
+	}]
+}

@@ -1,0 +1,71 @@
+{
+	x: 3.0d,
+	y: 1.0d,
+	description: "Ставить на одно дерево максимум &64",
+	text: [
+		"&3Дуб&f = сок, &3Береза&f = смола."
+	],
+	dependencies: [
+		"5e74dfd5",
+		"8d544542"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "71231f48",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 3s,
+			tag: {
+				RSControl: 0b,
+				Creative: 0b,
+				Facing: 4b,
+				Level: 0b,
+				SideCache: [B;
+					1b,
+					1b,
+					2b,
+					2b,
+					0b,
+					2b
+				]
+			},
+			id: "thermalexpansion:device"
+		}]
+	}],
+	rewards: [{
+		uid: "5df3f104",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 3
+	},
+	{
+		uid: "606bdd78",
+		type: "item",
+		item: {
+			Damage: 129s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	},
+	{
+		uid: "cfcc1138",
+		type: "item",
+		item: {
+			Damage: 128s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

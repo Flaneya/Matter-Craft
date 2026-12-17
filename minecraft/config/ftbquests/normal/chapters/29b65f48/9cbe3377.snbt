@@ -1,0 +1,30 @@
+{
+	x: 10.0d,
+	y: -5.0d,
+	description: "Создаёт розовое облако",
+	dependencies: [
+		"23014b5b"
+	],
+	tasks: [{
+		uid: "4952c7da",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_pink_cloud",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "a18aeaa8",
+		type: "item",
+		item: {
+			id: "hbm:grenade_pink_cloud",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

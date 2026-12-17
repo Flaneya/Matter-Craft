@@ -1,0 +1,32 @@
+{
+	x: 0.5d,
+	y: -5.0d,
+	description: "Даёт &3полёт&7 как в креативе",
+	text: [
+		"&2+Нет урона от падения&f"
+	],
+	dependencies: [
+		"99cd859f"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "fa937c5e",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:flight_module"
+		}]
+	}],
+	rewards: [{
+		uid: "d3b80337",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

@@ -1,0 +1,55 @@
+{
+	title: "Адский уголь",
+	icon: "hbm:ore_nether_coal",
+	x: 5.0d,
+	y: 0.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "1adc13d4",
+		type: "item",
+		title: "Горящая руда адского угля",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreInfernalCoal"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreInfernalCoal"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "a01ee53c",
+		type: "item",
+		title: "Адский уголь",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "gemInfernalCoal"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any gemInfernalCoal"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "b1c683b4",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:coal_infernal"
+		}
+	}]
+}

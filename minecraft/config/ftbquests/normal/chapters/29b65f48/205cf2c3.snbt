@@ -1,0 +1,29 @@
+{
+	x: 4.0d,
+	y: -4.0d,
+	dependencies: [
+		"6223f751"
+	],
+	tasks: [{
+		uid: "40649d2b",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_smart",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "f0e32c79",
+		type: "item",
+		item: {
+			id: "hbm:grenade_smart",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

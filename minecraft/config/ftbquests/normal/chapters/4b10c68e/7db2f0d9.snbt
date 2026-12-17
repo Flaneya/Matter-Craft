@@ -1,0 +1,21 @@
+{
+	x: 1.0d,
+	y: 4.0d,
+	tasks: [{
+		uid: "a12c7e3d",
+		type: "item",
+		items: [{
+			item: "hbm:barbed_wire"
+		}]
+	}],
+	rewards: [{
+		uid: "d954a80a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:barbed_wire"
+		}
+	}]
+}

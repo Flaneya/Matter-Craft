@@ -1,0 +1,30 @@
+{
+	x: -4.0d,
+	y: 0.5d,
+	description: "Отсылка на &3Half-Life 2",
+	dependencies: [
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "a291ba54",
+		type: "item",
+		items: [{
+			item: "hbm:gun_osipr"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "291fc8ce",
+		type: "item",
+		item: {
+			id: "hbm:gun_osipr_ammo",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		},
+		count: 60
+	}]
+}

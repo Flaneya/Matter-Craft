@@ -1,0 +1,23 @@
+{
+	x: 9.5d,
+	y: -2.0d,
+	description: "Визуальное сияние",
+	tasks: [{
+		uid: "f3bf8c9d",
+		type: "item",
+		items: [{
+			item: "hbm:grenade_flare"
+		}]
+	}],
+	rewards: [{
+		uid: "867d73fe",
+		type: "item",
+		item: {
+			id: "hbm:grenade_flare",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

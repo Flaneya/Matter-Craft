@@ -1,0 +1,22 @@
+{
+	x: -7.5d,
+	y: 3.0d,
+	tasks: [{
+		uid: "eb3af319",
+		type: "item",
+		items: [{
+			item: "hbm:machine_geo"
+		}]
+	}],
+	rewards: [{
+		uid: "c12f69e2",
+		type: "item",
+		item: {
+			id: "hbm:machine_geo",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

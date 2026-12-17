@@ -1,0 +1,41 @@
+{
+	x: 3.0d,
+	y: 0.0d,
+	description: "Использует &540 RF/t&f",
+	text: [
+		"Хранит &540 kRF&f.",
+		"Максимально использует &5200 RF/t&f.",
+		"Выливает в мир жидкость которую в неё вкачали."
+	],
+	dependencies: [
+		"73f275e7"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "dd20d60a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 12s,
+			tag: {
+				mekData: {}
+			},
+			id: "mekanism:machineblock2"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "8a0ee167",
+		type: "item",
+		item: {
+			Damage: 6s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 2
+	}]
+}

@@ -1,0 +1,26 @@
+{
+	x: -2.5d,
+	y: -6.0d,
+	shape: "diamond",
+	description: "Строительный плита",
+	dependencies: [
+		"26e77911"
+	],
+	tasks: [{
+		uid: "13c4c19a",
+		type: "item",
+		items: [{
+			item: "minecraft:stone_slab"
+		}]
+	}],
+	rewards: [{
+		uid: "b26ab472",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:stone_slab"
+		}
+	}]
+}

@@ -1,0 +1,59 @@
+{
+	title: "&bАлмаз",
+	icon: "minecraft:diamond_ore",
+	x: 3.0d,
+	y: -3.5d,
+	description: "Y:&65&7-&612",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "7fbca804",
+		type: "item",
+		title: "&bАлмаз",
+		icon: "minecraft:diamond",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "gemDiamond"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any gemDiamond"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "881fc8ff",
+		type: "item",
+		title: "&bАлмазная &fруда",
+		icon: "minecraft:diamond_ore",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreDiamond"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreDiamond"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "e759a4a8",
+		type: "item",
+		title: "&bАлмаз",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		}
+	}]
+}

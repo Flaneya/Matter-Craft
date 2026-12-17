@@ -1,0 +1,16 @@
+filename = 'villagercontracts-1.12.2-1.2.1.jar'
+name = 'Villager Contracts'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '404357d3ddd521e4be46d13d62bbb3fc2155762d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5481496
+project-id = 994251

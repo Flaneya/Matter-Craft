@@ -1,0 +1,26 @@
+{
+	x: -4.0d,
+	y: -3.0d,
+	tasks: [{
+		uid: "f1867d6a",
+		type: "item",
+		items: [{
+			tag: {
+				charge: 10000000L
+			},
+			id: "hbm:bj_helmet"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "8d7101ef",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_starmetal"
+		}
+	}]
+}

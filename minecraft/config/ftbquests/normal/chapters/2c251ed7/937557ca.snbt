@@ -1,0 +1,25 @@
+{
+	x: 0.0d,
+	y: -0.5d,
+	description: "Нужен для &3зачарования&7 инструментов",
+	text: [
+		"Можно улучшить до чародейского енсцереллатора"
+	],
+	tasks: [{
+		uid: "059cc577",
+		type: "item",
+		items: [{
+			item: "minecraft:enchanting_table"
+		}]
+	}],
+	rewards: [{
+		uid: "9dd9613c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		}
+	}]
+}

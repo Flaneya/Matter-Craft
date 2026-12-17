@@ -1,0 +1,30 @@
+{
+	x: 5.0d,
+	y: -5.0d,
+	description: "Взрыв примерно как у динамита",
+	dependencies: [
+		"205cf2c3"
+	],
+	tasks: [{
+		uid: "fe3b8362",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_mirv",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "f4422d1d",
+		type: "item",
+		item: {
+			id: "hbm:grenade_mirv",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

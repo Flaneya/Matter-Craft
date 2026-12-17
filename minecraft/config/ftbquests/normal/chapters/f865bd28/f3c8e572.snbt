@@ -1,0 +1,51 @@
+{
+	title: "Убийство &3эндер-драконов",
+	icon: {
+		Damage: 5s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:skull"
+	},
+	x: -0.5d,
+	y: 0.0d,
+	shape: "diamond",
+	description: "Берёт из статистики персонажа",
+	can_repeat: 1b,
+	dependencies: [
+		"d78445a4"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "18c4de9f",
+		type: "kill",
+		title: "Убийство &610&f &3эндер-драконов&f",
+		icon: {
+			Damage: 5s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:skull"
+		},
+		entity: "minecraft:ender_dragon",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "78a71504",
+		type: "item",
+		auto: "enabled",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:dragon_egg"
+		},
+		random_bonus: 4
+	},
+	{
+		uid: "f7aac5a7",
+		type: "xp_levels",
+		auto: "enabled",
+		xp_levels: 1
+	}]
+}

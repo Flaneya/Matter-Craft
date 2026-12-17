@@ -1,0 +1,58 @@
+{
+	x: 1.5d,
+	y: 2.0d,
+	description: "Собирает &3опыт&7 вокруг себя",
+	text: [
+		"&3Радиус&f - 5 блоков от себя."
+	],
+	dependencies: [
+		"c3cdd909",
+		"8d544542"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "d5f6a2af",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 8s,
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Facing: 3b,
+				SideCache: [B;
+					1b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				]
+			},
+			id: "thermalexpansion:device"
+		}]
+	}],
+	rewards: [{
+		uid: "10ed613b",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 2
+	},
+	{
+		uid: "a312f163",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

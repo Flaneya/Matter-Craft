@@ -1,0 +1,30 @@
+{
+	x: 3.0d,
+	y: -5.0d,
+	description: "Прыгает и чучуть взрывает",
+	dependencies: [
+		"ce361152"
+	],
+	tasks: [{
+		uid: "12894fb7",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_burst",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "e6629876",
+		type: "item",
+		item: {
+			id: "hbm:grenade_burst",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

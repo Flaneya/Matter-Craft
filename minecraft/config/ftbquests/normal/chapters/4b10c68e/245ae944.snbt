@@ -1,0 +1,28 @@
+{
+	x: -2.0d,
+	y: -4.0d,
+	description: "&3Декоративный&7 блок",
+	text: [
+		"Защита от &3динамита&f."
+	],
+	dependencies: [
+		"05bf5fef"
+	],
+	tasks: [{
+		uid: "d702f060",
+		type: "item",
+		items: [{
+			item: "hbm:reinforced_stone"
+		}]
+	}],
+	rewards: [{
+		uid: "43a61768",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:reinforced_stone"
+		}
+	}]
+}

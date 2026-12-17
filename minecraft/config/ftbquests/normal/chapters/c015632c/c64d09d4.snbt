@@ -1,0 +1,33 @@
+{
+	x: -0.5d,
+	y: -1.5d,
+	description: "&3Защита&7 от других",
+	text: [
+		"Можно поставить на сейф с этого мода."
+	],
+	dependencies: [
+		"6b7bfa25"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "6569a21a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:security"
+		}]
+	}],
+	rewards: [{
+		uid: "5b475c2d",
+		type: "item",
+		item: {
+			Damage: 165s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

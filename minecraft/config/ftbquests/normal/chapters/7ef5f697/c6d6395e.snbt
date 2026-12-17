@@ -1,0 +1,30 @@
+{
+	x: 0.0d,
+	y: -4.550000000000001d,
+	dependencies: [
+		"d4f3509d"
+	],
+	size: 1.3d,
+	tasks: [{
+		uid: "64d8e0e1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:mese_pickaxe"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "5761fe10",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:plate_paa"
+		}
+	}]
+}

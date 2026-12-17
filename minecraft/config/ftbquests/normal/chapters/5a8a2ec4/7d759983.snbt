@@ -1,0 +1,25 @@
+{
+	x: 0.5d,
+	y: -0.5d,
+	shape: "diamond",
+	dependencies: [
+		"23032be6"
+	],
+	tasks: [{
+		uid: "1a2e67c1",
+		type: "item",
+		items: [{
+			item: "hbm:syringe_metal_super"
+		}]
+	}],
+	rewards: [{
+		uid: "899393ce",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:syringe_metal_super"
+		}
+	}]
+}

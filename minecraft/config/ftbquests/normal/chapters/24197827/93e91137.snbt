@@ -1,0 +1,67 @@
+{
+	title: "&8Деш",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		Damage: 2s,
+		Count: 1b,
+		id: "galacticraftplanets:mars"
+	},
+	x: -1.5d,
+	y: 1.5d,
+	shape: "diamond",
+	description: "Копать на &3марсе",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "c606f165",
+		type: "item",
+		title: "Слиток &8деш",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotDesh"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotDesh"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "94eaed40",
+		type: "item",
+		title: "Руда &8деш",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreDesh"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreDesh"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "eb93508c",
+		type: "item",
+		title: "Слиток &8деш",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 2s,
+			Count: 1b,
+			id: "galacticraftplanets:item_basic_mars"
+		}
+	}]
+}

@@ -1,0 +1,28 @@
+{
+	x: 1.5d,
+	y: -3.0d,
+	description: "&3Декоративный&7 блок",
+	dependencies: [
+		"c4db0e2e"
+	],
+	tasks: [{
+		uid: "0ddc4b53",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:nether_brick"
+		}]
+	}],
+	rewards: [{
+		uid: "bb4f080c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:nether_brick"
+		}
+	}]
+}

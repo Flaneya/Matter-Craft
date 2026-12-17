@@ -1,0 +1,45 @@
+{
+	x: 6.0d,
+	y: 2.0d,
+	shape: "diamond",
+	description: "При добыче руды плавит её в слиток",
+	text: [
+		"Удачу применить можно но она не работает."
+	],
+	dependencies: [
+		"4295dcdf"
+	],
+	tasks: [{
+		uid: "430f6ed3",
+		type: "item",
+		title: "Плавление",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 52s
+				}]
+			},
+			id: "minecraft:enchanted_book"
+		}]
+	}],
+	rewards: [{
+		uid: "b48222f1",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 52s
+				}]
+			},
+			id: "minecraft:enchanted_book"
+		}
+	}]
+}

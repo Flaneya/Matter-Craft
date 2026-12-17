@@ -1,0 +1,22 @@
+{
+	x: 0.5d,
+	y: 0.5d,
+	shape: "diamond",
+	tasks: [{
+		uid: "5e9c1ce8",
+		type: "item",
+		items: [{
+			item: "hbm:syringe_metal_stimpak"
+		}]
+	}],
+	rewards: [{
+		uid: "e17a070a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:syringe_metal_stimpak"
+		}
+	}]
+}

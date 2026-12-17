@@ -1,0 +1,11 @@
+{
+	x: -4.0d,
+	y: -2.5d,
+	tasks: [{
+		uid: "25d2e3bc",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:flower_0 1 9"
+		}]
+	}]
+}

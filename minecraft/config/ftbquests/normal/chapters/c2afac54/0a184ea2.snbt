@@ -1,0 +1,82 @@
+{
+	x: 1.0d,
+	y: 0.0d,
+	description: "&3Заряжает&7 предметы",
+	text: [
+		"Заряжает твои предметы на растоянии."
+	],
+	dependencies: [
+		"d114e36c",
+		"bc7adb52"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "6fa72f33",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 9s,
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Facing: 3b,
+				Level: 0b,
+				SideCache: [B;
+					1b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				]
+			},
+			id: "thermalexpansion:machine"
+		}]
+	}],
+	rewards: [{
+		uid: "30aaaedb",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "a68a34fb",
+		type: "item",
+		item: {
+			Damage: 129s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	},
+	{
+		uid: "1d98bf77",
+		type: "item",
+		item: {
+			Damage: 128s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 2
+	},
+	{
+		uid: "f99ff9dd",
+		type: "item",
+		item: {
+			Damage: 131s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

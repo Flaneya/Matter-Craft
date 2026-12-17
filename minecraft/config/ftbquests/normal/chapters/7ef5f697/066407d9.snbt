@@ -1,0 +1,42 @@
+{
+	x: 1.5d,
+	y: -2.0d,
+	dependencies: [
+		"07fa490c"
+	],
+	tasks: [{
+		uid: "d54f5d52",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				charge: 1000000000L
+			},
+			id: "hbm:drax_mk2"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "714bd47d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_saturnite"
+		}
+	},
+	{
+		uid: "cf077c12",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_starmetal"
+		}
+	}]
+}

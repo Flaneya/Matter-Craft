@@ -1,0 +1,51 @@
+{
+	title: "Иридий",
+	icon: {
+		Damage: 7s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "thermalfoundation:ore"
+	},
+	x: 2.5d,
+	y: 0.5d,
+	description: "Сплавы: &3Нету&f",
+	hide: 1b,
+	tasks: [{
+		uid: "8d936ce4",
+		type: "item",
+		title: "Любой &3иридий&f",
+		icon: {
+			Damage: 135s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotIridium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotIridium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "a774fd06",
+		type: "item",
+		item: {
+			Damage: 135s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

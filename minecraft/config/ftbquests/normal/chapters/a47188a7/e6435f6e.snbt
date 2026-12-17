@@ -1,0 +1,24 @@
+{
+	x: -3.0d,
+	y: 3.0d,
+	tasks: [{
+		uid: "a8a41643",
+		type: "item",
+		items: [{
+			item: "hbm:gas_mask_mono"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "2b428c18",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_rubber"
+		},
+		count: 2
+	}]
+}

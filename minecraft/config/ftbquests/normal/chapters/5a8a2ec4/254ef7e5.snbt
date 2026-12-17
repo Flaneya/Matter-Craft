@@ -1,0 +1,21 @@
+{
+	x: -2.0d,
+	y: 6.5d,
+	tasks: [{
+		uid: "c790a829",
+		type: "item",
+		items: [{
+			item: "hbm:iv_xp_empty"
+		}]
+	}],
+	rewards: [{
+		uid: "0dc14d1d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:iv_xp_empty"
+		}
+	}]
+}

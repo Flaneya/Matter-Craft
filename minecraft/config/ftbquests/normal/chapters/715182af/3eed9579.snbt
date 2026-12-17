@@ -1,0 +1,61 @@
+{
+	x: -3.0d,
+	y: 1.0d,
+	description: "Использует &52 RF/t&f",
+	text: [
+		"Максимально использует &520 RF/t&f.",
+		"Из &5Воды&f и Разных &5Газов&f --> &3Предмет&f и &3Газ&f."
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"5936eaee"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "d08b0645",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 10s,
+			tag: {
+				mekData: {}
+			},
+			id: "mekanism:machineblock2"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "467915ec",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		}
+	},
+	{
+		uid: "ff3eb7b3",
+		type: "item",
+		item: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	},
+	{
+		uid: "31116ba4",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

@@ -1,0 +1,42 @@
+{
+	x: 3.5d,
+	y: 4.0d,
+	description: "На &3безлимитном&f растоянии настроить шаблоны.",
+	dependencies: [
+		"755e990d"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "11a0165d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {},
+			id: "appliedenergistics2:wireless_pattern_terminal"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "b92f172c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		}
+	},
+	{
+		uid: "b485b323",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

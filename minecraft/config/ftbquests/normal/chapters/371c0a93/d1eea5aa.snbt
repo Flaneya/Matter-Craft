@@ -1,0 +1,29 @@
+{
+	x: -1.5d,
+	y: -2.0d,
+	description: "Даёт &3эфект свечения&7 у мобов",
+	dependencies: [
+		"99cd859f"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "7056b7ac",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:glowing_module"
+		}]
+	}],
+	rewards: [{
+		uid: "7e520205",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

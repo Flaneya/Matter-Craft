@@ -1,0 +1,14 @@
+{
+	x: -0.5d,
+	y: 1.0d,
+	text: [
+		"В следуйщем обновлении зделаю квесты."
+	],
+	tasks: [{
+		uid: "5337b54e",
+		type: "item",
+		items: [{
+			item: "rftoolsdim:empty_dimension_tab"
+		}]
+	}]
+}

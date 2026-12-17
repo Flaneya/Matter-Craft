@@ -1,0 +1,21 @@
+{
+	x: -2.5d,
+	y: 1.5d,
+	tasks: [{
+		uid: "a388f4b7",
+		type: "item",
+		items: [{
+			item: "hbm:syringe_antidote"
+		}]
+	}],
+	rewards: [{
+		uid: "cb7429da",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:syringe_antidote"
+		}
+	}]
+}

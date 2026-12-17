@@ -1,0 +1,40 @@
+{
+	x: 0.0d,
+	y: 0.0d,
+	description: "Записываеться &3шаблон&f для заказа предмета.",
+	text: [
+		"Можно записать &3крафт&f, поступление предмета и что выходит с него."
+	],
+	dependencies: [
+		"69e7f418"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "3dae6c56",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 52"
+		}]
+	}],
+	rewards: [{
+		uid: "71fce8ff",
+		type: "item",
+		item: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:material"
+		}
+	},
+	{
+		uid: "11d430d9",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:quartz_glass"
+		}
+	}]
+}

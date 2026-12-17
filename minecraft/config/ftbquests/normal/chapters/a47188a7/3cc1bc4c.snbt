@@ -1,0 +1,24 @@
+{
+	x: 10.5d,
+	y: -1.0d,
+	tasks: [{
+		uid: "912b4e38",
+		type: "item",
+		items: [{
+			item: "hbm:asbestos_plate"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "75e3930c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_bromine"
+		},
+		count: 3
+	}]
+}

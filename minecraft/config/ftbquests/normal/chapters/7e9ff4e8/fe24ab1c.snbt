@@ -1,0 +1,26 @@
+{
+	x: -1.0d,
+	y: -4.5d,
+	description: "В S.A.F.E реакторе при работе на сингулярности заменить на меч",
+	dependencies: [
+		"41b1b162"
+	],
+	tasks: [{
+		uid: "16c5dfe1",
+		type: "item",
+		items: [{
+			id: "hbm:meteorite_sword_warped",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "908a34d0",
+		type: "item",
+		item: "hbm:ingot_steel"
+	}]
+}

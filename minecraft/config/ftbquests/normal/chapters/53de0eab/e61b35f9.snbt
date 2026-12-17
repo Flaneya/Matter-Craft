@@ -1,0 +1,33 @@
+{
+	x: 8.0d,
+	y: 1.5d,
+	description: "&3Хранилище&f ячеек.",
+	text: [
+		"Хранить &610&f ячеек."
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"696906ec"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "13cd8399",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:drive"
+		}]
+	}],
+	rewards: [{
+		uid: "22b9f5fc",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:drive"
+		}
+	}]
+}

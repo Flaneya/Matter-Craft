@@ -1,0 +1,67 @@
+{
+	x: 2.5d,
+	y: 2.0d,
+	description: "Распиляет &3зелья&7 на игроков",
+	dependencies: [
+		"16663254",
+		"8d544542"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "7e60f48b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 9s,
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Facing: 3b,
+				SideCache: [B;
+					0b,
+					1b,
+					1b,
+					1b,
+					1b,
+					1b
+				]
+			},
+			id: "thermalexpansion:device"
+		}]
+	}],
+	rewards: [{
+		uid: "39c85c56",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 3
+	},
+	{
+		uid: "bea8e980",
+		type: "item",
+		item: {
+			Damage: 128s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	},
+	{
+		uid: "82206367",
+		type: "item",
+		item: {
+			Damage: 129s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

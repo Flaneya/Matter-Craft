@@ -1,0 +1,21 @@
+{
+	x: -0.5d,
+	y: 6.5d,
+	tasks: [{
+		uid: "c84208d4",
+		type: "item",
+		items: [{
+			item: "hbm:xanax"
+		}]
+	}],
+	rewards: [{
+		uid: "ad7c17ba",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:xanax"
+		}
+	}]
+}

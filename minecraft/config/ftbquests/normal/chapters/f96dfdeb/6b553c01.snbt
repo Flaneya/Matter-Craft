@@ -1,0 +1,42 @@
+{
+	x: 2.5d,
+	y: 2.5d,
+	description: "&3Lv&f4 предметов мода",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"5e74dfd5",
+		"fb15c594",
+		"16663254"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "3b4bab7f",
+		type: "item",
+		title: "Любой &3синаловый слиток&f",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotSignalum"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotSignalum"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "514765e7",
+		type: "item",
+		item: {
+			Damage: 165s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

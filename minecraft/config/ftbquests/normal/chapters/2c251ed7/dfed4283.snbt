@@ -1,0 +1,31 @@
+{
+	title: "Сезонные &3часы&f",
+	x: 4.0d,
+	y: -1.0d,
+	description: "Показывает сезон года",
+	dependencies: [
+		"5fa2b906",
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "3586422f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "sereneseasons:season_clock"
+		}]
+	}],
+	rewards: [{
+		uid: "3aeca623",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:quartz"
+		}
+	}]
+}

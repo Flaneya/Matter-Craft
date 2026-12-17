@@ -1,0 +1,21 @@
+{
+	x: -1.5d,
+	y: 1.5d,
+	tasks: [{
+		uid: "b902e4e5",
+		type: "item",
+		items: [{
+			item: "hbm:syringe_poison"
+		}]
+	}],
+	rewards: [{
+		uid: "d9b4b9b0",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:syringe_poison"
+		}
+	}]
+}

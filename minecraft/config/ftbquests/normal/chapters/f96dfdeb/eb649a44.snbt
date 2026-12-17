@@ -1,0 +1,55 @@
+{
+	icon: {
+		Damage: 161s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "thermalfoundation:material"
+	},
+	x: 3.5d,
+	y: 1.5d,
+	description: "1 &3золото&f и 1 &3серебро&f",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"c3cdd909",
+		"16663254"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "36d50013",
+		type: "item",
+		title: "Любой &3электрум&f",
+		icon: {
+			Damage: 161s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotElectrum"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotElectrum"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "ab7d57c8",
+		type: "item",
+		item: {
+			Damage: 161s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

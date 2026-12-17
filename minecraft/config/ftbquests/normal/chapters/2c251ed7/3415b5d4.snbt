@@ -1,0 +1,32 @@
+{
+	icon: "minecraft:clay",
+	x: 1.0d,
+	y: -5.0d,
+	shape: "hexagon",
+	description: "Подготовить в основном к тинкеру",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "c6aeb054",
+		type: "item",
+		items: [{
+			item: "minecraft:clay_ball"
+		}]
+	},
+	{
+		uid: "ba28b750",
+		type: "item",
+		items: [{
+			item: "minecraft:clay"
+		}]
+	}],
+	rewards: [{
+		uid: "ef7e15bd",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:clay_ball"
+		}
+	}]
+}

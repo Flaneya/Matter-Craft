@@ -1,0 +1,45 @@
+{
+	x: 6.5d,
+	y: 2.5d,
+	shape: "diamond",
+	description: "+1 выстрел с основной стрелой",
+	text: [
+		"Максимум &64&f уровень."
+	],
+	dependencies: [
+		"4295dcdf"
+	],
+	tasks: [{
+		uid: "2ee15ec9",
+		type: "item",
+		title: "Мульти-выстрел",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 46s
+				}]
+			},
+			id: "minecraft:enchanted_book"
+		}]
+	}],
+	rewards: [{
+		uid: "e78f85f5",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 46s
+				}]
+			},
+			id: "minecraft:enchanted_book"
+		}
+	}]
+}

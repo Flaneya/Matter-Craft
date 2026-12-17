@@ -1,0 +1,12 @@
+{
+	title: "Инструментарий",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:stick"
+	},
+	always_invisible: 0b,
+	group: 740630231,
+	default_quest_shape: "diamond"
+}

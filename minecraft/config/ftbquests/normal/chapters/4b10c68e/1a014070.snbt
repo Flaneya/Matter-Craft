@@ -1,0 +1,32 @@
+{
+	x: 0.5d,
+	y: 0.0d,
+	description: "Отсылка на &3Half-Life",
+	tasks: [{
+		uid: "e5388bb4",
+		type: "item",
+		items: [{
+			item: "hbm:machine_microwave"
+		}]
+	}],
+	rewards: [{
+		uid: "b4611e08",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_steel"
+		}
+	},
+	{
+		uid: "816b492d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_advanced_alloy"
+		}
+	}]
+}

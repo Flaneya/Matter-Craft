@@ -1,0 +1,46 @@
+{
+	title: "Метеорит",
+	icon: "galacticraftcore:fallen_meteor",
+	x: -1.0d,
+	y: 1.0d,
+	shape: "diamond",
+	description: "Добываеться &3алмазной киркой&f",
+	text: [
+		"Нужен для множества &3крафтов&f.",
+		"Падают метеориты на &3луне&f."
+	],
+	or_tasks: 1b,
+	tasks: [{
+		uid: "318bb783",
+		type: "item",
+		items: [{
+			id: "galacticraftcore:meteoric_iron_raw",
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Count: 1b
+		}]
+	},
+	{
+		uid: "547b4722",
+		type: "item",
+		items: [{
+			id: "galacticraftcore:fallen_meteor",
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Count: 1b
+		}]
+	}],
+	rewards: [{
+		uid: "b6d2bf50",
+		type: "item",
+		item: {
+			id: "galacticraftcore:meteoric_iron_raw",
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Count: 1b
+		}
+	}]
+}

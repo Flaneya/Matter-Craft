@@ -1,0 +1,25 @@
+{
+	x: -8.5d,
+	y: 5.5d,
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"70df330f"
+	],
+	tasks: [{
+		uid: "852e63cb",
+		type: "item",
+		items: [{
+			item: "hbm:fire_door"
+		}]
+	}],
+	rewards: [{
+		uid: "05aaf8c0",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:block_steel"
+		}
+	}]
+}

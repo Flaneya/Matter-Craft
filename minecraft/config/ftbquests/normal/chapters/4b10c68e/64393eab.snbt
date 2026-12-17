@@ -1,0 +1,23 @@
+{
+	x: -9.5d,
+	y: -1.0d,
+	description: "Инструкция по созданию и прокачку метеоритного меча",
+	tasks: [{
+		uid: "68425a4a",
+		type: "item",
+		items: [{
+			item: "hbm:book_guide_book 1 2"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "16bad87d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:powder_meteorite"
+		}
+	}]
+}

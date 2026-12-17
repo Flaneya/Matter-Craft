@@ -1,0 +1,69 @@
+{
+	x: 6.0d,
+	y: 0.0d,
+	description: "&3Замораживает&7 воду",
+	dependencies: [
+		"bc7adb52",
+		"9d16036b",
+		"db7b154e"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "93b7fcdd",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 14s,
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Facing: 3b,
+				Level: 0b,
+				SideCache: [B;
+					1b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				]
+			},
+			id: "thermalexpansion:machine"
+		}]
+	}],
+	rewards: [{
+		uid: "f0fefbac",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "ace4a259",
+		type: "item",
+		item: {
+			Damage: 129s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	},
+	{
+		uid: "00754e47",
+		type: "item",
+		item: {
+			Damage: 128s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 2
+	}]
+}

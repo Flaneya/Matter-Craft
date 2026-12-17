@@ -1,0 +1,41 @@
+{
+	title: "Убийство &3шалкеров",
+	x: 0.0d,
+	y: -0.5d,
+	shape: "diamond",
+	description: "Берёт из статистики персонажа",
+	dependencies: [
+		"b78a94d0"
+	],
+	tasks: [{
+		uid: "fd0c2f86",
+		type: "kill",
+		title: "Убийство &610&3 шалкеров",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:purple_shulker_box"
+		},
+		entity: "minecraft:shulker",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "49b37bea",
+		type: "item",
+		auto: "enabled",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:purple_shulker_box"
+		},
+		random_bonus: 4
+	},
+	{
+		uid: "bd5514ef",
+		type: "xp_levels",
+		auto: "enabled",
+		xp_levels: 1
+	}]
+}

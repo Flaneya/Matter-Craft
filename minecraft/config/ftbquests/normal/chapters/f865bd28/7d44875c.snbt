@@ -1,0 +1,37 @@
+{
+	title: "Убийство &3эндермитов",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:ender_pearl"
+	},
+	x: 0.0d,
+	y: 0.5d,
+	shape: "diamond",
+	description: "Берёт из статистики персонажа",
+	text: [
+		"Спавниться при множеством использовании эндер перлов."
+	],
+	can_repeat: 1b,
+	hide: 1b,
+	tasks: [{
+		uid: "44a2d160",
+		type: "kill",
+		title: "Убийство &65 &3ендермитов",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:ender_pearl"
+		},
+		entity: "minecraft:endermite",
+		value: 5L
+	}],
+	rewards: [{
+		uid: "6af676bf",
+		type: "xp_levels",
+		auto: "enabled",
+		xp_levels: 1
+	}]
+}

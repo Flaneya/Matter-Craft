@@ -1,0 +1,15 @@
+{
+	title: "AE2 Stuff",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "ae2stuff:wireless_kit"
+	},
+	description: [
+		"Некоторые улучшеные механизмы мода."
+	],
+	always_invisible: 0b,
+	group: 1407061675,
+	default_quest_shape: "rsquare"
+}

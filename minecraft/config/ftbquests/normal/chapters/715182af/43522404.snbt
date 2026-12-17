@@ -1,0 +1,41 @@
+{
+	x: -6.5d,
+	y: -1.0d,
+	description: "Используются для передачи &3тепла&f.",
+	text: [
+		"Проводимость &65&f",
+		"Изоляция &6400&f"
+	],
+	dependencies: [
+		"bbe1ebfa"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "bcd67b28",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 6s,
+			tag: {
+				tier: 1
+			},
+			id: "mekanism:transmitter"
+		}]
+	}],
+	rewards: [{
+		uid: "1612f4dc",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 6s,
+			tag: {
+				tier: 1
+			},
+			id: "mekanism:transmitter"
+		}
+	}]
+}

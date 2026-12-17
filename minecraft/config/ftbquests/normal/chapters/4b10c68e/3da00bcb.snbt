@@ -1,0 +1,21 @@
+{
+	x: -7.0d,
+	y: -3.5d,
+	tasks: [{
+		uid: "49f88923",
+		type: "item",
+		items: [{
+			item: "hbm:crane_splitter"
+		}]
+	}],
+	rewards: [{
+		uid: "54ebc2bd",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:crane_splitter"
+		}
+	}]
+}

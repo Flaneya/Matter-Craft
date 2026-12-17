@@ -1,0 +1,33 @@
+{
+	x: -1.0d,
+	y: 0.5d,
+	description: "Кот?",
+	dependencies: [
+		"a940c39a"
+	],
+	tasks: [{
+		uid: "bfffd6eb",
+		type: "item",
+		items: [{
+			tag: {
+				isMouseDown: 0,
+				isAltDown: 0
+			},
+			Count: 1b,
+			id: "hbm:gun_thompson"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "de646584",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_tungsten"
+		},
+		count: 4
+	}]
+}

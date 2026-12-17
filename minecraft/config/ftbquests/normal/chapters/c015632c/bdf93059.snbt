@@ -1,0 +1,38 @@
+{
+	x: -1.0d,
+	y: 2.5d,
+	description: "Для механизмов.",
+	dependencies: [
+		"3566351a",
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "0db8b5df",
+		type: "item",
+		items: [{
+			item: "thermalexpansion:frame"
+		}]
+	}],
+	rewards: [{
+		uid: "0cb0cda0",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "20d2788a",
+		type: "item",
+		item: {
+			Damage: 129s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

@@ -1,0 +1,50 @@
+{
+	x: 3.0d,
+	y: 4.0d,
+	description: "Хранит &3жидкость",
+	text: [
+		"Можно &3усилить&f набором обновлений."
+	],
+	dependencies: [
+		"3566351a",
+		"5e74dfd5",
+		"8d544542"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "bab8f958",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				RSControl: 0b,
+				Level: 0b
+			},
+			id: "thermalexpansion:tank"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "cb078b75",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "8d9d6443",
+		type: "item",
+		item: {
+			Damage: 128s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

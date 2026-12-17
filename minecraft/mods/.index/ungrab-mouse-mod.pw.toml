@@ -1,0 +1,54 @@
+filename = 'ungrabmouse-2.2.jar'
+name = 'Ungrab Mouse Mod'
+side = 'both'
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [
+    '1.10',
+    '1.10-Snapshot',
+    '1.10.1',
+    '1.10.2',
+    '1.11',
+    '1.11-Snapshot',
+    '1.11.1',
+    '1.11.2',
+    '1.12',
+    '1.12-Snapshot',
+    '1.12.1',
+    '1.12.2',
+    '1.7.10',
+    '1.7.2',
+    '1.7.4',
+    '1.7.5',
+    '1.7.6',
+    '1.7.7',
+    '1.7.8',
+    '1.7.9',
+    '1.8',
+    '1.8-Snapshot',
+    '1.8.1',
+    '1.8.2',
+    '1.8.3',
+    '1.8.4',
+    '1.8.5',
+    '1.8.6',
+    '1.8.7',
+    '1.8.8',
+    '1.8.9',
+    '1.9',
+    '1.9-Snapshot',
+    '1.9.1',
+    '1.9.2',
+    '1.9.3',
+    '1.9.4'
+]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'f75ce8ae56dfc1144cd5db90b6d9d69aa9bd3a81'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 2520652
+project-id = 285381

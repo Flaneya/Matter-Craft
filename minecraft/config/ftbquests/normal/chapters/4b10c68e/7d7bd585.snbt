@@ -1,0 +1,21 @@
+{
+	x: 3.0d,
+	y: 3.0d,
+	tasks: [{
+		uid: "6287bbea",
+		type: "item",
+		items: [{
+			item: "hbm:machine_transformer_dnt"
+		}]
+	}],
+	rewards: [{
+		uid: "030e937a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:machine_transformer_dnt"
+		}
+	}]
+}

@@ -1,0 +1,36 @@
+{
+	x: -3.0d,
+	y: -1.0d,
+	shape: "diamond",
+	description: "Отсылка на &3Doom",
+	tasks: [{
+		uid: "014851d9",
+		type: "item",
+		items: [{
+			tag: {
+				flashlightActive: 0,
+				isMouseDown: 0,
+				reload: -1,
+				isReloading: 0,
+				magazineType: 0,
+				magazine: 2,
+				isAltDown: 0
+			},
+			id: "hbm:gun_jshotgun"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "d0d85674",
+		type: "item",
+		item: {
+			id: "hbm:ammo_12gauge_du",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		},
+		count: 4
+	}]
+}

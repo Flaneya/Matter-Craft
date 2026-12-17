@@ -1,0 +1,23 @@
+{
+	x: 6.5d,
+	y: -4.0d,
+	description: "Маленький взрыв, выпускает много фейерверков что вызовет понижение фпс",
+	tasks: [{
+		uid: "dc25deb6",
+		type: "item",
+		items: [{
+			item: "hbm:grenade_tau"
+		}]
+	}],
+	rewards: [{
+		uid: "8cf86b67",
+		type: "item",
+		item: {
+			id: "hbm:grenade_tau",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

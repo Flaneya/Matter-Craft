@@ -1,0 +1,62 @@
+{
+	x: -2.0d,
+	y: -1.0d,
+	description: "Наилутшее средство выработки &3энергии&f.",
+	text: [
+		"Тратит энергию на создания &3тепла&f.",
+		"Выводить тепло можно &3теплопроводом&f.",
+		"Можна задать количество создания тепла но и погдощения энергии увеличеться и увеличиться &2+Хранения энергии&f."
+	],
+	dependencies: [
+		"ed20a1c1"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "86dedddc",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 4s,
+			tag: {
+				mekData: {}
+			},
+			id: "mekanism:machineblock3"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "efe33c33",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		},
+		count: 2
+	},
+	{
+		uid: "0fd690fa",
+		type: "item",
+		item: {
+			Damage: 6s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	},
+	{
+		uid: "d61fc2cc",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

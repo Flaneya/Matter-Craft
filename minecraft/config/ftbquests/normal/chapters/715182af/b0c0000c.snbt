@@ -1,0 +1,45 @@
+{
+	x: -3.0d,
+	y: 0.0d,
+	description: "Обединяет &42&f газа в &21&f.",
+	dependencies: [
+		"a940c39a",
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "ca9fd789",
+		type: "item",
+		items: [{
+			Damage: 2s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock2"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "e29e9228",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		},
+		count: 2
+	},
+	{
+		uid: "9ad1969c",
+		type: "item",
+		item: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 2
+	}]
+}

@@ -1,0 +1,56 @@
+{
+	x: 1.0d,
+	y: 2.5d,
+	description: "Защищает блоки от &3ломания&7 и &3большинства взрывов",
+	text: [
+		"Чтоб связать блоки поменяйте режим ключа на &3персиковый&f &3ПКМ&f.",
+		"&3Shift&f + &3ПКМ&f на блок и на блоки которые хотите связать.",
+		"Нужна энергия для защиты блоков."
+	],
+	dependencies: [
+		"c3cdd909",
+		"325ee34f",
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "14e185f2",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:block_protector"
+		}]
+	}],
+	rewards: [{
+		uid: "9136e270",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "fa74c915",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:obsidian"
+		}
+	},
+	{
+		uid: "a2ffa320",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:shield_template_block"
+		}
+	}]
+}

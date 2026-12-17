@@ -1,0 +1,32 @@
+{
+	x: 4.0d,
+	y: 2.0d,
+	description: "Lv&c3",
+	dependencies: [
+		"6b553c01",
+		"8b6810ce"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "04e8a1b9",
+		type: "item",
+		items: [{
+			Damage: 2s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:upgrade"
+		}]
+	}],
+	rewards: [{
+		uid: "0d1872f2",
+		type: "item",
+		item: {
+			Damage: 165s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

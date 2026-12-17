@@ -1,0 +1,34 @@
+{
+	x: -1.5d,
+	y: -0.5d,
+	shape: "diamond",
+	dependencies: [
+		"f3f937bc"
+	],
+	tasks: [{
+		uid: "3d85a9b7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				charge: 5000000L
+			},
+			id: "hbm:hev_plate"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "bb7233f9",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:plate_armor_hev"
+		},
+		count: 2
+	}]
+}

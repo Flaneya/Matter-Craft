@@ -1,0 +1,23 @@
+{
+	x: -8.5d,
+	y: -1.0d,
+	description: "Решение проблем",
+	tasks: [{
+		uid: "7c4d19d2",
+		type: "item",
+		items: [{
+			item: "hbm:book_guide_book 1 3"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "666646dc",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:fuse"
+		}
+	}]
+}

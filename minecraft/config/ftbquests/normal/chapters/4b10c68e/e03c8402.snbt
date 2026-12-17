@@ -1,0 +1,25 @@
+{
+	x: -6.5d,
+	y: 3.0d,
+	description: "В описании предмета описаны затраты",
+	tasks: [{
+		uid: "a8f5ad95",
+		type: "item",
+		items: [{
+			item: "hbm:template_folder"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "cb14c46f",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:dye"
+		}
+	}]
+}

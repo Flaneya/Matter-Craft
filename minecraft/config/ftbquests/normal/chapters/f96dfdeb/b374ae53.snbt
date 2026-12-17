@@ -1,0 +1,54 @@
+{
+	icon: {
+		Damage: 160s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "thermalfoundation:material"
+	},
+	x: 0.5d,
+	y: 1.5d,
+	description: "В &3индукционой плавильни&f --> 1 &3железо&f + 4 &3угля&f",
+	dependencies: [
+		"a85191d9",
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "e39fbfac",
+		type: "item",
+		title: "Любая &3сталь&f",
+		icon: {
+			Damage: 160s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotSteel"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotSteel"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "5445be60",
+		type: "item",
+		item: {
+			Damage: 160s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

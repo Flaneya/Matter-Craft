@@ -1,0 +1,67 @@
+{
+	title: "&eАвстралий",
+	icon: "hbm:ore_australium",
+	x: 3.0d,
+	y: -0.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "97090b56",
+		type: "item",
+		title: "&eАвстралиевая&f руда",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ore_australium"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreAustralium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreAustralium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "fdc6fc76",
+		type: "item",
+		title: "&eАвстралиевый&f слиток",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_australium"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotAustralium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotAustralium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "05aefa1b",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_australium"
+		}
+	}]
+}

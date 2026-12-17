@@ -1,0 +1,30 @@
+{
+	x: -1.5d,
+	y: -2.0d,
+	description: "Не ломает блоки, отравляет при контакте",
+	dependencies: [
+		"c2fc2708"
+	],
+	tasks: [{
+		uid: "ee6d387f",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_if_mystery",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "c35caf05",
+		type: "item",
+		item: {
+			id: "hbm:grenade_if_mystery",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

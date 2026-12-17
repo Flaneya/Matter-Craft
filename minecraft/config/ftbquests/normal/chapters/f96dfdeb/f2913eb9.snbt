@@ -1,0 +1,45 @@
+{
+	x: 6.5d,
+	y: -0.5d,
+	shape: "diamond",
+	description: "Даёт шанс, что после смерти предмет не выпадет из владельца",
+	text: [
+		"Максимум &63&f уровень."
+	],
+	dependencies: [
+		"4295dcdf"
+	],
+	tasks: [{
+		uid: "bbd6f100",
+		type: "item",
+		title: "Печать души",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 53s
+				}]
+			},
+			id: "minecraft:enchanted_book"
+		}]
+	}],
+	rewards: [{
+		uid: "98ceb661",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 53s
+				}]
+			},
+			id: "minecraft:enchanted_book"
+		}
+	}]
+}

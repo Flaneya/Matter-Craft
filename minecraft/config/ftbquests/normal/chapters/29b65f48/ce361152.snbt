@@ -1,0 +1,30 @@
+{
+	x: 4.0d,
+	y: -5.0d,
+	description: "Прыгает",
+	dependencies: [
+		"205cf2c3"
+	],
+	tasks: [{
+		uid: "f958cba8",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_breach",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "92b6715c",
+		type: "item",
+		item: {
+			id: "hbm:grenade_breach",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

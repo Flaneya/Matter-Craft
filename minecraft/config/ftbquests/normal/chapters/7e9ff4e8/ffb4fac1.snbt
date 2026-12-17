@@ -1,0 +1,23 @@
+{
+	x: -3.0d,
+	y: 3.0d,
+	description: "Взрыв больше динамита",
+	tasks: [{
+		uid: "c214ef6c",
+		type: "item",
+		items: [{
+			item: "hbm:ammo_grenade_he"
+		}]
+	}],
+	rewards: [{
+		uid: "487b4ceb",
+		type: "item",
+		item: {
+			id: "hbm:ammo_grenade_he",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

@@ -1,0 +1,40 @@
+{
+	x: 1.5d,
+	y: -2.5d,
+	description: "Ёмкость &53.2 GRF&f",
+	text: [
+		"Нужен &3индукционной матрице&f."
+	],
+	dependencies: [
+		"2f099fe4"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "86e1653e",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 3s,
+			tag: {
+				tier: 1
+			},
+			id: "mekanism:basicblock2"
+		}]
+	}],
+	rewards: [{
+		uid: "f3ae4f7d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 3s,
+			tag: {
+				tier: 1
+			},
+			id: "mekanism:basicblock2"
+		}
+	}]
+}

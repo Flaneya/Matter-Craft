@@ -1,0 +1,61 @@
+{
+	title: "Динамический &3резервуар&f жидкости",
+	icon: {
+		Damage: 10s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "mekanism:basicblock"
+	},
+	x: 2.0d,
+	y: 0.0d,
+	description: "Минимальна структура &23x3x3&f.",
+	text: [
+		"По рёбрам ставить блок &3динамический резервуар&f.",
+		"На стене ставить &3динамический вентиль&f.",
+		"Можна ставить как стену &3структурное стекло&f.",
+		"Вмещает &21 728 000Mb&f -> &23x3x3&f.",
+		"Вмещает &28 000 000Mb&f -> &65x5x5&f.",
+		"Вмещает &221 952 000Mb&f -> &47x7x7&f."
+	],
+	dependencies: [
+		"754b7117"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "59e26bb4",
+		type: "item",
+		items: [{
+			item: "mekanism:basicblock 1 9"
+		}],
+		count: 20L
+	},
+	{
+		uid: "0e4dcbcb",
+		type: "item",
+		items: [{
+			item: "mekanism:basicblock 1 11"
+		}],
+		count: 2L
+	},
+	{
+		uid: "50b435e3",
+		type: "item",
+		items: [{
+			item: "mekanism:basicblock 1 10"
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "82ed2616",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 7
+	}]
+}

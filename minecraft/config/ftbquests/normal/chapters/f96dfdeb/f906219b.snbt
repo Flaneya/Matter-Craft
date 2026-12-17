@@ -1,0 +1,42 @@
+{
+	x: 4.5d,
+	y: -3.0d,
+	description: "Запихнуть в &3компактор",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"8d544542"
+	],
+	tasks: [{
+		uid: "1d326263",
+		type: "item",
+		items: [{
+			Damage: 336s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalexpansion:augment"
+		}]
+	}],
+	rewards: [{
+		uid: "19fd52bb",
+		type: "item",
+		item: {
+			Damage: 162s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 2
+	},
+	{
+		uid: "da0b77a2",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:emerald"
+		}
+	}]
+}

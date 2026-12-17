@@ -1,0 +1,44 @@
+{
+	title: "Убйство &3кибер-зомби",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "cyberware:cybereyes"
+	},
+	x: 0.0d,
+	y: 1.5d,
+	shape: "diamond",
+	description: "Берёт из статистики персонажа",
+	can_repeat: 1b,
+	tasks: [{
+		uid: "9a7e4a4d",
+		type: "kill",
+		title: "Убить &610 &3кибер-зомби",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "cyberware:cybereyes"
+		},
+		entity: "cyberware:cyberzombie",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "23ab9046",
+		type: "item",
+		auto: "enabled",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "cyberware:katana"
+		}
+	},
+	{
+		uid: "f59c7fe9",
+		type: "xp_levels",
+		auto: "enabled",
+		xp_levels: 1
+	}]
+}

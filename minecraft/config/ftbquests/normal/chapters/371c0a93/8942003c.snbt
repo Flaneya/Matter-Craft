@@ -1,0 +1,29 @@
+{
+	x: -0.5d,
+	y: -5.0d,
+	description: "Даёт &3насыщение III&f",
+	dependencies: [
+		"99cd859f"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "f3438caf",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:saturationplus_module"
+		}]
+	}],
+	rewards: [{
+		uid: "8540a60c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

@@ -1,0 +1,48 @@
+{
+	title: "Розовый краситель",
+	icon: "minecraft:dye 1 9",
+	x: -3.5d,
+	y: -1.5d,
+	description: "Для покраса и разделения",
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "0da26da4",
+		type: "item",
+		items: [{
+			item: "minecraft:double_plant 1 5"
+		}]
+	},
+	{
+		uid: "f0755e4a",
+		type: "item",
+		items: [{
+			item: "minecraft:red_flower 1 7"
+		}]
+	},
+	{
+		uid: "21e6965d",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:flower_0 1 6"
+		}]
+	},
+	{
+		uid: "74422351",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:flower_0 1 13"
+		}]
+	},
+	{
+		uid: "2a01bbf5",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:flower_1 1 3"
+		}]
+	}],
+	rewards: [{
+		uid: "8339c621",
+		type: "item",
+		item: "minecraft:dye 1 9"
+	}]
+}

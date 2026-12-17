@@ -1,0 +1,30 @@
+{
+	x: 2.0d,
+	y: -3.0d,
+	description: "Маленький взрыв +Поджигает",
+	dependencies: [
+		"6223f751"
+	],
+	tasks: [{
+		uid: "85407703",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_lemon",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "fe8e41f2",
+		type: "item",
+		item: {
+			id: "hbm:grenade_lemon",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

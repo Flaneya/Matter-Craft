@@ -1,0 +1,24 @@
+{
+	title: "Советы",
+	x: 1.5d,
+	y: 0.0d,
+	description: "Примечание: убрано ограничени на члишком много уровней на наковальне",
+	text: [
+		"TileEntity не должен стоять на границах чанков",
+		"Сундуки не ставить на границе чанков",
+		"Много фасадов тоже много нагружают"
+	],
+	dependencies: [
+		"c544e37f"
+	],
+	tasks: [{
+		uid: "f1ea11f5",
+		type: "checkmark",
+		icon: "minecraft:book"
+	}],
+	rewards: [{
+		uid: "15cc35fb",
+		type: "item",
+		item: "minecraft:carrot"
+	}]
+}

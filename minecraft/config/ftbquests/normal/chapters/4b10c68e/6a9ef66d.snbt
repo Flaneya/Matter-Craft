@@ -1,0 +1,20 @@
+{
+	x: -4.0d,
+	y: 1.0d,
+	description: "Создание разных сплавов",
+	dependencies: [
+		"61136aad"
+	],
+	tasks: [{
+		uid: "95492fe0",
+		type: "item",
+		items: [{
+			item: "hbm:machine_difurnace_off"
+		}]
+	}],
+	rewards: [{
+		uid: "45a939f9",
+		type: "item",
+		item: "hbm:ingot_copper"
+	}]
+}

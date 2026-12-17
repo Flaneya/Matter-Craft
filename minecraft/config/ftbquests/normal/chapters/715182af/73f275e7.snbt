@@ -1,0 +1,36 @@
+{
+	x: 3.0d,
+	y: -1.0d,
+	description: "Использует &540 RF/t&f.",
+	text: [
+		"Хранит &516 kRF&f.",
+		"Выкачивает &3воду&f, даже если есть один источник.",
+		"Модификатор &3фильтр&f, берёт тяжёлую воду из воды.",
+		"Максимально использует &3400 RF/t&f."
+	],
+	dependencies: [
+		"ef1a169e",
+		"754b7117",
+		"7778e3cd"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "c8dfdb8f",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock 1 12"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6ce8e780",
+		type: "item",
+		item: {
+			Damage: 12s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock"
+		}
+	}]
+}

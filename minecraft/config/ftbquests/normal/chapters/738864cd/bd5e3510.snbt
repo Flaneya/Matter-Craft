@@ -1,0 +1,35 @@
+{
+	title: "Яйцо &3дракона&f",
+	x: 0.0d,
+	y: 0.0d,
+	description: "Телепортируеться при ударе по нему",
+	text: [
+		"Выпадет когда упадёт на нетвёрдый блок таких как факел.",
+		"Выпадет если сдвинуть поршнем."
+	],
+	dependencies: [
+		"d78445a4"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "f3c27db9",
+		type: "item",
+		title: "Яйцо &3дракона&f",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:dragon_egg"
+		}]
+	}],
+	rewards: [{
+		uid: "9ce23d48",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:chorus_flower"
+		}
+	}]
+}

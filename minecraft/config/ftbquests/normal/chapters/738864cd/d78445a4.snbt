@@ -1,0 +1,41 @@
+{
+	title: "Убийство &3эндер-дракона&f",
+	icon: {
+		Damage: 5s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:skull"
+	},
+	x: 0.0d,
+	y: 1.0d,
+	description: "Последний этап ванильного майнкрафта",
+	dependencies: [
+		"b78a94d0"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "4a4eb6b9",
+		type: "kill",
+		title: "Убийство &3эндер-дракона&f",
+		icon: {
+			Damage: 5s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:skull"
+		},
+		entity: "minecraft:ender_dragon",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "8308923c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:dragon_egg"
+		}
+	}]
+}

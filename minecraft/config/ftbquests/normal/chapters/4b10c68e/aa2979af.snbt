@@ -1,0 +1,24 @@
+{
+	x: -8.0d,
+	y: 4.5d,
+	text: [
+		"7x6 открываеться от редстоуна"
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"70df330f"
+	],
+	tasks: [{
+		uid: "7caf5ca0",
+		type: "item",
+		items: [{
+			item: "hbm:large_vehicle_door"
+		}]
+	}],
+	rewards: [{
+		uid: "98ffafe1",
+		type: "item",
+		item: "hbm:ingot_steel",
+		count: 2
+	}]
+}

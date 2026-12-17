@@ -1,0 +1,30 @@
+{
+	x: 9.5d,
+	y: -3.0d,
+	description: "Раскидывает взрывы +Радиация на местах взрывов",
+	dependencies: [
+		"6511e5a2"
+	],
+	tasks: [{
+		uid: "4bebf3e3",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_schrabidium",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "4f4270d7",
+		type: "item",
+		item: {
+			id: "hbm:grenade_schrabidium",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

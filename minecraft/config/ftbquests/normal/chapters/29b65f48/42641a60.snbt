@@ -1,0 +1,23 @@
+{
+	x: 3.0d,
+	y: -3.0d,
+	description: "Маленький взрыв",
+	tasks: [{
+		uid: "1043401c",
+		type: "item",
+		items: [{
+			item: "hbm:grenade_generic"
+		}]
+	}],
+	rewards: [{
+		uid: "d0196434",
+		type: "item",
+		item: {
+			id: "hbm:grenade_generic",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

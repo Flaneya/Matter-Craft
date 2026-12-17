@@ -1,0 +1,42 @@
+{
+	x: -7.5d,
+	y: 2.0d,
+	description: "Используются для передачи &3газов&f.",
+	text: [
+		"Ёмкость &3256 mB&f.",
+		"Скорость откачки &364 mB/t&f."
+	],
+	dependencies: [
+		"754b7117",
+		"3566351a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "68072f15",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 2s,
+			tag: {
+				tier: 0
+			},
+			id: "mekanism:transmitter"
+		}]
+	}],
+	rewards: [{
+		uid: "70466dc5",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 2s,
+			tag: {
+				tier: 0
+			},
+			id: "mekanism:transmitter"
+		}
+	}]
+}

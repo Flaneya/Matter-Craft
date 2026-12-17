@@ -1,0 +1,16 @@
+filename = '_supermartijn642corelib-1.1.18a-forge-mc1.12.jar'
+name = "SuperMartijn642's Core Lib"
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12', '1.12.1', '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '835268d0a4cb883fb26ccff5ca0ec6d45171ed88'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6863699
+project-id = 454372

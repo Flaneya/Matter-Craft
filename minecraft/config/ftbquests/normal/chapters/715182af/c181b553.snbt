@@ -1,0 +1,34 @@
+{
+	x: -3.5d,
+	y: -3.5d,
+	description: "Хранит: &b4 096&7 однотипных предметов.",
+	dependencies: [
+		"05bf5fef"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "c2d885c3",
+		type: "item",
+		items: [{
+			Damage: 6s,
+			tag: {
+				tier: 0
+			},
+			id: "mekanism:basicblock"
+		}]
+	}],
+	rewards: [{
+		uid: "7dd6ba3c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 6s,
+			tag: {
+				tier: 0
+			},
+			id: "mekanism:basicblock"
+		}
+	}]
+}

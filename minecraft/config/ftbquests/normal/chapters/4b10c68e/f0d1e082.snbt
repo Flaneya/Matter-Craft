@@ -1,0 +1,24 @@
+{
+	x: 3.0d,
+	y: 1.0d,
+	description: "Отсылка на &3Half-Life",
+	tasks: [{
+		uid: "e3742726",
+		type: "item",
+		items: [{
+			item: "hbm:crystal_xen"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "1a54cac6",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_euphemium"
+		}
+	}]
+}

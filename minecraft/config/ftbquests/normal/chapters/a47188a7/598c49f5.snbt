@@ -1,0 +1,30 @@
+{
+	x: 4.5d,
+	y: -2.0d,
+	dependencies: [
+		"76767a39"
+	],
+	tasks: [{
+		uid: "17055a89",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:liquidator_helmet"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "83d14f81",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_rubber"
+		},
+		count: 2
+	}]
+}

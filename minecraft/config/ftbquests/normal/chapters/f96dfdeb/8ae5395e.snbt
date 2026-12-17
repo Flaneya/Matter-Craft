@@ -1,0 +1,43 @@
+{
+	x: 3.5d,
+	y: -2.0d,
+	description: "Запихнуть в &3реагентный генератор",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"0450ee78"
+	],
+	tasks: [{
+		uid: "b21f578d",
+		type: "item",
+		items: [{
+			Damage: 688s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalexpansion:augment"
+		}]
+	}],
+	rewards: [{
+		uid: "c79aa448",
+		type: "item",
+		item: {
+			Damage: 1026s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	},
+	{
+		uid: "7c35c589",
+		type: "item",
+		item: {
+			Damage: 165s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 2
+	}]
+}

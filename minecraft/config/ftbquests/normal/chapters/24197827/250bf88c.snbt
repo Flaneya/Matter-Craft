@@ -1,0 +1,76 @@
+{
+	title: "&cКиноварь",
+	icon: {
+		id: "hbm:ore_cinnebar",
+		Count: 1b,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		}
+	},
+	x: 4.0d,
+	y: -1.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "b6b31e54",
+		type: "item",
+		title: "Любая руда &cкиновари",
+		icon: {
+			id: "hbm:ore_cinnebar",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreCinnabar"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreCinnabar"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "43d7f0b8",
+		type: "item",
+		title: "Любая &cкиноварь",
+		icon: {
+			id: "hbm:cinnebar",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "gemCinnabar"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any gemCinnabar"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "f1d04f74",
+		type: "item",
+		item: {
+			id: "hbm:cinnebar",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

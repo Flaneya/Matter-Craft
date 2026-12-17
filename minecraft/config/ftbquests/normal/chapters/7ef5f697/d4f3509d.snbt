@@ -1,0 +1,32 @@
+{
+	x: 0.0d,
+	y: -3.0d,
+	description: "Отсылка на &3Terraria",
+	dependencies: [
+		"f3f2a3ba",
+		"8330b0fa"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "235b699b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:chlorophyte_pickaxe"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "70b85e8d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_fiberglass"
+		}
+	}]
+}

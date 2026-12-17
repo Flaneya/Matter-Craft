@@ -1,0 +1,38 @@
+{
+	x: 5.0d,
+	y: 2.5d,
+	description: "Для крафта &3эндериумных слитков",
+	text: [
+		"И для крафта &3энддер жемчуг&f."
+	],
+	dependencies: [
+		"7778e3cd"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "ecaa3a53",
+		type: "item",
+		items: [{
+			tag: {
+				Amount: 1000,
+				FluidName: "ender"
+			},
+			id: "forge:bucketfilled"
+		}],
+		ignore_damage: 1b
+	}],
+	rewards: [{
+		uid: "c7d5ddcb",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				Amount: 1000,
+				FluidName: "ender"
+			},
+			id: "forge:bucketfilled"
+		}
+	}]
+}

@@ -1,0 +1,55 @@
+{
+	icon: {
+		Damage: 163s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "thermalfoundation:material"
+	},
+	x: 1.5d,
+	y: 1.5d,
+	description: "3 &3меди&f и 1 &3олово&f",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"5e74dfd5",
+		"a77ed13f"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "406c4adc",
+		type: "item",
+		title: "Любая &3бронза&f",
+		icon: {
+			Damage: 163s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotBronze"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotBronze"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "e3997373",
+		type: "item",
+		item: {
+			Damage: 163s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

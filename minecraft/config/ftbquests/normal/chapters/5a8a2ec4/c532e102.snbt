@@ -1,0 +1,21 @@
+{
+	x: -3.5d,
+	y: 3.0d,
+	tasks: [{
+		uid: "597215c6",
+		type: "item",
+		items: [{
+			item: "hbm:bottle_nuka"
+		}]
+	}],
+	rewards: [{
+		uid: "da70cea5",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:bottle_nuka"
+		}
+	}]
+}

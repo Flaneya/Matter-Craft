@@ -1,0 +1,30 @@
+{
+	x: -1.5d,
+	y: 0.5d,
+	description: "&3ЛКМ&7 для изменение вида блока",
+	text: [
+		"&3ПКМ&f для выбора внешности блока."
+	],
+	dependencies: [
+		"a940c39a"
+	],
+	tasks: [{
+		uid: "89769a69",
+		type: "item",
+		items: [{
+			item: "chisel:chisel_iron"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "890d96ce",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

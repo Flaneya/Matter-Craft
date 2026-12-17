@@ -1,0 +1,44 @@
+{
+	x: 0.5d,
+	y: 2.5d,
+	description: "Визуализирует &3МЕ&7 сеть и показыват сколько на линии МЕ &3каналов",
+	dependencies: [
+		"caab4687",
+		"4b970a10"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "c0fbfdc8",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ae2stuff:visualiser"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "8b3b9699",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 2
+	},
+	{
+		uid: "f46c25fc",
+		type: "item",
+		item: {
+			Damage: 12s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:material"
+		}
+	}]
+}

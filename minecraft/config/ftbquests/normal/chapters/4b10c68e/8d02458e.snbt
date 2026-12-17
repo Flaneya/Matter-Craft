@@ -1,0 +1,31 @@
+{
+	x: 1.0d,
+	y: -1.5d,
+	shape: "diamond",
+	dependencies: [
+		"d08c7fdc"
+	],
+	tasks: [{
+		uid: "079f3e93",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:inf_water_mk2"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6be74778",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_steel"
+		},
+		count: 2
+	}]
+}

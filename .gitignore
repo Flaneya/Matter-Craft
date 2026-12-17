@@ -1,0 +1,22 @@
+# Prism Launcher machine-specific instance settings
+/instance.cfg
+
+# Per-user Minecraft state
+/minecraft/options*.txt
+/minecraft/usercache.json
+/minecraft/usernamecache.json
+/minecraft/time.history
+/minecraft/TombManyGraves/
+/minecraft/config/cherishedworlds/favorites.dat
+
+# Logs and generated runtime caches
+/minecraft/*.log
+/minecraft/*.dll
+/minecraft/vintagefix/
+/minecraft/config/brandon3055/ResourceCache/
+/minecraft/config/cleanroom_load_timings.dat
+/minecraft/config/tconstruct_oredictcache.dat
+
+# OS metadata
+.DS_Store
+Thumbs.db

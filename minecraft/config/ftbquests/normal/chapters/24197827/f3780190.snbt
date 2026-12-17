@@ -1,0 +1,56 @@
+{
+	title: "Неодим",
+	icon: "hbm:ore_depth_nether_neodymium",
+	x: 3.0d,
+	y: 1.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "bc08ae7b",
+		type: "item",
+		title: "Неодимовая руда",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreNeodymium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreNeodymium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "f882bab2",
+		type: "item",
+		title: "Неодимовый слиток",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotNeodymium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotNeodymium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "6e33680f",
+		type: "item",
+		item: {
+			id: "hbm:ingot_neodymium",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

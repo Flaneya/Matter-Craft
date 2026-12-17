@@ -1,0 +1,18 @@
+{
+	x: 0.5d,
+	y: 6.0d,
+	description: "Для крафтов всяких компонентов и ракет",
+	tasks: [{
+		uid: "caae9646",
+		type: "item",
+		items: [{
+			item: "hbm:machine_arc_welder"
+		}]
+	}],
+	rewards: [{
+		uid: "69b2e38d",
+		type: "item",
+		item: "hbm:ingot_tungsten",
+		count: 2
+	}]
+}

@@ -1,0 +1,33 @@
+{
+	x: -1.0d,
+	y: 2.0d,
+	description: "Имеет &3буфер&7 предметов",
+	text: [
+		"&3Голубой&f - вход.",
+		"&3Персиковый&f - выход."
+	],
+	dependencies: [
+		"e503b76a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "7c7a4da4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:item_filter"
+		}]
+	}],
+	rewards: [{
+		uid: "e5fa5472",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		}
+	}]
+}

@@ -1,0 +1,22 @@
+{
+	x: 0.0d,
+	y: 4.0d,
+	description: "Отсылка на &3The Binding of Isaac",
+	tasks: [{
+		uid: "85809cdb",
+		type: "item",
+		items: [{
+			item: "hbm:chocolate_milk"
+		}]
+	}],
+	rewards: [{
+		uid: "deaa6c09",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:chocolate_milk"
+		}
+	}]
+}

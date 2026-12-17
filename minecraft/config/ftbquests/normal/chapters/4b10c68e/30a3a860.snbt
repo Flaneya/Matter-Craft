@@ -1,0 +1,21 @@
+{
+	x: -4.0d,
+	y: -2.5d,
+	tasks: [{
+		uid: "afbc2140",
+		type: "item",
+		items: [{
+			item: "hbm:barrel_steel"
+		}]
+	}],
+	rewards: [{
+		uid: "e082aec0",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:barrel_steel"
+		}
+	}]
+}

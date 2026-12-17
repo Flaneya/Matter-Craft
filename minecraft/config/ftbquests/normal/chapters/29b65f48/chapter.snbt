@@ -1,0 +1,12 @@
+{
+	title: "Бомбы",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "hbm:nuke_man"
+	},
+	always_invisible: 0b,
+	group: 1259390606,
+	default_quest_shape: "rsquare"
+}

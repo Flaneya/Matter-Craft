@@ -1,0 +1,34 @@
+{
+	x: 0.0d,
+	y: 0.5d,
+	description: "Быстро выращивает &3семена",
+	text: [
+		"Меньше нагружает комп`ютер.",
+		"Можна &3ускорить&f.",
+		"И &3автоматизировать&f."
+	],
+	dependencies: [
+		"6729c89a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "510ea2d9",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ae2stuff:grower"
+		}]
+	}],
+	rewards: [{
+		uid: "37177196",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ae2stuff:grower"
+		}
+	}]
+}

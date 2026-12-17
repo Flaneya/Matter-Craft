@@ -1,0 +1,30 @@
+{
+	title: "Наковальня &92&f Уровня",
+	x: -3.0d,
+	y: 2.0d,
+	description: "2 Уровень -  Разблокируются рецепты Сборочной машины, Хромых крыльев, Титановой обшивки для брони и большинство вариантов 5мм, 5.56мм, .44 магнум, .50BMG, а также картечи 4, 12 и 20 калибра. Однако, пули из звёздного металла сделать нельзя.",
+	dependencies: [
+		"8fc57090"
+	],
+	tasks: [{
+		uid: "d87a3091",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:anvil_steel"
+		}]
+	}],
+	rewards: [{
+		uid: "b9723dc7",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_steel"
+		},
+		count: 3
+	}]
+}

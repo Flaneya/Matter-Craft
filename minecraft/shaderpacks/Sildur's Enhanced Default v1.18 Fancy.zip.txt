@@ -1,0 +1,9 @@
+#Mon Jan 05 22:15:18 EET 2026
+Godrays=false
+Refractions=false
+SSAO=false
+TAA=false
+grays_quality=1
+shadowDistance=90.0
+shadowMapResolution=1024
+skyReflection=false

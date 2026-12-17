@@ -1,0 +1,42 @@
+{
+	x: 4.5d,
+	y: 3.0d,
+	description: "&3Верстак&f + взаемодействие с хранилищем.",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"f16a7b03",
+		"a71826d7"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "685eced5",
+		type: "item",
+		items: [{
+			Damage: 360s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:part"
+		}]
+	}],
+	rewards: [{
+		uid: "e403d135",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "e5ebdcdc",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

@@ -1,0 +1,42 @@
+{
+	x: 0.0d,
+	y: 1.5d,
+	description: "Соединяет 2 &3беспроводных соединителя",
+	dependencies: [
+		"a940c39a",
+		"4b970a10"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "89fd2c3d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ae2stuff:wireless_kit"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "4a1f48a2",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "6267f492",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:material"
+		}
+	}]
+}

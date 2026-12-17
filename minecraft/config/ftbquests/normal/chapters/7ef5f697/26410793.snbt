@@ -1,0 +1,30 @@
+{
+	x: -1.5d,
+	y: -1.5d,
+	shape: "rsquare",
+	description: "Активирует структуры",
+	text: [
+		"Из слитков делает пластины.",
+		"А руду переделывает в пыль.",
+		"Можно впихнуть в Omniwand"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "84171c93",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:tool"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6456f689",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

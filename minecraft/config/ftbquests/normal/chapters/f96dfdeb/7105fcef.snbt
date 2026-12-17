@@ -1,0 +1,32 @@
+{
+	x: 1.5d,
+	y: -2.0d,
+	description: "Запихнуть в &3центробежный разделитель",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"9d16036b",
+		"8d544542"
+	],
+	tasks: [{
+		uid: "f06214cc",
+		type: "item",
+		items: [{
+			Damage: 416s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalexpansion:augment"
+		}]
+	}],
+	rewards: [{
+		uid: "7c56c0bd",
+		type: "item",
+		item: {
+			Damage: 162s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

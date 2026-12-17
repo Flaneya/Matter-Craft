@@ -1,0 +1,35 @@
+{
+	x: 5.0d,
+	y: 0.5d,
+	description: "Для крафта &3синаловых слитков",
+	dependencies: [
+		"7778e3cd"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "0de18587",
+		type: "item",
+		items: [{
+			tag: {
+				Amount: 1000,
+				FluidName: "redstone"
+			},
+			id: "forge:bucketfilled"
+		}],
+		ignore_damage: 1b
+	}],
+	rewards: [{
+		uid: "0e51fdc5",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				Amount: 1000,
+				FluidName: "redstone"
+			},
+			id: "forge:bucketfilled"
+		}
+	}]
+}

@@ -1,0 +1,56 @@
+{
+	x: 0.0d,
+	y: -1.0d,
+	description: "Потребляет &3водород&f или &3этилен&f.",
+	text: [
+		"&3Водород&f можно получить от &3электролитического сепаратора&f залив &3воды&f.",
+		"Вырабатывает из водорода&f --> &58 kRF/t&f.",
+		"Вырабатывает из &3этилен&f --> &57.89 kRF/t&f."
+	],
+	dependencies: [
+		"ef1a169e",
+		"754b7117"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "f76d2ee8",
+		type: "item",
+		items: [{
+			item: "mekanismgenerators:generator 1 3"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "c2fe5c2d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		}
+	},
+	{
+		uid: "89168222",
+		type: "item",
+		item: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	},
+	{
+		uid: "74e7b6d4",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 2
+	}]
+}

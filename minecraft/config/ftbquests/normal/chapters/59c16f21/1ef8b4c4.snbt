@@ -1,0 +1,25 @@
+{
+	x: -1.5d,
+	y: 1.0d,
+	description: "&3Анулирует&7 урон от падения",
+	hide: 1b,
+	tasks: [{
+		uid: "6cf75148",
+		type: "item",
+		items: [{
+			item: "tconstruct:slime_boots"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "a76e62cd",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:slime_ball"
+		},
+		count: 3
+	}]
+}

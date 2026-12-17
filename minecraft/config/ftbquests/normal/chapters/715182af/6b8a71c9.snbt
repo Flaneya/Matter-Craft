@@ -1,0 +1,36 @@
+{
+	x: -1.5d,
+	y: -3.5d,
+	description: "Хранит: &632 768&f однотипных педметов.",
+	dependencies: [
+		"0732a27a"
+	],
+	tasks: [{
+		uid: "a06ae96d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 6s,
+			tag: {
+				tier: 2
+			},
+			id: "mekanism:basicblock"
+		}]
+	}],
+	rewards: [{
+		uid: "7aa31fc3",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 6s,
+			tag: {
+				tier: 2
+			},
+			id: "mekanism:basicblock"
+		}
+	}]
+}

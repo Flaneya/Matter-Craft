@@ -1,0 +1,34 @@
+{
+	x: 3.5d,
+	y: 1.5d,
+	description: "Ядро плавильни со своим интерфейсом",
+	text: [
+		"Ставить только на любую &3стену&7 плавильни.",
+		"Можно подключить трубы для залива или отлива жидкости."
+	],
+	dependencies: [
+		"51faa69c"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "377fb546",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:smeltery_controller"
+		}]
+	}],
+	rewards: [{
+		uid: "b906b131",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:materials"
+		},
+		count: 2
+	}]
+}

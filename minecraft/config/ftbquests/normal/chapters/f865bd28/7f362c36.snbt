@@ -1,0 +1,61 @@
+{
+	title: "Убийство &3зомби",
+	icon: {
+		Damage: 2s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:skull"
+	},
+	x: -2.0d,
+	y: 1.0d,
+	shape: "diamond",
+	description: "Берёт из статистики персонажа",
+	can_repeat: 1b,
+	hide: 1b,
+	tasks: [{
+		uid: "6d782614",
+		type: "kill",
+		title: "Убийство &625 &3зомби",
+		icon: {
+			Damage: 2s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:skull"
+		},
+		entity: "minecraft:zombie",
+		value: 25L
+	}],
+	rewards: [{
+		uid: "be9f7b50",
+		type: "item",
+		auto: "enabled",
+		item: {
+			Damage: 2s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:skull"
+		}
+	},
+	{
+		uid: "faa91a31",
+		type: "item",
+		auto: "enabled",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:rotten_flesh"
+		},
+		count: 10,
+		random_bonus: 10
+	},
+	{
+		uid: "6c97ab6d",
+		type: "xp_levels",
+		auto: "enabled",
+		xp_levels: 1
+	}]
+}

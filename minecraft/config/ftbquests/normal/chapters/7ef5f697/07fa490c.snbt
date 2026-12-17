@@ -1,0 +1,33 @@
+{
+	x: 1.5d,
+	y: -1.0d,
+	dependencies: [
+		"fd56b87a",
+		"9eef9e2e"
+	],
+	tasks: [{
+		uid: "6fb02ec6",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				charge: 500000000L
+			},
+			id: "hbm:drax"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "1b03daa0",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_desh"
+		}
+	}]
+}

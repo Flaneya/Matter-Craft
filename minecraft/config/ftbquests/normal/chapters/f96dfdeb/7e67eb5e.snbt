@@ -1,0 +1,27 @@
+{
+	x: 5.0d,
+	y: -0.5d,
+	description: "Нужен для &3лесопилки",
+	dependencies: [
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "0c63b944",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 657"
+		}]
+	}],
+	rewards: [{
+		uid: "ec7ed202",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 2
+	}]
+}

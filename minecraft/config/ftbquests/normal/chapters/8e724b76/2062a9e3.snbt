@@ -1,0 +1,27 @@
+{
+	x: 0.0d,
+	y: 0.5d,
+	description: "Поставить на него робота-хирурга.",
+	dependencies: [
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "48bebc81",
+		type: "item",
+		items: [{
+			item: "cyberware:surgery_chamber"
+		}]
+	}],
+	rewards: [{
+		uid: "e252bee1",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 7
+	}]
+}

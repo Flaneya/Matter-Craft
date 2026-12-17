@@ -1,0 +1,96 @@
+{
+	title: "Индукционная матрица",
+	icon: {
+		Damage: 1s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "mekanism:basicblock2"
+	},
+	x: 2.0d,
+	y: 1.0d,
+	description: "Минимальна структура &23x4x3&f.",
+	text: [
+		"Вмещает &2400MRF&f -> &23x4x3&f."
+	],
+	dependencies: [
+		"754b7117",
+		"ed20a1c1"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "d9d82887",
+		type: "item",
+		items: [{
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:basicblock2"
+		}],
+		count: 32L
+	},
+	{
+		uid: "c9a213bc",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 3s,
+			tag: {
+				tier: 0
+			},
+			id: "mekanism:basicblock2"
+		}]
+	},
+	{
+		uid: "d51a35c2",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 4s,
+			tag: {
+				tier: 0
+			},
+			id: "mekanism:basicblock2"
+		}]
+	},
+	{
+		uid: "b3d3a209",
+		type: "item",
+		items: [{
+			Damage: 2s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:basicblock2"
+		}],
+		count: 2L
+	}],
+	rewards: [{
+		uid: "f01db83e",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 10
+	},
+	{
+		uid: "a5b7585e",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		},
+		count: 8
+	}]
+}

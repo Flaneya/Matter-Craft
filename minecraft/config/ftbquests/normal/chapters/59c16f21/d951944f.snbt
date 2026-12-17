@@ -1,0 +1,27 @@
+{
+	x: 0.5d,
+	y: -1.5d,
+	description: "Невидимая рамка",
+	dependencies: [
+		"3566351a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "3fbb647e",
+		type: "item",
+		items: [{
+			item: "tconstruct:fancy_frame 1 6"
+		}]
+	}],
+	rewards: [{
+		uid: "63721319",
+		type: "item",
+		item: {
+			Damage: 6s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:fancy_frame"
+		}
+	}]
+}

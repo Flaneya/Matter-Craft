@@ -1,0 +1,28 @@
+{
+	x: 1.5d,
+	y: 1.0d,
+	description: "Самые быстрые рельсы в сборке.",
+	dependencies: [
+		"19571faf"
+	],
+	tasks: [{
+		uid: "4c7d8ba2",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:rail_booster"
+		}]
+	}],
+	rewards: [{
+		uid: "59329f5b",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:rail_booster"
+		}
+	}]
+}

@@ -1,0 +1,29 @@
+{
+	x: 2.0d,
+	y: 0.0d,
+	description: "Пережарить в печке",
+	dependencies: [
+		"3415b5d4"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "81c3880a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:soil"
+		}]
+	}],
+	rewards: [{
+		uid: "b309d3f9",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:soil"
+		}
+	}]
+}

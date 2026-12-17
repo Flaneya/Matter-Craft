@@ -1,0 +1,50 @@
+{
+	x: 1.0d,
+	y: -1.0d,
+	description: "&6Литий&f --> &2Тритий&f.",
+	dependencies: [
+		"754b7117",
+		"ef1a169e"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "de9f0c96",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock3 1 1"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "75aeda1e",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		}
+	},
+	{
+		uid: "d54e3c4f",
+		type: "item",
+		item: {
+			Damage: 2s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	},
+	{
+		uid: "d0b02809",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

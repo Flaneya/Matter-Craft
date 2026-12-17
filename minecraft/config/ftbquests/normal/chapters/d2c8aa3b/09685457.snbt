@@ -1,0 +1,73 @@
+{
+	x: 2.5d,
+	y: 2.0d,
+	description: "Использует &540RF/t&f",
+	text: [
+		"Максимально использует &59.6kRF/t&f.",
+		"Режим &1Авто-выброс&f - сзади машины выталкивает предметы",
+		"Режим &2Сбор&f - забирает предметы сверху для замены блоков что он копает",
+		"Режим &5Шёлковое касание&f - добывает блок так как он и поставлен в мире",
+		"Копать \"0\" - показывает сколько блоков он будет копать"
+	],
+	dependencies: [
+		"06afc9af",
+		"652e1ea0"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "4b8462c2",
+		type: "item",
+		items: [{
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "57b89269",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 4
+	},
+	{
+		uid: "fea5a1b9",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 3
+	},
+	{
+		uid: "d9c6af3e",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		}
+	},
+	{
+		uid: "58872aa1",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		},
+		count: 2
+	}]
+}

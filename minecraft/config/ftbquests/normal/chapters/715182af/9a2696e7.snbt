@@ -1,0 +1,38 @@
+{
+	x: 4.5d,
+	y: -1.0d,
+	description: "Используетт &520 RF/t&f",
+	text: [
+		"Создаёт разные &3Схемы&f.",
+		"Делает разные &3Сплавы&f."
+	],
+	dependencies: [
+		"a940c39a",
+		"ef1a169e",
+		"4f9e33b9",
+		"0e57f410"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "2e1bdc83",
+		type: "item",
+		items: [{
+			Damage: 8s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "b4331ba8",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

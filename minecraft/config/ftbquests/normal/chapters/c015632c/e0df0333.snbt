@@ -1,0 +1,35 @@
+{
+	x: 3.5d,
+	y: -1.0d,
+	description: "Вмещает &627&7 слотов",
+	dependencies: [
+		"b07aff69"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "0c69eaba",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 2s,
+			tag: {
+				Accessible: 1b
+			},
+			id: "thermalexpansion:satchel"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "a017cddd",
+		type: "item",
+		item: {
+			Damage: 161s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

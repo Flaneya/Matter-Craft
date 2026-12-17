@@ -1,0 +1,33 @@
+{
+	x: 2.5d,
+	y: -0.5d,
+	description: "Сохраняет &3чанк&f с механизмом загруженными.",
+	dependencies: [
+		"caab4687",
+		"a940c39a",
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "b2c672ad",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:anchorupgrade"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "47661060",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		}
+	}]
+}

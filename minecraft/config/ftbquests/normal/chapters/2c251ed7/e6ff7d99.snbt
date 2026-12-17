@@ -1,0 +1,27 @@
+{
+	x: -2.5d,
+	y: -4.0d,
+	shape: "rsquare",
+	description: "Железный уровень инструмента",
+	hide: 1b,
+	tasks: [{
+		uid: "fa6c049b",
+		type: "item",
+		items: [{
+			item: "mekanismtools:stonepaxel"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "957b76d6",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:cobblestone"
+		},
+		count: 2
+	}]
+}

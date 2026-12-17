@@ -1,0 +1,32 @@
+{
+	x: 0.5d,
+	y: -2.0d,
+	description: "Запихнуть в &3дистилятор",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"0450ee78"
+	],
+	tasks: [{
+		uid: "4fcf18a9",
+		type: "item",
+		items: [{
+			Damage: 369s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalexpansion:augment"
+		}]
+	}],
+	rewards: [{
+		uid: "b4589475",
+		type: "item",
+		item: {
+			Damage: 165s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 2
+	}]
+}

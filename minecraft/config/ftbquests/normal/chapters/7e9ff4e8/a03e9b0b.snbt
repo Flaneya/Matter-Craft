@@ -1,0 +1,29 @@
+{
+	x: -2.5d,
+	y: -0.5d,
+	shape: "diamond",
+	description: "Отсылка на &3Doom",
+	text: [
+		"Изменяет &3FOV&f Игрока"
+	],
+	tasks: [{
+		uid: "acb261ba",
+		type: "item",
+		items: [{
+			item: "hbm:chainsaw"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "99051002",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_steel"
+		},
+		count: 4
+	}]
+}

@@ -1,0 +1,11 @@
+{
+	x: -3.0d,
+	y: -2.5d,
+	tasks: [{
+		uid: "8a915348",
+		type: "item",
+		items: [{
+			item: "minecraft:double_plant 1 1"
+		}]
+	}]
+}

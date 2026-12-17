@@ -1,0 +1,22 @@
+{
+	x: 1.0d,
+	y: 2.0d,
+	shape: "diamond",
+	tasks: [{
+		uid: "e44c6f2b",
+		type: "item",
+		items: [{
+			item: "hbm:pill_herbal"
+		}]
+	}],
+	rewards: [{
+		uid: "bd9669fe",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:pill_herbal"
+		}
+	}]
+}

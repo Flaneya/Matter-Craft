@@ -1,0 +1,26 @@
+{
+	x: -1.0d,
+	y: -4.0d,
+	description: "&3Декоративный&7 блок",
+	text: [
+		"Защита от &3динамита&f.",
+		"Защита от &3радиации&f."
+	],
+	tasks: [{
+		uid: "e6786fa6",
+		type: "item",
+		items: [{
+			item: "hbm:brick_concrete"
+		}]
+	}],
+	rewards: [{
+		uid: "667c9512",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:brick_concrete"
+		}
+	}]
+}

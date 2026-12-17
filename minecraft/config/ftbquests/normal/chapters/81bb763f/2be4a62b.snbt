@@ -1,0 +1,73 @@
+{
+	title: "Рюкзак &3кальмара&f",
+	x: -1.0d,
+	y: 1.5d,
+	description: "Находясь у воды даёт ефект &3водное дыхание&7 и &3ночного зрения",
+	dependencies: [
+		"aac785f1"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "87fc63c5",
+		type: "item",
+		items: [{
+			Damage: 62s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "travelersbackpack:travelers_backpack"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "e4ef2b13",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:leather"
+		}
+	},
+	{
+		uid: "566c8874",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:glass"
+		},
+		count: 2
+	},
+	{
+		uid: "b9e1fc2f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "8025e4bc",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:wool"
+		}
+	},
+	{
+		uid: "c6aa4d60",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:dye"
+		}
+	}]
+}

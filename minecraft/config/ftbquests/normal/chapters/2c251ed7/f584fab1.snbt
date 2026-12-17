@@ -1,0 +1,19 @@
+{
+	x: 6.0d,
+	y: -3.5d,
+	description: "Портативная версия сунда края",
+	tasks: [{
+		uid: "b59ca4a8",
+		type: "item",
+		items: [{
+			item: "enderstorage:ender_pouch"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "4aee030c",
+		type: "item",
+		item: "minecraft:ender_eye"
+	}]
+}

@@ -1,0 +1,47 @@
+{
+	icon: {
+		Damage: 1024s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "thermalfoundation:material"
+	},
+	x: -1.0d,
+	y: 0.5d,
+	description: "&3Сера&7 + &3Огненая пыль&7 + &3редстоун",
+	dependencies: [
+		"f93b41a6",
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "c7cc0078",
+		type: "item",
+		title: "Любой &3пиротеум&f",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "dustPyrotheum"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any dustPyrotheum"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "376ee745",
+		type: "item",
+		item: {
+			Damage: 1024s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

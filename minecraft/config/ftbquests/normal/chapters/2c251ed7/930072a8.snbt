@@ -1,0 +1,40 @@
+{
+	title: "&3Сенсор&f времни года",
+	x: 4.0d,
+	y: 0.0d,
+	description: "При наступлении сезона подаёт сигнал редстоуна",
+	dependencies: [
+		"dfed4283"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "adb78277",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "sereneseasons:season_sensor_spring"
+		}]
+	}],
+	rewards: [{
+		uid: "c64803fe",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:quartz"
+		}
+	},
+	{
+		uid: "8123b409",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:glass"
+		}
+	}]
+}

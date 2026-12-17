@@ -1,0 +1,26 @@
+{
+	x: 0.0d,
+	y: 0.0d,
+	description: "Руководство по моду &3Tinker Construct&f",
+	hide: 1b,
+	size: 1.5d,
+	tasks: [{
+		uid: "67fcbeed",
+		type: "item",
+		items: [{
+			item: "tconstruct:book"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "0501aef4",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:paper"
+		}
+	}]
+}

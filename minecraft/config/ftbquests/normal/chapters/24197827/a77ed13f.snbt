@@ -1,0 +1,73 @@
+{
+	title: "&3Олово",
+	icon: "thermalfoundation:ore 1 1",
+	x: -3.5d,
+	y: 0.0d,
+	shape: "diamond",
+	description: "Y:&620&7-&655",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "501ed973",
+		type: "item",
+		title: "Любой слиток &3олова&f",
+		icon: {
+			Damage: 129s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotTin"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotTin"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "7105dded",
+		type: "item",
+		title: "Любая &3оловяная&f руда",
+		icon: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:ore"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreTin"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreTin"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "4d1474e0",
+		type: "item",
+		team_reward: 0b,
+		item: {
+			Damage: 129s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

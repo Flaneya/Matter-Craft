@@ -1,0 +1,60 @@
+{
+	title: "Убийство &3пауков",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:spider_eye"
+	},
+	x: -1.5d,
+	y: -0.5d,
+	shape: "diamond",
+	description: "Берёт из статистики персонажа",
+	can_repeat: 1b,
+	hide: 1b,
+	tasks: [{
+		uid: "034f1d77",
+		type: "kill",
+		title: "Убийство &65&f &3пауков&f",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:spider_eye"
+		},
+		entity: "minecraft:spider",
+		value: 25L
+	}],
+	rewards: [{
+		uid: "ac5bf72f",
+		type: "item",
+		auto: "enabled",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:spider_eye"
+		},
+		count: 10,
+		random_bonus: 10
+	},
+	{
+		uid: "b620926b",
+		type: "item",
+		auto: "enabled",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:string"
+		},
+		count: 10,
+		random_bonus: 10
+	},
+	{
+		uid: "fda709d5",
+		type: "xp_levels",
+		auto: "enabled",
+		xp_levels: 1
+	}]
+}

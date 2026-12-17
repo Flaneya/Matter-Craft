@@ -1,0 +1,24 @@
+{
+	x: -2.0d,
+	y: -4.0d,
+	shape: "diamond",
+	tasks: [{
+		uid: "54c877da",
+		type: "item",
+		items: [{
+			item: "hbm:cobalt_hoe"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "44511ffa",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_cobalt"
+		}
+	}]
+}

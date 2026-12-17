@@ -1,0 +1,42 @@
+{
+	x: 1.5d,
+	y: 4.0d,
+	description: "Передаёт - &3энергию&f, &3жидкость&f, &3тепло&f, &3газы&f и &3предметы&f.",
+	dependencies: [
+		"c0448e89"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "71069624",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock3"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "ee7d63c9",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 3
+	},
+	{
+		uid: "5c359e05",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		},
+		count: 2
+	}]
+}

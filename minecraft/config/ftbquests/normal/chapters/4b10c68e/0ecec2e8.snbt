@@ -1,0 +1,24 @@
+{
+	x: -4.0d,
+	y: 3.0d,
+	description: "Электрическая",
+	text: [
+		"Может за раз 3 предмета переплавить"
+	],
+	dependencies: [
+		"61136aad"
+	],
+	tasks: [{
+		uid: "0de8b1b3",
+		type: "item",
+		items: [{
+			item: "hbm:furnace_steel"
+		}]
+	}],
+	rewards: [{
+		uid: "08e97598",
+		type: "item",
+		item: "hbm:ingot_steel",
+		count: 2
+	}]
+}

@@ -1,0 +1,32 @@
+{
+	x: 2.5d,
+	y: -2.0d,
+	description: "Запихнуть в &3вулканический пресс",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"0450ee78"
+	],
+	tasks: [{
+		uid: "feb0053d",
+		type: "item",
+		items: [{
+			Damage: 497s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalexpansion:augment"
+		}]
+	}],
+	rewards: [{
+		uid: "4c4e7d08",
+		type: "item",
+		item: {
+			Damage: 133s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 2
+	}]
+}

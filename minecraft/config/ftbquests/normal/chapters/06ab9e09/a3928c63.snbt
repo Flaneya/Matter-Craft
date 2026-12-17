@@ -1,0 +1,27 @@
+{
+	title: "Синий",
+	icon: "biomesoplenty:blue_dye",
+	x: -2.0d,
+	y: 0.0d,
+	description: "Для покраски и разделения",
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "f1eb9471",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:mushroom 1 2"
+		}]
+	},
+	{
+		uid: "1df80e19",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:flower_1 1 2"
+		}]
+	}],
+	rewards: [{
+		uid: "b304bf3e",
+		type: "item",
+		item: "biomesoplenty:blue_dye"
+	}]
+}

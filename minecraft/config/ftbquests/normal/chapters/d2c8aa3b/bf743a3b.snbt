@@ -1,0 +1,46 @@
+{
+	x: -2.0d,
+	y: 1.0d,
+	description: "Летает на &3Водороде&f.",
+	text: [
+		"&2+Броня&f"
+	],
+	dependencies: [
+		"8d32c347"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "6767ffac",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:armoredjetpack"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6e8869f2",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		}
+	},
+	{
+		uid: "cb74e440",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 3
+	}]
+}

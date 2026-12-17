@@ -1,0 +1,33 @@
+{
+	x: 2.0d,
+	y: 3.5d,
+	shape: "diamond",
+	description: "Отсылка на &3The Binding of Isaac",
+	text: [
+		"Взрывает ваш пукан"
+	],
+	dependencies: [
+		"ab6ddd87"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "cd29bbf1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:med_ipecac"
+		}]
+	}],
+	rewards: [{
+		uid: "8e0a46af",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

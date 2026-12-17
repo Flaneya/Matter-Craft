@@ -1,0 +1,31 @@
+{
+	x: 6.5d,
+	y: -4.5d,
+	description: "Нужны для входа в &3энд&f",
+	text: [
+		"Можно пустить на чар \"Бесконечность\""
+	],
+	dependencies: [
+		"f93b41a6"
+	],
+	tasks: [{
+		uid: "e2265e92",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:ender_eye"
+		}]
+	}],
+	rewards: [{
+		uid: "57abef56",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:ender_eye"
+		}
+	}]
+}

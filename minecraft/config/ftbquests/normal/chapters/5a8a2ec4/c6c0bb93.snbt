@@ -1,0 +1,32 @@
+{
+	x: 4.0d,
+	y: 3.5d,
+	description: "Необычный способ прожарки.",
+	dependencies: [
+		"d411dacb"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "dbe1f0c3",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:marshmallow_roasted"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "848c66b8",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:coal_block"
+		},
+		count: 32
+	}]
+}

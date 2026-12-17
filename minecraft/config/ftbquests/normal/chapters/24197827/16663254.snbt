@@ -1,0 +1,61 @@
+{
+	title: "&bСеребро",
+	icon: "thermalfoundation:ore 1 2",
+	x: -4.5d,
+	y: 1.0d,
+	shape: "diamond",
+	description: "Y:&68&7-&640",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "cc913690",
+		type: "item",
+		title: "Любой слиток &bсеребра",
+		icon: "thermalfoundation:material 1 130",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotSilver"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotSilver"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "816ef223",
+		type: "item",
+		title: "Любая &bсеребряная&f руда",
+		icon: "thermalfoundation:ore 1 2",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreSilver"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreSilver"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "57b02cb3",
+		type: "item",
+		title: "&bСеребряный&f слиток",
+		item: {
+			Damage: 130s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

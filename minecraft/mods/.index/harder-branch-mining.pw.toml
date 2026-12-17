@@ -1,0 +1,16 @@
+filename = 'HarderBranchMining-1.12.2-2.0.0.17.jar'
+name = 'Harder Branch Mining'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '34660c87f6e5be45309b88b9bbd9742c87c74cbc'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5630006
+project-id = 361427

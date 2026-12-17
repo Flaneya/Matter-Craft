@@ -1,0 +1,60 @@
+{
+	icon: {
+		id: "hbm:ore_meteor_starmetal",
+		Count: 1b,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		}
+	},
+	x: 1.0d,
+	y: 0.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "907098c4",
+		type: "item",
+		title: "Руда &9звёздного метала",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreStarmetal"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreStarmetal"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "9579ef57",
+		type: "item",
+		title: "&9Звёздный метал",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotStarmetal"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotStarmetal"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "fb708907",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_starmetal"
+		}
+	}]
+}

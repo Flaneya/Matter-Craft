@@ -1,0 +1,21 @@
+{
+	x: 1.5d,
+	y: 1.0d,
+	text: [
+		"Есть и будут колекционые квесты с неплохой наградой"
+	],
+	dependencies: [
+		"c544e37f"
+	],
+	tasks: [{
+		uid: "1a24683f",
+		type: "checkmark",
+		title: "Колекции",
+		icon: "minecraft:poisonous_potato"
+	}],
+	rewards: [{
+		uid: "5ec15efd",
+		type: "item",
+		item: "minecraft:potato"
+	}]
+}

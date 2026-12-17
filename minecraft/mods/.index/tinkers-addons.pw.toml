@@ -1,0 +1,16 @@
+filename = "Tinkers' Addons-1.12.1-1.0.7.jar"
+name = "Tinkers' Addons"
+side = 'both'
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.12.1', '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'a47604126f4eb8642f7d572fead28cfc008e602d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 2476626
+project-id = 245549

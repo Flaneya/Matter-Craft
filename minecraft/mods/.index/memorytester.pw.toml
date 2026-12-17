@@ -1,0 +1,16 @@
+filename = 'MemoryTester-0.4.2.jar'
+name = 'MemoryTester'
+side = 'both'
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '1f37067815ab2be1d9d0c3b443c5dc403ed67d4d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 2683370
+project-id = 295736

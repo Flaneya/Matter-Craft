@@ -1,0 +1,46 @@
+{
+	x: -5.0d,
+	y: 4.0d,
+	description: "&e300HE &7за 1 использование",
+	dependencies: [
+		"70df330f"
+	],
+	tasks: [{
+		uid: "7455f7eb",
+		type: "item",
+		items: [{
+			item: "hbm:machine_shredder"
+		}]
+	}],
+	rewards: [{
+		uid: "46ae30b2",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_steel"
+		},
+		count: 2
+	},
+	{
+		uid: "8397c3b4",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_red_copper"
+		}
+	},
+	{
+		uid: "da052bd7",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

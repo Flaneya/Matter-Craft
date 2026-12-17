@@ -1,0 +1,26 @@
+{
+	x: -1.0d,
+	y: -4.0d,
+	description: "Нужен для &3зелий",
+	text: [
+		"Время роста &63&f минуты &650 секунд&f."
+	],
+	tasks: [{
+		uid: "e3464a6e",
+		type: "item",
+		title: "&3Нарост&f из незера",
+		items: [{
+			item: "minecraft:nether_wart"
+		}]
+	}],
+	rewards: [{
+		uid: "3a1d253c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:nether_wart"
+		}
+	}]
+}

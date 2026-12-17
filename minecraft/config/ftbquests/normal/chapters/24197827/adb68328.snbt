@@ -1,0 +1,69 @@
+{
+	title: "Редкоземелье",
+	icon: "hbm:ore_rare",
+	x: 2.0d,
+	y: -1.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "914ea2c9",
+		type: "item",
+		title: "Любая редкоземельная руда",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ore_rare"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreRareEarth"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreRareEarth"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "857a5855",
+		type: "item",
+		title: "Любой редкоземельный кусок",
+		icon: {
+			id: "hbm:rare_earth_chunk",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "gemRareEarth"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any gemRareEarth"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "0e9d83bd",
+		type: "item",
+		item: {
+			id: "hbm:rare_earth_chunk",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

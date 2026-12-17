@@ -1,0 +1,84 @@
+{
+	title: "Реактор",
+	icon: {
+		Damage: 1s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "mekanismgenerators:reactor"
+	},
+	x: 3.0d,
+	y: 1.0d,
+	description: "Он окутан загадочными обстоятельствами",
+	dependencies: [
+		"754b7117"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "c533ea63",
+		type: "item",
+		items: [{
+			item: "mekanismgenerators:reactor 1 1"
+		}],
+		count: 41L
+	},
+	{
+		uid: "e7de86a0",
+		type: "item",
+		items: [{
+			item: "mekanismgenerators:reactor"
+		}]
+	},
+	{
+		uid: "7aca915d",
+		type: "item",
+		items: [{
+			item: "mekanismgenerators:reactor 1 2"
+		}],
+		count: 6L
+	},
+	{
+		uid: "789dce86",
+		type: "item",
+		items: [{
+			item: "mekanismgenerators:reactorglass 1 1"
+		}]
+	},
+	{
+		uid: "dfd4c367",
+		type: "item",
+		items: [{
+			item: "mekanismgenerators:reactorglass"
+		}],
+		count: 18L
+	},
+	{
+		uid: "ccf3033e",
+		type: "item",
+		items: [{
+			tag: {
+				mekData: {
+					stored: {
+						gasName: "fusionfuel",
+						amount: 10
+					}
+				}
+			},
+			id: "mekanismgenerators:hohlraum"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "edd91c2e",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 40
+	}]
+}

@@ -1,0 +1,32 @@
+{
+	x: 4.5d,
+	y: 3.0d,
+	description: "&3Телепортирует&f к телепортам этого мода.",
+	dependencies: [
+		"ed20a1c1"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "a721ae69",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:portableteleporter"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "b09e3d23",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		},
+		count: 2
+	}]
+}

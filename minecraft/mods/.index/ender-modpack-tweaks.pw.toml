@@ -1,0 +1,16 @@
+filename = 'endermodpacktweaks-0.5.11.jar'
+name = "Ender's Modpack Tweaks"
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '9801a73bd35843668ebaf9da0ba2237eba204c78'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6973315
+project-id = 1221029

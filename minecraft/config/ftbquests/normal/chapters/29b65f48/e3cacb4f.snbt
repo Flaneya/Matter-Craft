@@ -1,0 +1,30 @@
+{
+	x: -3.0d,
+	y: -4.5d,
+	description: "Визуально раскидывает блоки",
+	dependencies: [
+		"c2fc2708"
+	],
+	tasks: [{
+		uid: "1f505c59",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_if_he",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "190b0e27",
+		type: "item",
+		item: {
+			id: "hbm:grenade_if_he",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

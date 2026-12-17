@@ -1,0 +1,43 @@
+{
+	x: 1.0d,
+	y: 0.0d,
+	description: "Использует &580 RF/t&f.",
+	text: [
+		"Максимально использует &51.6 kRF/t&f.",
+		"&6Вода&f + &5Взвесь *Руда*&f --> &2Очищеный взвесь *Руда*&f."
+	],
+	dependencies: [
+		"754b7117",
+		"ef1a169e"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "668128e5",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 7"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "0318f892",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		}
+	},
+	{
+		uid: "0582d85a",
+		type: "item",
+		item: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

@@ -1,0 +1,31 @@
+{
+	x: 3.0d,
+	y: -0.5d,
+	description: "Ускоряет механизм &3рыболова",
+	dependencies: [
+		"cb94f96f"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "7ed1349b",
+		type: "item",
+		items: [{
+			Damage: 2s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:bait"
+		}]
+	}],
+	rewards: [{
+		uid: "95fe3f26",
+		type: "item",
+		item: {
+			Damage: 2s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:bait"
+		}
+	}]
+}

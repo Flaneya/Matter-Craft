@@ -1,0 +1,28 @@
+{
+	title: "3x &3Черепа исушителя&f",
+	x: -1.5d,
+	y: 0.0d,
+	description: "Нужно убить &3скелета исушителя",
+	text: [
+		"Нужен для убийства &3визера&f."
+	],
+	tasks: [{
+		uid: "addc98ec",
+		type: "item",
+		items: [{
+			item: "minecraft:skull 1 1"
+		}],
+		count: 3L
+	}],
+	rewards: [{
+		uid: "4f998d4d",
+		type: "item",
+		item: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:skull"
+		}
+	}]
+}

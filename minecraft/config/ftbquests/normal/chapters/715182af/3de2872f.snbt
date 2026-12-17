@@ -1,0 +1,41 @@
+{
+	x: -6.5d,
+	y: 1.0d,
+	description: "Используются для транспортировки &3предметов&f.",
+	text: [
+		"Скорость &32 m/s&f.",
+		"Скорость откачки &332 m/s&f."
+	],
+	dependencies: [
+		"b4cbf4c7"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "568c136a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 3s,
+			tag: {
+				tier: 1
+			},
+			id: "mekanism:transmitter"
+		}]
+	}],
+	rewards: [{
+		uid: "a3cfce6b",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 3s,
+			tag: {
+				tier: 1
+			},
+			id: "mekanism:transmitter"
+		}
+	}]
+}

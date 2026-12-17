@@ -1,0 +1,79 @@
+{
+	x: 7.0d,
+	y: -1.0d,
+	description: "&3Дистилирует&7 жидкость",
+	dependencies: [
+		"bc7adb52",
+		"3566351a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "0a142438",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 7s,
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Facing: 3b,
+				Level: 0b,
+				SideCache: [B;
+					1b,
+					2b,
+					3b,
+					3b,
+					3b,
+					3b
+				]
+			},
+			id: "thermalexpansion:machine"
+		}]
+	}],
+	rewards: [{
+		uid: "bf90ea48",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "6cd5bff3",
+		type: "item",
+		item: {
+			Damage: 129s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	},
+	{
+		uid: "3f68caac",
+		type: "item",
+		item: {
+			Damage: 164s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 2
+	},
+	{
+		uid: "58a5bcd3",
+		type: "item",
+		item: {
+			Damage: 133s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

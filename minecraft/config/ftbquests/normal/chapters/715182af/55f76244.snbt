@@ -1,0 +1,39 @@
+{
+	x: -7.5d,
+	y: 0.0d,
+	description: "Используются для передачи &3жидкости&f.",
+	text: [
+		"Ёмкость &31 000 mB&f.",
+		"Качает по &3100 mB/t&f жидкости."
+	],
+	dependencies: [
+		"754b7117",
+		"7778e3cd"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "048a668e",
+		type: "item",
+		items: [{
+			Damage: 1s,
+			tag: {
+				tier: 0
+			},
+			id: "mekanism:transmitter"
+		}]
+	}],
+	rewards: [{
+		uid: "b0c224cd",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 1s,
+			tag: {
+				tier: 0
+			},
+			id: "mekanism:transmitter"
+		}
+	}]
+}

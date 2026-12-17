@@ -1,0 +1,16 @@
+filename = 'keybindunconflict-1.0.2.jar'
+name = 'Keybind Unconflict'
+side = 'client'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '2e24b57b6ef053deb96770b301b1ae69161dcf5e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6424586
+project-id = 1179351

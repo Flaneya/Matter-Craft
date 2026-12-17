@@ -1,0 +1,29 @@
+{
+	x: 0.5d,
+	y: -2.0d,
+	description: "Даёт &3водное дыхание&f",
+	dependencies: [
+		"99cd859f"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "631ba67c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:waterbreathing_module"
+		}]
+	}],
+	rewards: [{
+		uid: "5f148669",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

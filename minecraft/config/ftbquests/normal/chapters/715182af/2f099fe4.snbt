@@ -1,0 +1,41 @@
+{
+	x: 0.5d,
+	y: -2.5d,
+	description: "Ёмкость &5400 MRF&f",
+	text: [
+		"Нужен &3индукционной матрице&f."
+	],
+	dependencies: [
+		"754b7117",
+		"ed20a1c1"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "606993ea",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 3s,
+			tag: {
+				tier: 0
+			},
+			id: "mekanism:basicblock2"
+		}]
+	}],
+	rewards: [{
+		uid: "a8ea98ba",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 3s,
+			tag: {
+				tier: 0
+			},
+			id: "mekanism:basicblock2"
+		}
+	}]
+}

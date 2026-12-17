@@ -1,0 +1,52 @@
+{
+	icon: {
+		Damage: 4s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "mekanism:ingot"
+	},
+	x: -2.0d,
+	y: 3.0d,
+	description: "В &3Металлургическом наполнителе&f --> &5Уголь&f + &5Железо&f.",
+	text: [
+		"В &3Метуллургический наполнитель&f --> &5Уголь&f + &5Обогащённое железо&f."
+	],
+	tasks: [{
+		uid: "2ca448ce",
+		type: "item",
+		title: "Любой &3стальной слиток&f",
+		icon: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotSteel"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotSteel"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "24c031c8",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

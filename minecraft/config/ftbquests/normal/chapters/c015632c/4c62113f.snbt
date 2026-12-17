@@ -1,0 +1,35 @@
+{
+	x: 0.5d,
+	y: 1.5d,
+	description: "Для &3просмотра&7 и &3изменения&7 информации блока",
+	text: [
+		"Чтоб изменить информацию нажми на &3Shift&f."
+	],
+	dependencies: [
+		"0450ee78",
+		"5e74dfd5",
+		"f6bf2daa"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "de84eb7a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:meter"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "c459ebfd",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

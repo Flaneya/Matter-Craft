@@ -1,0 +1,30 @@
+{
+	x: -4.0d,
+	y: 1.0d,
+	shape: "diamond",
+	dependencies: [
+		"917e03c7"
+	],
+	tasks: [{
+		uid: "6cc81d66",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:mese_gavel"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "745bcef1",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_dineutronium"
+		}
+	}]
+}

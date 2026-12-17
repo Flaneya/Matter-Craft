@@ -1,0 +1,54 @@
+{
+	icon: "hbm:ore_nether_plutonium",
+	x: 1.0d,
+	y: 1.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "671f2a8e",
+		type: "item",
+		title: "Плутониевая руда",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "orePlutonium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any orePlutonium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "312ceae3",
+		type: "item",
+		title: "Плутониевый слиток",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotPlutonium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotPlutonium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "2d66f935",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_plutonium"
+		}
+	}]
+}

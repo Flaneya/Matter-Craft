@@ -1,0 +1,27 @@
+{
+	x: -7.5d,
+	y: 5.5d,
+	description: "Отсылка на &3Fallout",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"70df330f"
+	],
+	tasks: [{
+		uid: "75694dba",
+		type: "item",
+		items: [{
+			item: "hbm:vault_door"
+		}]
+	}],
+	rewards: [{
+		uid: "2230c4cb",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_steel"
+		},
+		count: 32
+	}]
+}

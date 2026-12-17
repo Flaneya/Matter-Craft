@@ -1,0 +1,27 @@
+{
+	x: -9.5d,
+	y: -2.5d,
+	dependencies: [
+		"150b44fa"
+	],
+	tasks: [{
+		uid: "6b7005d3",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:conveyor_chute"
+		}]
+	}],
+	rewards: [{
+		uid: "a4d66934",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:conveyor_chute"
+		}
+	}]
+}

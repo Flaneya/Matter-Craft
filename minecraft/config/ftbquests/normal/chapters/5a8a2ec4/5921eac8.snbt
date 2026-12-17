@@ -1,0 +1,21 @@
+{
+	x: -3.0d,
+	y: 4.0d,
+	tasks: [{
+		uid: "4d99df65",
+		type: "item",
+		items: [{
+			item: "hbm:bottle_sparkle"
+		}]
+	}],
+	rewards: [{
+		uid: "5d017c76",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:bottle_sparkle"
+		}
+	}]
+}

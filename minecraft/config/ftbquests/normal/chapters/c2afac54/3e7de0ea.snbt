@@ -1,0 +1,49 @@
+{
+	x: 4.0d,
+	y: 4.0d,
+	description: "Для &3хранения&7 однотипных файлов",
+	text: [
+		"Можна &3усилить&f набором обновлений."
+	],
+	dependencies: [
+		"a77ed13f",
+		"8d544542"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "fe72bcee",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				Facing: 3b,
+				Level: 0b
+			},
+			id: "thermalexpansion:cache"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "0402b09a",
+		type: "item",
+		item: {
+			Damage: 129s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	},
+	{
+		uid: "2fee21e2",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

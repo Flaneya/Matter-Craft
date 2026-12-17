@@ -1,0 +1,33 @@
+{
+	x: 4.5d,
+	y: 0.5d,
+	description: "Ложить в &3МЭ Накопитель&f или &3МЭ сундук&f.",
+	dependencies: [
+		"37b438ff"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "3d50c6e2",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {},
+			id: "appliedenergistics2:storage_cell_4k"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "13a17cc3",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {},
+			id: "appliedenergistics2:storage_cell_4k"
+		}
+	}]
+}

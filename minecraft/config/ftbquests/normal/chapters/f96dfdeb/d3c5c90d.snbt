@@ -1,0 +1,47 @@
+{
+	x: 6.0d,
+	y: 0.0d,
+	shape: "diamond",
+	description: "Увеличивает вместимость некоторым предметам",
+	text: [
+		"Максимум имеет &64&f уровень.",
+		"Работает на предметах:",
+		"Энергетическая ячейка, Флаксовый конденсатор, Переносной резервуар, Резервуар, Сумка, Сейф."
+	],
+	dependencies: [
+		"4295dcdf"
+	],
+	tasks: [{
+		uid: "36f607b9",
+		type: "item",
+		title: "Удержание",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 43s
+				}]
+			},
+			id: "minecraft:enchanted_book"
+		}]
+	}],
+	rewards: [{
+		uid: "d19001ce",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 43s
+				}]
+			},
+			id: "minecraft:enchanted_book"
+		}
+	}]
+}

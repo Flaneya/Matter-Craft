@@ -1,0 +1,33 @@
+{
+	title: "Декор: Блоки",
+	icon: "chisel:marble 1 1",
+	x: -0.5d,
+	y: 0.0d,
+	description: "Декорация не больше",
+	tasks: [{
+		uid: "7e24c7cd",
+		type: "item",
+		items: [{
+			item: "chisel:limestone2 1 7"
+		}]
+	},
+	{
+		uid: "4997eabb",
+		type: "item",
+		items: [{
+			item: "chisel:marble2 1 7"
+		}]
+	},
+	{
+		uid: "a05a033d",
+		type: "item",
+		items: [{
+			item: "chisel:basalt2 1 7"
+		}]
+	}],
+	rewards: [{
+		uid: "d807aa94",
+		type: "item",
+		item: "minecraft:diamond"
+	}]
+}

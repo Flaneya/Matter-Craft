@@ -1,0 +1,21 @@
+{
+	x: -10.5d,
+	y: 0.5d,
+	tasks: [{
+		uid: "5ba54cf1",
+		type: "item",
+		items: [{
+			item: "hbm:coin_maskman"
+		}]
+	}],
+	rewards: [{
+		uid: "0fa96caf",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:coin_maskman"
+		}
+	}]
+}

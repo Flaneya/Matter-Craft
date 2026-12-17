@@ -1,0 +1,17 @@
+{
+	title: "Applied Energistics 2",
+	icon: {
+		Damage: 2s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "chisel:futura"
+	},
+	description: [
+		"Самое большое хранилище сборки.",
+		"&2+Автоматизация&f"
+	],
+	always_invisible: 0b,
+	group: 0,
+	default_quest_shape: "rsquare"
+}

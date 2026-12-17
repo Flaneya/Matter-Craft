@@ -1,0 +1,26 @@
+{
+	x: -3.0d,
+	y: -4.0d,
+	description: "&3Декоративный&7 блок",
+	text: [
+		"Защита от &3динамита&f."
+	],
+	tasks: [{
+		uid: "e51c35cb",
+		type: "item",
+		items: [{
+			item: "hbm:concrete_hazard"
+		}]
+	}],
+	rewards: [{
+		uid: "743b0aaf",
+		type: "item",
+		item: {
+			id: "hbm:concrete_hazard",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

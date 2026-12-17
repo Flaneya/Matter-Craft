@@ -1,0 +1,16 @@
+filename = 'rftoolsdim-1.12-5.71.jar'
+name = 'RFTools Dimensions'
+side = 'both'
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'b81ef316b40bf3a0aad41be0903563ef965ca289'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 2707390
+project-id = 240950

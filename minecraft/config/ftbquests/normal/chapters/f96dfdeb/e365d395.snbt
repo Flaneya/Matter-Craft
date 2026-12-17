@@ -1,0 +1,45 @@
+{
+	x: 7.0d,
+	y: 2.0d,
+	shape: "diamond",
+	description: "Восстанавливает часть здоровья носителю при убийстве мобов или других игроков",
+	text: [
+		"Имеет максимум &64&f уровень."
+	],
+	dependencies: [
+		"4295dcdf"
+	],
+	tasks: [{
+		uid: "64a0c5d7",
+		type: "item",
+		title: "Кровопийца",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 45s
+				}]
+			},
+			id: "minecraft:enchanted_book"
+		}]
+	}],
+	rewards: [{
+		uid: "bac82aec",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 45s
+				}]
+			},
+			id: "minecraft:enchanted_book"
+		}
+	}]
+}

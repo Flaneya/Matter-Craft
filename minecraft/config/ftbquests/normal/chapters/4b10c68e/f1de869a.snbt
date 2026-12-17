@@ -1,0 +1,21 @@
+{
+	x: -8.5d,
+	y: 0.5d,
+	tasks: [{
+		uid: "4b0798d0",
+		type: "item",
+		items: [{
+			item: "hbm:coin_radiation"
+		}]
+	}],
+	rewards: [{
+		uid: "84c01dce",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:coin_radiation"
+		}
+	}]
+}

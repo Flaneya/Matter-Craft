@@ -1,0 +1,21 @@
+{
+	x: -5.0d,
+	y: -4.0d,
+	tasks: [{
+		uid: "756af737",
+		type: "item",
+		items: [{
+			item: "hbm:fluid_duct_mk2"
+		}]
+	}],
+	rewards: [{
+		uid: "209977c5",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:fluid_duct_mk2"
+		}
+	}]
+}

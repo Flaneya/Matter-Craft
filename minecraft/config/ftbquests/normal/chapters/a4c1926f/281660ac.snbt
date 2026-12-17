@@ -1,0 +1,25 @@
+{
+	x: 0.0d,
+	y: -1.5d,
+	description: "Нужно &610&f &3обсидиана&f",
+	dependencies: [
+		"fa6a4ea5"
+	],
+	tasks: [{
+		uid: "bbe3c776",
+		type: "dimension",
+		title: "Войти в &3нижний мир&f",
+		dim: -1
+	}],
+	rewards: [{
+		uid: "139060e5",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:obsidian"
+		},
+		count: 2
+	}]
+}

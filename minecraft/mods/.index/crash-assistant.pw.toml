@@ -1,0 +1,18 @@
+filename = '!!!CrashAssistant-forge-1.12.2-1.11.9.jar'
+name = 'Crash Assistant'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '!!!CrashAssistant-forge-1.12.2-1.11.9.jar'
+
+[download]
+hash = '453e2c12f8726d1af243988a1a571e44574e93fb'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8049629
+project-id = 1154099

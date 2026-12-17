@@ -1,0 +1,30 @@
+{
+	x: 5.0d,
+	y: -4.0d,
+	description: "Небольшой взрыв, часть предметов выпадает",
+	dependencies: [
+		"322d6f8d"
+	],
+	tasks: [{
+		uid: "97071a70",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_shrapnel",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "9adba9db",
+		type: "item",
+		item: {
+			id: "hbm:grenade_shrapnel",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

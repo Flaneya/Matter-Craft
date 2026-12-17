@@ -1,0 +1,57 @@
+{
+	title: "Железо",
+	icon: "minecraft:iron_ore",
+	x: 0.5d,
+	y: -2.5d,
+	description: "Y:&65&7-&654",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "ad91d4b9",
+		type: "item",
+		title: "Железный слиток",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotIron"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotIron"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "0404afaf",
+		type: "item",
+		title: "Железная руда",
+		icon: "minecraft:iron_ore",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreIron"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreIron"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "902cf35d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

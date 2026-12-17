@@ -1,0 +1,12 @@
+{
+	title: "Энд",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:end_stone"
+	},
+	always_invisible: 0b,
+	group: 740630231,
+	default_quest_shape: "rsquare"
+}

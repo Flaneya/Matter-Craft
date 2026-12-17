@@ -1,0 +1,29 @@
+{
+	x: 1.0d,
+	y: -3.0d,
+	description: "Убирает &3спавн мобов&f",
+	dependencies: [
+		"99cd859f"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "eaed05b2",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:peaceful_module"
+		}]
+	}],
+	rewards: [{
+		uid: "a3b03c33",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

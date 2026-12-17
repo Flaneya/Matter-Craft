@@ -1,0 +1,74 @@
+{
+	title: "Рюкзак &3подсолнуха&f",
+	x: -1.0d,
+	y: -2.0d,
+	description: "Ооочень медлено востанавливает &3голод",
+	dependencies: [
+		"aac785f1"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "2c7c5ad7",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 63s,
+			tag: {
+				Items: [],
+				LeftTank: {
+					Empty: ""
+				},
+				LastTime: 1579,
+				RightTank: {
+					Empty: ""
+				}
+			},
+			id: "travelersbackpack:travelers_backpack"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "2a45ae03",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:leather"
+		}
+	},
+	{
+		uid: "667264ef",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:glass"
+		},
+		count: 2
+	},
+	{
+		uid: "8c4a9fb6",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "d1a0d6cc",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:double_plant"
+		},
+		count: 2
+	}]
+}

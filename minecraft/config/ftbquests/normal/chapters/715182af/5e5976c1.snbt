@@ -1,0 +1,43 @@
+{
+	x: 4.5d,
+	y: 2.0d,
+	description: "Использует &5160 RF/t&f",
+	text: [
+		"Максимально использует &51.6 kRF/t&f.",
+		"&6Любая руда&f + &5Хлороводород&f --> &2x4 Осколок&f.",
+		"&6Земля&f + &5Водяной пар&f --> &2Глина&f.",
+		"&6Кирпич&f + &5Водяной пар&f --> &2Глина&f.",
+		"&6Терракота&f + &5Водяной пар&f --> &2Глина&f.",
+		"&6Порох&f + &5Хлороводород&f --> &2Сера&f."
+	],
+	dependencies: [
+		"13385e21"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "74b0ad50",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 3s,
+			tag: {
+				mekData: {}
+			},
+			id: "mekanism:machineblock2"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "0dddd722",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		},
+		count: 2
+	}]
+}

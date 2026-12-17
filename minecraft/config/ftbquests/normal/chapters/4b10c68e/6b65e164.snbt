@@ -1,0 +1,27 @@
+{
+	x: -9.5d,
+	y: -5.5d,
+	dependencies: [
+		"150b44fa"
+	],
+	tasks: [{
+		uid: "b0419575",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:crane_boxer"
+		}]
+	}],
+	rewards: [{
+		uid: "4974dec1",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:crane_boxer"
+		}
+	}]
+}

@@ -1,0 +1,49 @@
+{
+	x: -2.0d,
+	y: 2.0d,
+	description: "Лимит потребления &550 000Rf/t&f",
+	text: [
+		"&3Голубой&f - вход.",
+		"&3Персиковый&f - выход.",
+		"Фильтр для энергии полностю настраевамый."
+	],
+	dependencies: [
+		"325ee34f",
+		"a940c39a",
+		"c3cdd909",
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "53ca55d3",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:relay"
+		}]
+	}],
+	rewards: [{
+		uid: "b23c0fee",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 2
+	},
+	{
+		uid: "917cda8e",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		},
+		count: 2
+	}]
+}

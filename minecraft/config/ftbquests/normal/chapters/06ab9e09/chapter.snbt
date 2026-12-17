@@ -1,0 +1,7 @@
+{
+	title: "Колекционка",
+	icon: "mattercraft:pigstep",
+	always_invisible: 0b,
+	group: 0,
+	default_quest_shape: "rsquare"
+}

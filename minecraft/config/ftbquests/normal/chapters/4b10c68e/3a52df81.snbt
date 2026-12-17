@@ -1,0 +1,38 @@
+{
+	x: -2.0d,
+	y: -2.5d,
+	dependencies: [
+		"81b8aa27"
+	],
+	tasks: [{
+		uid: "e83ed7fd",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:crate_tungsten"
+		}]
+	}],
+	rewards: [{
+		uid: "a760d141",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_tungsten"
+		},
+		count: 12
+	},
+	{
+		uid: "caf74e0d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_copper"
+		}
+	}]
+}

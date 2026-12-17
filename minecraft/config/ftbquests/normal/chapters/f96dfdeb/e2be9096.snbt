@@ -1,0 +1,32 @@
+{
+	x: 1.5d,
+	y: -3.0d,
+	description: "Запихнуть в &3лесопилку",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"8d544542"
+	],
+	tasks: [{
+		uid: "8f182680",
+		type: "item",
+		items: [{
+			Damage: 288s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalexpansion:augment"
+		}]
+	}],
+	rewards: [{
+		uid: "cd075a06",
+		type: "item",
+		item: {
+			Damage: 129s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 2
+	}]
+}

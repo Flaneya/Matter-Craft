@@ -1,0 +1,21 @@
+{
+	x: 7.5d,
+	y: -0.5d,
+	tasks: [{
+		uid: "86a4b365",
+		type: "item",
+		items: [{
+			item: "hbm:nuke_fleija"
+		}]
+	}],
+	rewards: [{
+		uid: "cdc8da5a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:nuke_fleija"
+		}
+	}]
+}

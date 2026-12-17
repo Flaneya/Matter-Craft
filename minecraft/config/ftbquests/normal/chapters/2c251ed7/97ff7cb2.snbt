@@ -1,0 +1,30 @@
+{
+	x: -2.5d,
+	y: -1.0d,
+	description: "Собирает над собой предметы.",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"2a96078a",
+		"a940c39a"
+	],
+	tasks: [{
+		uid: "8a968702",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:hopper"
+		}]
+	}],
+	rewards: [{
+		uid: "7134f134",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

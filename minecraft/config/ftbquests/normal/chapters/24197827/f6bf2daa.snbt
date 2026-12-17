@@ -1,0 +1,67 @@
+{
+	title: "&9Свинец",
+	icon: "thermalfoundation:ore 1 3",
+	x: -4.5d,
+	y: 0.0d,
+	shape: "diamond",
+	description: "Y:&68&7-&636&7 или Y:&610&7-&635",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "62a87cae",
+		type: "item",
+		title: "&9Свинцовая&f руда",
+		icon: "thermalfoundation:ore 1 3",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreLead"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreLead"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "bc274a45",
+		type: "item",
+		title: "Слиток &9свинца",
+		icon: {
+			Damage: 131s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotLead"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotLead"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "51e9a05e",
+		type: "item",
+		title: "&9Свинцовый&f слиток",
+		item: {
+			Damage: 131s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

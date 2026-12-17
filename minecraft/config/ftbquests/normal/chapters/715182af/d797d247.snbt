@@ -1,0 +1,37 @@
+{
+	x: -1.0d,
+	y: -1.0d,
+	description: "Из &3биотоплива&f делает энергию.",
+	text: [
+		"Вмещает &564 kRF&f.",
+		"Выход &5280 RF/t&f."
+	],
+	dependencies: [
+		"a940c39a",
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "b50f4ef2",
+		type: "item",
+		items: [{
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanismgenerators:generator"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6b30a783",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		},
+		count: 2
+	}]
+}

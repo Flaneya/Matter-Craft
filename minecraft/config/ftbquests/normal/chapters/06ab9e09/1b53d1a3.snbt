@@ -1,0 +1,41 @@
+{
+	title: "Голубой",
+	icon: "minecraft:dye 1 12",
+	x: -4.5d,
+	y: -1.0d,
+	description: "Для покраски и разделения",
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "2da60f06",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:flower_0 1 4"
+		}]
+	},
+	{
+		uid: "d331e98b",
+		type: "item",
+		items: [{
+			item: "minecraft:red_flower 1 1"
+		}]
+	},
+	{
+		uid: "97e622db",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:flower_1 1 4"
+		}]
+	},
+	{
+		uid: "da2afa32",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:double_plant"
+		}]
+	}],
+	rewards: [{
+		uid: "eb59fc35",
+		type: "item",
+		item: "minecraft:dye 1 12"
+	}]
+}

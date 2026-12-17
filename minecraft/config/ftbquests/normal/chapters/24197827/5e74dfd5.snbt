@@ -1,0 +1,62 @@
+{
+	title: "&6Медь",
+	icon: "thermalfoundation:ore",
+	x: -4.0d,
+	y: -0.5d,
+	shape: "diamond",
+	description: "Y:&640&7-&672",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "1fc5f494",
+		type: "item",
+		title: "Слиток &6меди",
+		icon: "thermalfoundation:material 1 128",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotCopper"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotCopper"
+				}
+			},
+			id: "itemfilters:filter"
+		}],
+		consume_items: 0b
+	},
+	{
+		uid: "58cd887e",
+		type: "item",
+		title: "&6Медная&f руда",
+		icon: "thermalfoundation:ore",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreCopper"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreCopper"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "565e1d4d",
+		type: "item",
+		title: "&6Медный &fслиток",
+		item: {
+			Damage: 128s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

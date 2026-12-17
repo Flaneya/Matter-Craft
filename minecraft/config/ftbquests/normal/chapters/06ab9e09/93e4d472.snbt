@@ -1,0 +1,49 @@
+{
+	title: "Коричневый",
+	icon: "biomesoplenty:brown_dye",
+	x: -4.5d,
+	y: 1.0d,
+	description: "Для покраски и разделения",
+	dependency_requirement: "one_completed",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "58574e54",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:plant_1 1 4"
+		}]
+	},
+	{
+		uid: "a4c89a4e",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:double_plant 1 1"
+		}]
+	},
+	{
+		uid: "5ffbe94c",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:mushroom 1 4"
+		}]
+	},
+	{
+		uid: "d16992a8",
+		type: "item",
+		items: [{
+			item: "minecraft:dye 1 3"
+		}]
+	}],
+	rewards: [{
+		uid: "54cbe0d0",
+		type: "item",
+		item: "biomesoplenty:brown_dye",
+		only_one: 1b
+	},
+	{
+		uid: "c5e40322",
+		type: "item",
+		item: "minecraft:dye 1 3",
+		only_one: 1b
+	}]
+}

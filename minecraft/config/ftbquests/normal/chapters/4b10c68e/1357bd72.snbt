@@ -1,0 +1,29 @@
+{
+	x: -1.5d,
+	y: -5.0d,
+	description: "Отсылка на &3Half-Life 2",
+	dependencies: [
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "26b7d4dc",
+		type: "item",
+		items: [{
+			item: "hbm:door_office"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6737167b",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 2
+	}]
+}

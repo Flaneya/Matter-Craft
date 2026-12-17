@@ -1,0 +1,23 @@
+{
+	x: 0.0d,
+	y: 2.0d,
+	tasks: [{
+		uid: "891546ea",
+		type: "item",
+		items: [{
+			item: "hbm:desh_pickaxe"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "67d30b78",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_desh"
+		}
+	}]
+}

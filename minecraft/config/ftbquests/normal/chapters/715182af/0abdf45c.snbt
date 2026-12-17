@@ -1,0 +1,48 @@
+{
+	x: 4.5d,
+	y: 1.0d,
+	description: "Использует &520 RF/t&f",
+	text: [
+		"Создаёт руды."
+	],
+	dependencies: [
+		"754b7117",
+		"3566351a",
+		"ef1a169e"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "7ebc481b",
+		type: "item",
+		items: [{
+			Damage: 2s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "d4af6bc0",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		},
+		count: 2
+	},
+	{
+		uid: "61271a0f",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

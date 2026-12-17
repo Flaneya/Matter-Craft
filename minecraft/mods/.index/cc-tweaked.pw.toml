@@ -1,0 +1,16 @@
+filename = 'cc-tweaked-1.12.2-1.89.2.jar'
+name = 'CC: Tweaked'
+side = 'both'
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'f35510b6117ef0e69211440e6c7a64be7eb28590'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 2992872
+project-id = 282001

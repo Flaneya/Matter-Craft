@@ -1,0 +1,22 @@
+{
+	x: 0.5d,
+	y: 1.0d,
+	description: "Скорость как у обычной рельсы.",
+	tasks: [{
+		uid: "659cfc01",
+		type: "item",
+		items: [{
+			item: "hbm:rail_highspeed"
+		}]
+	}],
+	rewards: [{
+		uid: "86a602af",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:rail_highspeed"
+		}
+	}]
+}

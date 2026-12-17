@@ -1,0 +1,31 @@
+{
+	x: -2.5d,
+	y: 1.5d,
+	shape: "diamond",
+	dependencies: [
+		"85c672bd"
+	],
+	tasks: [{
+		uid: "5f74f451",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:starmetal_boots"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "a1b12470",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_starmetal"
+		},
+		count: 2
+	}]
+}

@@ -1,0 +1,37 @@
+{
+	title: "Песок",
+	icon: "minecraft:sand",
+	x: 0.0d,
+	y: -5.0d,
+	shape: "hexagon",
+	description: "Много кому нужен",
+	text: [
+		"Нужен для тинкера",
+		"и создания кремния"
+	],
+	tasks: [{
+		uid: "fc93b4f8",
+		type: "item",
+		title: "Песок",
+		icon: "minecraft:sand",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "sand"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any sand"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "a58b25f8",
+		type: "item",
+		item: "minecraft:sandstone 1 1"
+	}]
+}

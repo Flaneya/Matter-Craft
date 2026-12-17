@@ -1,0 +1,33 @@
+{
+	x: 9.0d,
+	y: 1.0d,
+	description: "Отсылка на &3Fallout",
+	dependencies: [
+		"9970e774"
+	],
+	tasks: [{
+		uid: "870926f0",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				charge: 50000000L
+			},
+			id: "hbm:rpa_boots"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "315821f9",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:plate_armor_lunar"
+		}
+	}]
+}

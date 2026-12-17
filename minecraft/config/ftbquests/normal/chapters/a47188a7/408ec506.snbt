@@ -1,0 +1,23 @@
+{
+	x: 4.0d,
+	y: 5.5d,
+	tasks: [{
+		uid: "2b9cf3b1",
+		type: "item",
+		items: [{
+			item: "hbm:hazmat_boots_red"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "c89d2121",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:powder_bakelite"
+		}
+	}]
+}

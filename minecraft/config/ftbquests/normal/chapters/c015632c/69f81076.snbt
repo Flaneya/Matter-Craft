@@ -1,0 +1,35 @@
+{
+	x: 6.5d,
+	y: 0.5d,
+	description: "Делает его многоразовым.",
+	text: [
+		"Дополнительно можно выкачать ресурсы с моба в &3центробежном разделителе&f.",
+		"Можна использовать блоком &3Инкапсулятор существ"
+	],
+	dependencies: [
+		"a0186493"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "df84b59a",
+		type: "item",
+		items: [{
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalexpansion:morb"
+		}]
+	}],
+	rewards: [{
+		uid: "1a604641",
+		type: "item",
+		item: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalexpansion:morb"
+		}
+	}]
+}

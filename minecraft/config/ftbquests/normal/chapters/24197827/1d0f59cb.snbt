@@ -1,0 +1,37 @@
+{
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "appliedenergistics2:charged_quartz_ore"
+	},
+	x: -1.0d,
+	y: 0.0d,
+	description: "Зарядить истиный кварц",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "7974ec4c",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 1"
+		}]
+	},
+	{
+		uid: "413e99c0",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:charged_quartz_ore"
+		}]
+	}],
+	rewards: [{
+		uid: "ed28adde",
+		type: "item",
+		item: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:material"
+		}
+	}]
+}

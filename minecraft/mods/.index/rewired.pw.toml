@@ -1,0 +1,16 @@
+filename = 'ReWIRED-1.0.9b.jar'
+name = 'ReWIRED'
+side = 'both'
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'beta'
+
+[download]
+hash = 'f115c2cf0317e42d54175300ec1050426e71e4e3'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 2962840
+project-id = 285550

@@ -1,0 +1,41 @@
+{
+	x: 2.5d,
+	y: 1.5d,
+	description: "2 &3железа&f и  1 &3никель&f",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"8c00e610",
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "d57bae92",
+		type: "item",
+		title: "Любой &3инвар&f.",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotInvar"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotInvar"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "7e9d3a5d",
+		type: "item",
+		item: {
+			Damage: 162s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

@@ -1,0 +1,62 @@
+{
+	title: "&bШрабидиум",
+	icon: "hbm:ore_schrabidium",
+	x: 3.0d,
+	y: 0.5d,
+	description: "Взорвать около &2урановой&7 руды",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "32067326",
+		type: "item",
+		title: "Любой &bшрабидиумный&f слиток",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotSchrabidium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotSchrabidium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "8a7da91a",
+		type: "item",
+		title: "Любая &bшрабидиевая&f руда",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ore_schrabidium"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreSchrabidium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreSchrabidium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "6bdf5950",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_schrabidium"
+		}
+	}]
+}

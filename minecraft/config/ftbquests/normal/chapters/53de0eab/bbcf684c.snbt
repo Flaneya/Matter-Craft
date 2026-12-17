@@ -1,0 +1,33 @@
+{
+	x: 9.0d,
+	y: 1.5d,
+	description: "&3Хранилище&f ячеек.",
+	text: [
+		"Хранит &630&f ячеек."
+	],
+	dependencies: [
+		"e61b35f9"
+	],
+	tasks: [{
+		uid: "9df3f46e",
+		type: "item",
+		items: [{
+			id: "appliedenergistics2:driveimp",
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Count: 1b
+		}]
+	}],
+	rewards: [{
+		uid: "6a842e7f",
+		type: "item",
+		item: {
+			id: "appliedenergistics2:driveimp",
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Count: 1b
+		}
+	}]
+}

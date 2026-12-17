@@ -1,0 +1,32 @@
+{
+	x: 2.0d,
+	y: -4.0d,
+	text: [
+		"Небольшой взрыв"
+	],
+	dependencies: [
+		"6223f751"
+	],
+	tasks: [{
+		uid: "ad6206d0",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_mk2",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "5737d8ac",
+		type: "item",
+		item: {
+			id: "hbm:grenade_mk2",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

@@ -1,0 +1,36 @@
+{
+	x: -3.0d,
+	y: 4.0d,
+	dependencies: [
+		"61136aad"
+	],
+	tasks: [{
+		uid: "f447e11d",
+		type: "item",
+		items: [{
+			item: "hbm:machine_assembler"
+		}]
+	}],
+	rewards: [{
+		uid: "ec1eba77",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_copper"
+		},
+		count: 3
+	},
+	{
+		uid: "128d1bcf",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_steel"
+		},
+		count: 3
+	}]
+}

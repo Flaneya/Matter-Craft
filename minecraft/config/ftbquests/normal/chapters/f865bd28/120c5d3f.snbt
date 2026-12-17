@@ -1,0 +1,41 @@
+{
+	title: "Убийство &3всполохов",
+	x: 2.0d,
+	y: 0.0d,
+	shape: "diamond",
+	description: "Берёт из статистики персонажа",
+	can_repeat: 1b,
+	hide: 1b,
+	tasks: [{
+		uid: "9fbfc51e",
+		type: "kill",
+		title: "Убийство &625 &3всполохов",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:blaze_rod"
+		},
+		entity: "minecraft:blaze",
+		value: 25L
+	}],
+	rewards: [{
+		uid: "00c39888",
+		type: "item",
+		auto: "enabled",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:blaze_rod"
+		},
+		count: 10,
+		random_bonus: 10
+	},
+	{
+		uid: "4b4a36be",
+		type: "xp_levels",
+		auto: "enabled",
+		xp_levels: 1
+	}]
+}

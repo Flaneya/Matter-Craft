@@ -1,0 +1,67 @@
+{
+	title: "&lСелитра",
+	icon: "hbm:ore_niter",
+	x: 2.0d,
+	y: -2.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "bcfa54ce",
+		type: "item",
+		title: "Любая руда &lселитра",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ore_niter"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreSaltpeter"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreSaltpeter"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "ea417c1d",
+		type: "item",
+		title: "Любая &lселитра",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:niter"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "dustSaltpeter"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any dustSaltpeter"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "b85c4c5a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:niter"
+		}
+	}]
+}

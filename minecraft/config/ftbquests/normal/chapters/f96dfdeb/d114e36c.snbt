@@ -1,0 +1,31 @@
+{
+	x: -2.5d,
+	y: 0.5d,
+	description: "Нужен для крафта &3генераторов",
+	dependencies: [
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "05c84a2e",
+		type: "item",
+		items: [{
+			Damage: 514s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}]
+	}],
+	rewards: [{
+		uid: "938543fd",
+		type: "item",
+		item: {
+			Damage: 130s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

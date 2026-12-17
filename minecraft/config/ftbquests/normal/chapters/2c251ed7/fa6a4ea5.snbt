@@ -1,0 +1,27 @@
+{
+	x: -1.5d,
+	y: -1.5d,
+	description: "Для зажения портала в &3нижний мир&f",
+	text: [
+		"Бесконечный огонь если на незерак поджечь"
+	],
+	tasks: [{
+		uid: "18d915f4",
+		type: "item",
+		items: [{
+			item: "minecraft:flint_and_steel"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "3c6dddff",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

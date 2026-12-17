@@ -1,0 +1,30 @@
+{
+	x: 3.5d,
+	y: 2.5d,
+	description: "Для отливки &3слитка",
+	dependencies: [
+		"c3cdd909",
+		"c96de6a8"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "ca5d0ec0",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:cast_custom"
+		}]
+	}],
+	rewards: [{
+		uid: "6dcece0a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

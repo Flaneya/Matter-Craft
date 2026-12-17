@@ -1,0 +1,35 @@
+{
+	x: -1.5d,
+	y: -0.5d,
+	description: "Самая высокая часть башни",
+	text: [
+		"Максимально усиливает спавн Киберзомби."
+	],
+	dependencies: [
+		"b3180ca8",
+		"3c227873",
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "8a96b3de",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "cyberware:beacon_large"
+		}]
+	}],
+	rewards: [{
+		uid: "0d0248cb",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 3
+	}]
+}

@@ -1,0 +1,28 @@
+{
+	x: 0.0d,
+	y: 0.0d,
+	description: "Ванильный способ дать бесконечный эфект по области",
+	text: [
+		"Другой метод будет аж в RFTools"
+	],
+	dependencies: [
+		"156692a1"
+	],
+	tasks: [{
+		uid: "cb8398b5",
+		type: "item",
+		items: [{
+			item: "minecraft:beacon"
+		}]
+	}],
+	rewards: [{
+		uid: "0bb3bc8a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:nether_star"
+		}
+	}]
+}

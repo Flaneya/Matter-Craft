@@ -1,0 +1,35 @@
+{
+	x: -1.0d,
+	y: 3.0d,
+	description: "Вмещает &52GRF&f",
+	text: [
+		"&3Совмещвет&f лазерные лучи тем самым увеличивая мощность луча."
+	],
+	dependencies: [
+		"caab4687"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "4d836158",
+		type: "item",
+		items: [{
+			Damage: 14s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock2"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "ff76f4a8",
+		type: "item",
+		item: {
+			Damage: 14s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock2"
+		}
+	}]
+}

@@ -1,0 +1,48 @@
+{
+	x: 1.0d,
+	y: 0.5d,
+	description: "Хранит &520 000AE&f",
+	text: [
+		"Работает как рюкзак но требует энергию для взаемодействии с ним."
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"997403dd",
+		"f856e55d"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "a9635891",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {},
+			id: "appliedenergistics2:portable_cell"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "7d400ba6",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 4
+	},
+	{
+		uid: "7f4121a1",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:material"
+		}
+	}]
+}

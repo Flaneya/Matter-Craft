@@ -1,0 +1,21 @@
+{
+	x: -9.5d,
+	y: 0.5d,
+	tasks: [{
+		uid: "6abcd415",
+		type: "item",
+		items: [{
+			item: "hbm:coin_creeper"
+		}]
+	}],
+	rewards: [{
+		uid: "2ca8e8ef",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:coin_creeper"
+		}
+	}]
+}

@@ -1,0 +1,14 @@
+{
+	x: -1.0d,
+	y: 4.0d,
+	dependencies: [
+		"70df330f"
+	],
+	tasks: [{
+		uid: "8ab07542",
+		type: "item",
+		items: [{
+			item: "hbm:machine_forcefield"
+		}]
+	}]
+}

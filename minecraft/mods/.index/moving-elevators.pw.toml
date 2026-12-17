@@ -1,0 +1,16 @@
+filename = 'movingelevators-1.4.11-forge-mc1.12.jar'
+name = 'Moving Elevators'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12', '1.12.1', '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '4a70b2d671e02bf5a4d88f273ed393caf071249a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6323840
+project-id = 373051

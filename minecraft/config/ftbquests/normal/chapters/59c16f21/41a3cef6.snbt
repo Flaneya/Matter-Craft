@@ -1,0 +1,30 @@
+{
+	x: 4.5d,
+	y: -1.5d,
+	description: "Нужен для отлива житкости",
+	dependencies: [
+		"51faa69c"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "b57fea3d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:smeltery_io"
+		}]
+	}],
+	rewards: [{
+		uid: "21b002cd",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:materials"
+		},
+		count: 2
+	}]
+}

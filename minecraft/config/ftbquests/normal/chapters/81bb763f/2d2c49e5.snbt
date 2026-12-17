@@ -1,0 +1,74 @@
+{
+	title: "Рюкзак &3свиньи&f",
+	x: -2.0d,
+	y: 1.0d,
+	description: "Периодически издаёт звук свиньи",
+	dependencies: [
+		"aac785f1"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "e534f39f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 53s,
+			tag: {
+				Items: [],
+				LeftTank: {
+					Empty: ""
+				},
+				LastTime: 925,
+				RightTank: {
+					Empty: ""
+				}
+			},
+			id: "travelersbackpack:travelers_backpack"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "96866590",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:leather"
+		}
+	},
+	{
+		uid: "2cd01a1a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:glass"
+		},
+		count: 2
+	},
+	{
+		uid: "86b921f6",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "63469bb4",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:porkchop"
+		},
+		count: 2
+	}]
+}

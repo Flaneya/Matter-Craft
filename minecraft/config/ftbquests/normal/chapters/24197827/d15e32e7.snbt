@@ -1,0 +1,74 @@
+{
+	icon: {
+		id: "hbm:ore_weidanium",
+		Count: 1b,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		}
+	},
+	x: 1.0d,
+	y: -1.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "13b0af48",
+		type: "item",
+		title: "Вейдитит",
+		icon: {
+			id: "hbm:ore_weidanium",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreWeidanium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreWeidanium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "d304ce2b",
+		type: "item",
+		title: "Вейданиевый слиток",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_weidanium"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotWeidanium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotWeidanium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "5b0bf1ae",
+		type: "item",
+		item: {
+			id: "hbm:ore_weidanium",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

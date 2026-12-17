@@ -1,0 +1,51 @@
+{
+	x: 0.0d,
+	y: -0.5d,
+	description: "Поставить на хирургическую камеру.",
+	text: [
+		"Находиться в крепостях незера с &e16&f% шансом."
+	],
+	dependencies: [
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "188abec7",
+		type: "item",
+		items: [{
+			item: "cyberware:surgery"
+		}]
+	}],
+	rewards: [{
+		uid: "15de3160",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "c8bc6c92",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		},
+		count: 2
+	},
+	{
+		uid: "5bb51e11",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		},
+		count: 3
+	}]
+}

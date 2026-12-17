@@ -1,0 +1,29 @@
+{
+	x: 0.0d,
+	y: -1.0d,
+	description: "&3Поварачивает&7 и &3демонтирует&7 механизмы",
+	dependencies: [
+		"325ee34f",
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "c22f7b3f",
+		type: "item",
+		items: [{
+			item: "rftools:smartwrench"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "a3e173fd",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

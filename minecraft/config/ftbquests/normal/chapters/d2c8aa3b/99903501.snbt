@@ -1,0 +1,60 @@
+{
+	x: -1.0d,
+	y: 2.0d,
+	description: "Берёт &3энергию&f и стреляет на &664&f блока вперёд, если по пути лазера будет блок то он будет &4ломать&f его.",
+	dependencies: [
+		"ef1a169e"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "474707dd",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 13"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "f030f966",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		},
+		count: 4
+	},
+	{
+		uid: "6b04b58a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		},
+		count: 2
+	},
+	{
+		uid: "a2d7b3e6",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	},
+	{
+		uid: "4d40f463",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		}
+	}]
+}

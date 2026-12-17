@@ -1,0 +1,70 @@
+{
+	x: 5.0d,
+	y: 0.0d,
+	description: "Зачаровывает &3книжки",
+	dependencies: [
+		"bc7adb52",
+		"325ee34f",
+		"937557ca"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "4d721e53",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 13s,
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Facing: 3b,
+				Level: 0b,
+				SideCache: [B;
+					1b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				]
+			},
+			id: "thermalexpansion:machine"
+		}]
+	}],
+	rewards: [{
+		uid: "4263bf97",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "24c73889",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:dye"
+		},
+		count: 4
+	},
+	{
+		uid: "06236236",
+		type: "item",
+		item: {
+			Damage: 164s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 2
+	}]
+}

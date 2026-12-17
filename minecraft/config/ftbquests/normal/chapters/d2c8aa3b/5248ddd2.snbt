@@ -1,0 +1,23 @@
+{
+	x: 3.5d,
+	y: -1.0d,
+	description: "ТНТ но больше радиус взрыва.",
+	hide: 1b,
+	tasks: [{
+		uid: "a3e49131",
+		type: "item",
+		items: [{
+			item: "mekanism:obsidiantnt"
+		}]
+	}],
+	rewards: [{
+		uid: "a2bc0022",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:obsidiantnt"
+		}
+	}]
+}

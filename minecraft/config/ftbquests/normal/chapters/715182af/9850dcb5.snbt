@@ -1,0 +1,59 @@
+{
+	x: -2.0d,
+	y: 0.0d,
+	description: "Делает &3конденсацию&f и &3деконденсацию&f.",
+	text: [
+		"&2Газ&f --> &4Жидкость&f",
+		"&4Жидкость&f --> &2Газ&f"
+	],
+	dependencies: [
+		"ed20a1c1"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "fc885a6b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				mekData: {}
+			},
+			id: "mekanism:machineblock2"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "9eacb1f3",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		},
+		count: 2
+	},
+	{
+		uid: "967c6832",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	},
+	{
+		uid: "f3fddcb1",
+		type: "item",
+		item: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

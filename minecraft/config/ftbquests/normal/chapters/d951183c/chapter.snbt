@@ -1,0 +1,9 @@
+{
+	title: "Rftools Dimensional",
+	description: [
+		"Путешествие и добыча руд."
+	],
+	always_invisible: 0b,
+	group: 924584595,
+	default_quest_shape: "rsquare"
+}

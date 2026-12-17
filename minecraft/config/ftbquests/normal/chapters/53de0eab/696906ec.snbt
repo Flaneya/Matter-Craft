@@ -1,0 +1,31 @@
+{
+	x: 1.0d,
+	y: 2.5d,
+	description: "Вмещает 8 каналов по которым подключает механизм в  &3МЕ&f систему.",
+	dependencies: [
+		"f16a7b03"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "1528ddab",
+		type: "item",
+		items: [{
+			Damage: 16s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:part"
+		}]
+	}],
+	rewards: [{
+		uid: "c6fb1732",
+		type: "item",
+		item: {
+			Damage: 16s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:part"
+		}
+	}]
+}

@@ -1,0 +1,27 @@
+{
+	x: -3.5d,
+	y: 0.0d,
+	description: "Узнали часть историй джона",
+	tasks: [{
+		uid: "b03c14b0",
+		type: "item",
+		items: [{
+			tag: {
+				pages: [
+					"{\"text\":\"God minutes...\\nWhen sky gained, \\nOh so empty\\nThey hear to give.\\nSo sweet\\ndaisies lacerated mountains like dark spears swoop.\\nWhat is sleep after all...\\n\"}",
+					"{\"text\":\"60 trees wonder heavily\\n\\nThey never pick the fires nor the spears, with light.\\nThe quick corpse wailfully hies a giant.\\n5 rainbows err slowly\\n\"}",
+					"{\"text\":\"Where rainbows triumph\\nOnly the hour radiates as a acheronian grass.\\n\\nTo hie, we loved. To reveal, we forgot.\\n\"}"
+				],
+				author: "Hans Johannesson",
+				title: "John",
+				resolved: 1b
+			},
+			id: "minecraft:written_book"
+		}]
+	}],
+	rewards: [{
+		uid: "11528f53",
+		type: "item",
+		item: "minecraft:diamond"
+	}]
+}

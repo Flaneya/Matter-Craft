@@ -1,0 +1,38 @@
+{
+	x: 5.0d,
+	y: 1.5d,
+	description: "Для крафта &3лаумивых слитков",
+	text: [
+		"И для крафта &3светокаменой пыли&f."
+	],
+	dependencies: [
+		"7778e3cd"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "5482aff4",
+		type: "item",
+		items: [{
+			tag: {
+				Amount: 1000,
+				FluidName: "glowstone"
+			},
+			id: "forge:bucketfilled"
+		}],
+		ignore_damage: 1b
+	}],
+	rewards: [{
+		uid: "e7f0ae61",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				Amount: 1000,
+				FluidName: "glowstone"
+			},
+			id: "forge:bucketfilled"
+		}
+	}]
+}

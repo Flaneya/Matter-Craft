@@ -1,0 +1,37 @@
+{
+	title: "Наковальння 1 Уровня",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "hbm:anvil_iron"
+	},
+	x: -2.0d,
+	y: 1.0d,
+	description: "1 Уровень - доступны только крафты декоративных блоков, Медных панелей, Доменной печи, закольцованных катушек, Моторов, основных микросхем и частей для пуль.",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "6356189b",
+		type: "item",
+		items: [{
+			item: "hbm:anvil_iron"
+		}]
+	},
+	{
+		uid: "27de461c",
+		type: "item",
+		items: [{
+			item: "hbm:anvil_lead"
+		}]
+	}],
+	rewards: [{
+		uid: "34c9e7b0",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_block"
+		}
+	}]
+}

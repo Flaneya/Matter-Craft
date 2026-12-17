@@ -1,0 +1,32 @@
+{
+	x: 5.5d,
+	y: -4.5d,
+	description: "Показывает только твои вещи, другие твоё не смогут взять",
+	text: [
+		"Можно создать портативную версию"
+	],
+	dependencies: [
+		"b3180ca8"
+	],
+	tasks: [{
+		uid: "3d2a94ba",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:ender_chest"
+		}]
+	}],
+	rewards: [{
+		uid: "3deadb09",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:obsidian"
+		},
+		count: 2
+	}]
+}

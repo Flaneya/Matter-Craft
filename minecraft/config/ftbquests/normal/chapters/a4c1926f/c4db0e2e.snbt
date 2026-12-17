@@ -1,0 +1,28 @@
+{
+	x: 1.5d,
+	y: -1.5d,
+	description: "Нужен для &3крафтов&f",
+	dependencies: [
+		"f452f4df"
+	],
+	tasks: [{
+		uid: "305c9804",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:netherbrick"
+		}]
+	}],
+	rewards: [{
+		uid: "b043351f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:netherbrick"
+		}
+	}]
+}

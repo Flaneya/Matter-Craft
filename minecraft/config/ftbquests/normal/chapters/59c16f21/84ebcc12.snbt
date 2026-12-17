@@ -1,0 +1,26 @@
+{
+	x: 1.5d,
+	y: 2.5d,
+	description: "Добавляються вкладки столов которые впритык",
+	text: [
+		"Подключаеться к &3любому&f блоку у которого есть &3интерфейс&f"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "08485cce",
+		type: "item",
+		items: [{
+			item: "tconstruct:tooltables"
+		}]
+	}],
+	rewards: [{
+		uid: "dea4dd84",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:planks"
+		}
+	}]
+}

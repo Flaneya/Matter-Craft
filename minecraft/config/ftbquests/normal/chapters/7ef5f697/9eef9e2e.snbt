@@ -1,0 +1,29 @@
+{
+	x: 0.0d,
+	y: -1.0d,
+	dependencies: [
+		"e74fa964"
+	],
+	tasks: [{
+		uid: "81bed1bc",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:starmetal_pickaxe"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "e9cf67bf",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_starmetal"
+		}
+	}]
+}

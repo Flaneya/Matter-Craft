@@ -1,0 +1,31 @@
+{
+	title: "Наковальня &b5&f Уровня",
+	x: -2.0d,
+	y: 0.0d,
+	description: "5 Уровень - Добавляется рецепт Картечи 4 калибра (Клешни)",
+	dependencies: [
+		"8fc57090"
+	],
+	tasks: [{
+		uid: "d3bdc729",
+		type: "item",
+		items: [{
+			id: "hbm:anvil_bismuth",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "42e20721",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_bismuth"
+		},
+		count: 3
+	}]
+}

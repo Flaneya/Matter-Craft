@@ -1,0 +1,55 @@
+{
+	title: "&9Унобтаний",
+	icon: "hbm:ore_unobtainium",
+	x: 5.0d,
+	y: -0.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "257928d6",
+		type: "item",
+		title: "БрайтБлент",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreUnobtainium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreUnobtainium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "21298e57",
+		type: "item",
+		title: "&9Унобтаниевый&f слиток",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotUnobtainium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotUnobtainium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "cd11664b",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_unobtainium"
+		}
+	}]
+}

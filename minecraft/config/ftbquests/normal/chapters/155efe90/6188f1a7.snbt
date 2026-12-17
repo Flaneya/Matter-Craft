@@ -1,0 +1,24 @@
+{
+	x: 0.0d,
+	y: 1.5d,
+	description: "Ты играешь с силами выше твоего понимания",
+	tasks: [{
+		uid: "0d77c70a",
+		type: "item",
+		title: "Генератор бесконечности",
+		items: [{
+			item: "lucraftcore:infinity_generator"
+		}]
+	}],
+	rewards: [{
+		uid: "dd9ab589",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:block_steel"
+		},
+		count: 2
+	}]
+}

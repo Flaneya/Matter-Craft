@@ -1,0 +1,66 @@
+{
+	title: "Бурый уголь (Lignite)",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "hbm:ore_lignite"
+	},
+	x: 1.0d,
+	y: -0.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "6a586444",
+		type: "item",
+		title: "Бурый уголь",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ore_lignite"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreLignite"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreLignite"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "e83e2a31",
+		type: "item",
+		title: "Бурый уголь",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "gemLignite"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any gemLignite"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "a00a17d4",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:lignite"
+		}
+	}]
+}

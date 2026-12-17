@@ -1,0 +1,22 @@
+{
+	x: -9.5d,
+	y: -4.0d,
+	size: 1.25d,
+	tasks: [{
+		uid: "f912e96e",
+		type: "item",
+		items: [{
+			item: "hbm:conveyor"
+		}]
+	}],
+	rewards: [{
+		uid: "52d38cf4",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:conveyor"
+		}
+	}]
+}

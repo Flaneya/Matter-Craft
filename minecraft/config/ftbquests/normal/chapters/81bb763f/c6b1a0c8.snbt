@@ -1,0 +1,83 @@
+{
+	title: "Рюкзак &3волкулаки&f",
+	x: -1.5d,
+	y: -1.0d,
+	description: "Сбрасывает агр &3волков&7 и в полнолуние даёт силы",
+	dependencies: [
+		"aac785f1"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "dd28a8dc",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 73s,
+			tag: {
+				Items: [],
+				LeftTank: {
+					Empty: ""
+				},
+				LastTime: 1,
+				RightTank: {
+					Empty: ""
+				}
+			},
+			id: "travelersbackpack:travelers_backpack"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "3393c71e",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:leather"
+		}
+	},
+	{
+		uid: "b3778355",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:glass"
+		},
+		count: 2
+	},
+	{
+		uid: "aa9cc794",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "47927653",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:wool"
+		}
+	},
+	{
+		uid: "f86891eb",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:bone"
+		}
+	}]
+}

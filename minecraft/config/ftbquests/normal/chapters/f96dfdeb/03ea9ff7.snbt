@@ -1,0 +1,40 @@
+{
+	x: 7.0d,
+	y: 0.0d,
+	shape: "diamond",
+	description: "Даёт шанс значительно увеличить урон при ударе, а также увеличивает шанс дропа головы с мобов или других игроков",
+	text: [
+		"Максимум &63&f уровень.",
+		"При срабатывании урон увеличивается в 5 раз."
+	],
+	tasks: [{
+		uid: "dc40504e",
+		type: "item",
+		title: "Вострый меч",
+		items: [{
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 54s
+				}]
+			},
+			id: "minecraft:enchanted_book"
+		}]
+	}],
+	rewards: [{
+		uid: "e2af5481",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 54s
+				}]
+			},
+			id: "minecraft:enchanted_book"
+		}
+	}]
+}

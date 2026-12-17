@@ -1,0 +1,30 @@
+{
+	x: 8.5d,
+	y: -2.5d,
+	description: "Ускоряет &3авто-крафт&f.",
+	dependencies: [
+		"7731b5ef"
+	],
+	tasks: [{
+		uid: "4110ed41",
+		type: "item",
+		items: [{
+			id: "appliedenergistics2:crafting_accelerator_256x",
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Count: 1b
+		}]
+	}],
+	rewards: [{
+		uid: "ad17f5c7",
+		type: "item",
+		item: {
+			id: "appliedenergistics2:crafting_accelerator_256x",
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Count: 1b
+		}
+	}]
+}

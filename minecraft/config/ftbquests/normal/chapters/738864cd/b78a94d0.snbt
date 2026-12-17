@@ -1,0 +1,22 @@
+{
+	x: 0.0d,
+	y: 2.0d,
+	description: "Используйте &3око эндера&7 для нахождения крепости",
+	hide: 1b,
+	tasks: [{
+		uid: "9b87f33f",
+		type: "dimension",
+		title: "Войти в &3энд&f",
+		dim: 1
+	}],
+	rewards: [{
+		uid: "7f0ab2ae",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		}
+	}]
+}

@@ -1,0 +1,56 @@
+{
+	x: 0.0d,
+	y: 1.0d,
+	description: "Нужно побокам &62&7 источника &3воды",
+	dependencies: [
+		"7778e3cd",
+		"8d544542"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "33326f39",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Facing: 3b,
+				SideCache: [B;
+					0b,
+					1b,
+					0b,
+					0b,
+					0b,
+					0b
+				]
+			},
+			id: "thermalexpansion:device"
+		}]
+	}],
+	rewards: [{
+		uid: "9faf5943",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Facing: 3b,
+				SideCache: [B;
+					0b,
+					1b,
+					0b,
+					0b,
+					0b,
+					0b
+				]
+			},
+			id: "thermalexpansion:device"
+		}
+	}]
+}

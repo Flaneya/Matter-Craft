@@ -1,0 +1,33 @@
+{
+	x: -1.0d,
+	y: 4.0d,
+	description: "Работает как &3усилитель лазера&f но без хранения энергии но с внутреним хранилищем, при добыче блока лазером телепортирует предмет во внутрение хранилище.",
+	dependencies: [
+		"817ca26a",
+		"c903a000"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "a0c3eba8",
+		type: "item",
+		items: [{
+			Damage: 15s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock2"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "b1255265",
+		type: "item",
+		item: {
+			Damage: 15s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock2"
+		}
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	x: 2.5d,
+	y: 6.5d,
+	tasks: [{
+		uid: "adcc9725",
+		type: "item",
+		items: [{
+			item: "hbm:stealth_boy"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "97a00037",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:stealth_boy"
+		}
+	}]
+}

@@ -1,0 +1,34 @@
+{
+	title: "Жёлтый краситель",
+	icon: "minecraft:dye 1 11",
+	x: -3.5d,
+	y: 1.5d,
+	description: "Для покраски и разделения",
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "d0f5b2b1",
+		type: "item",
+		items: [{
+			item: "minecraft:yellow_flower"
+		}]
+	},
+	{
+		uid: "c5a0706c",
+		type: "item",
+		items: [{
+			item: "minecraft:double_plant"
+		}]
+	},
+	{
+		uid: "7f9b2e21",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:flower_1 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "9e6577b0",
+		type: "item",
+		item: "minecraft:dye 1 11"
+	}]
+}

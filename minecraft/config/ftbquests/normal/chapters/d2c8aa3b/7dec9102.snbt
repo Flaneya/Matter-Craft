@@ -1,0 +1,65 @@
+{
+	x: -1.0d,
+	y: 1.0d,
+	description: "Выработка энергии зависит от &3высоты&f.",
+	text: [
+		"Хранит &580kRF&f."
+	],
+	dependencies: [
+		"ef1a169e"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "fc0c49e5",
+		type: "item",
+		items: [{
+			item: "mekanismgenerators:generator 1 6"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "d4c711a2",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		},
+		count: 4
+	},
+	{
+		uid: "09f16f06",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		},
+		count: 2
+	},
+	{
+		uid: "bbf3a9ae",
+		type: "item",
+		item: {
+			Damage: 5s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 2
+	},
+	{
+		uid: "3f4e06d3",
+		type: "item",
+		item: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

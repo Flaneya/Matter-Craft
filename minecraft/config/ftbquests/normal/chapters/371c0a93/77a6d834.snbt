@@ -1,0 +1,29 @@
+{
+	x: 1.0d,
+	y: -4.0d,
+	description: "Даёт &3ночное зрение&f",
+	dependencies: [
+		"99cd859f"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "647a0b76",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:nightvision_module"
+		}]
+	}],
+	rewards: [{
+		uid: "d281b6ce",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

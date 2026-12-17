@@ -1,0 +1,12 @@
+{
+	title: "Инструменты",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "thermalfoundation:wrench"
+	},
+	always_invisible: 0b,
+	group: -110232085,
+	default_quest_shape: "rsquare"
+}

@@ -1,0 +1,28 @@
+{
+	x: -0.5d,
+	y: -4.5d,
+	dependencies: [
+		"c2fc2708"
+	],
+	tasks: [{
+		uid: "735ff082",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_if_hopwire",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "6198b70e",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:singularity_counter_resonant"
+		}
+	}]
+}

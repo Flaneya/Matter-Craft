@@ -1,0 +1,18 @@
+filename = 'Modded_Legendary_Tooltips_1.0.zip'
+name = 'Modded Legendary Tooltips'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Modded_Legendary_Tooltips_1.0.zip'
+
+[download]
+hash = 'db9758869fdf47ec4f381efa08a5eb4d723f899f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5074125
+project-id = 969495

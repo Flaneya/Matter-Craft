@@ -1,0 +1,55 @@
+{
+	title: "Рюкзак &3курицы&f",
+	x: 0.0d,
+	y: -2.0d,
+	description: "Даёт каждые &b5-10&7 минуты яйцо в инвентарь",
+	dependencies: [
+		"c3cdd909",
+		"aac785f1"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "48fdb599",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 28s,
+			tag: {},
+			id: "travelersbackpack:travelers_backpack"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "50824698",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:leather"
+		}
+	},
+	{
+		uid: "4e73e0e3",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:glass"
+		},
+		count: 2
+	},
+	{
+		uid: "e34d97a1",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

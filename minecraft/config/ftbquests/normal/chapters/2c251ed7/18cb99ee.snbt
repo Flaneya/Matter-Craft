@@ -1,0 +1,26 @@
+{
+	x: -1.0d,
+	y: -2.5d,
+	shape: "rsquare",
+	description: "Миникарта",
+	text: [
+		"Должен лежать в слоте быстрого доступа для миникарты."
+	],
+	tasks: [{
+		uid: "a95b3b35",
+		type: "item",
+		items: [{
+			item: "antiqueatlas:empty_antique_atlas"
+		}]
+	}],
+	rewards: [{
+		uid: "31dcc88e",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

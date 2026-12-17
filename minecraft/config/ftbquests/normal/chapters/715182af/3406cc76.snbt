@@ -1,0 +1,47 @@
+{
+	x: 1.5d,
+	y: 2.5d,
+	description: "Использует &560 RF/t&f",
+	text: [
+		"Максимально использует &5600 RF/t&f."
+	],
+	dependencies: [
+		"dff7d5eb"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "79cf0286",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 5s,
+			tag: {
+				recipeType: 3
+			},
+			id: "mekanism:machineblock"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "a97f550a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		}
+	},
+	{
+		uid: "e159c570",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

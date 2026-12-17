@@ -1,0 +1,13 @@
+#Wed Jan 14 07:39:55 EET 2026
+AO=false
+LIGHT_SHAFT=false
+RETRO_FILTER_DEPTH=1
+SATURATION=0.80
+SHADOW=false
+SHADOW_COLOR=false
+SHADOW_FILTER=false
+SKY_B=248
+SKY_BLEND=0.7
+TAA=false
+shadowDistance=128.0
+shadowMapResolution=512

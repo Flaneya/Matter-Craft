@@ -1,0 +1,41 @@
+{
+	x: 1.5d,
+	y: -0.5d,
+	description: "Розбирает кибер-импланты и может дать чертёж.",
+	dependencies: [
+		"9d16036b",
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "554bd2bd",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "cyberware:engineering_table"
+		}]
+	}],
+	rewards: [{
+		uid: "c4525784",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 2
+	},
+	{
+		uid: "3db01841",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		}
+	}]
+}

@@ -1,0 +1,74 @@
+{
+	title: "Рюкзак &3крипера&f",
+	x: 1.5d,
+	y: -1.0d,
+	description: "Создаёт звук и внешность крипера при приседании зади игрока",
+	dependencies: [
+		"aac785f1"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "14f82280",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 64s,
+			tag: {
+				Items: [],
+				LeftTank: {
+					Empty: ""
+				},
+				LastTime: 0,
+				RightTank: {
+					Empty: ""
+				}
+			},
+			id: "travelersbackpack:travelers_backpack"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "4b7385bb",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:leather"
+		}
+	},
+	{
+		uid: "24edd16c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:glass"
+		},
+		count: 2
+	},
+	{
+		uid: "3c5c26e9",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "cafc5527",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gunpowder"
+		},
+		count: 4
+	}]
+}

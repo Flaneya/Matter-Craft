@@ -1,0 +1,29 @@
+{
+	x: -2.0d,
+	y: -3.0d,
+	description: "Даёт &3регенерацию III&f",
+	dependencies: [
+		"99cd859f"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "21a3eb25",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:regenerationplus_module"
+		}]
+	}],
+	rewards: [{
+		uid: "2c589fb9",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

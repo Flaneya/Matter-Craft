@@ -1,0 +1,60 @@
+{
+	title: "&dНитан",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "hbm:ore_depth_nether_nitan"
+	},
+	x: 4.0d,
+	y: 1.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "29b5a7c3",
+		type: "item",
+		title: "&dНитановая&f руда",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreNitanium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreNitanium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "ff99c07b",
+		type: "item",
+		title: "&dНитановая&f смесь",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "dustNitanium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any dustNitanium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "f52d1664",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:powder_nitan_mix"
+		}
+	}]
+}

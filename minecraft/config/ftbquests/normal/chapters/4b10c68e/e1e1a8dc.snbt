@@ -1,0 +1,16 @@
+{
+	x: 0.5d,
+	y: 2.0d,
+	tasks: [{
+		uid: "c8a6c1d1",
+		type: "item",
+		items: [{
+			item: "hbm:machine_amgen"
+		}]
+	}],
+	rewards: [{
+		uid: "27eca1ab",
+		type: "item",
+		item: "hbm:scraps 1 32"
+	}]
+}

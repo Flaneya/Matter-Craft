@@ -1,0 +1,30 @@
+{
+	x: -3.5d,
+	y: -3.5d,
+	description: "Прыгает и вконце взрываеться",
+	dependencies: [
+		"c2fc2708"
+	],
+	tasks: [{
+		uid: "54b5f06c",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_if_bouncy",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "e230ed57",
+		type: "item",
+		item: {
+			id: "hbm:grenade_if_bouncy",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

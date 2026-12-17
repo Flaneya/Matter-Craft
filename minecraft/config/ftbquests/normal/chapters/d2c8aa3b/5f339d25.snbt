@@ -1,0 +1,49 @@
+{
+	icon: {
+		Damage: 2s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "mekanism:ingot"
+	},
+	x: 1.5d,
+	y: 2.0d,
+	description: "В &3Металлургическом наполнителе&f --> &5Олово&f + &53 Меди&f.",
+	tasks: [{
+		uid: "a14357dc",
+		type: "item",
+		title: "Любой &3слиток бронзы&f",
+		icon: {
+			Damage: 2s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotBronze"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotBronze"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "bd38e6ec",
+		type: "item",
+		item: {
+			Damage: 2s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

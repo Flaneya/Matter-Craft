@@ -1,0 +1,26 @@
+{
+	x: -4.5d,
+	y: 7.0d,
+	dependencies: [
+		"70df330f"
+	],
+	tasks: [{
+		uid: "41354b0e",
+		type: "item",
+		items: [{
+			item: "hbm:australium_iii"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "b85eb9fc",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:australium_iii"
+		}
+	}]
+}

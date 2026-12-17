@@ -1,0 +1,16 @@
+filename = 'ConsoleFilter-1.12.2-1.1.1.jar'
+name = 'Console Filter'
+side = 'both'
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.12', '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'b1e5009b3de2e0e6d9aeee5db9ee3dfd48b7372b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 2540604
+project-id = 251985

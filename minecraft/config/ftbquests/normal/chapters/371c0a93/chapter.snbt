@@ -1,0 +1,15 @@
+{
+	title: "RFTools",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "rftools:rftools_shape_manual"
+	},
+	description: [
+		"Автоматизация и создание других миров"
+	],
+	always_invisible: 0b,
+	group: 0,
+	default_quest_shape: "rsquare"
+}

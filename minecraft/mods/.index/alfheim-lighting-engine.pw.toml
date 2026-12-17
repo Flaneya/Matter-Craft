@@ -1,0 +1,16 @@
+filename = 'Alfheim-1.6.jar'
+name = 'Alfheim'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '15aaa39a13e18ab2f29456b25fd9732da1949329'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6687458
+project-id = 910715

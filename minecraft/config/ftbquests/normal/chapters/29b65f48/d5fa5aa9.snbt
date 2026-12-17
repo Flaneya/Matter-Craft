@@ -1,0 +1,21 @@
+{
+	x: 4.5d,
+	y: 0.5d,
+	tasks: [{
+		uid: "40719060",
+		type: "item",
+		items: [{
+			item: "hbm:nuke_n2"
+		}]
+	}],
+	rewards: [{
+		uid: "1ffcfefd",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:nuke_n2"
+		}
+	}]
+}

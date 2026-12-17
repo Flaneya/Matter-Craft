@@ -1,0 +1,55 @@
+{
+	title: "Красный фосфор",
+	icon: "hbm:ore_nether_fire",
+	x: 0.0d,
+	y: 1.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "261451fd",
+		type: "item",
+		title: "Фосфорная руда",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreRedPhosphorus"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreRedPhosphorus"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "2ce2de6e",
+		type: "item",
+		title: "Красный фосфор",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "dustRedPhosphorus"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any dustRedPhosphorus"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "b2a74e79",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:powder_fire"
+		}
+	}]
+}

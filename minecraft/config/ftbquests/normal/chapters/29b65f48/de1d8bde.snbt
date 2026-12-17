@@ -1,0 +1,21 @@
+{
+	x: 7.5d,
+	y: 0.5d,
+	tasks: [{
+		uid: "a6ccb176",
+		type: "item",
+		items: [{
+			item: "hbm:bomb_multi"
+		}]
+	}],
+	rewards: [{
+		uid: "5f09039d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:bomb_multi"
+		}
+	}]
+}

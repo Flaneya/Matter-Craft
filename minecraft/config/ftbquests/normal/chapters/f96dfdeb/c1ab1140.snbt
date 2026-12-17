@@ -1,0 +1,54 @@
+{
+	icon: {
+		Damage: 67s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "thermalfoundation:material"
+	},
+	x: -1.5d,
+	y: 2.5d,
+	description: "Передробить &3свинец",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"f6bf2daa"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "c4807229",
+		type: "item",
+		title: "Любой измельчённый &3свинец&f",
+		icon: {
+			Damage: 67s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "dustLead"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any dustLead"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "7b66a143",
+		type: "item",
+		item: {
+			Damage: 131s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

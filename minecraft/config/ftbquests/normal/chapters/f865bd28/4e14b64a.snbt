@@ -1,0 +1,47 @@
+{
+	title: "Убийство &3магмовых кубов",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:magma_cream"
+	},
+	x: 2.0d,
+	y: 1.0d,
+	shape: "diamond",
+	description: "Берёт из статистики персонажа",
+	can_repeat: 1b,
+	hide: 1b,
+	tasks: [{
+		uid: "c7f5912b",
+		type: "kill",
+		title: "Убийство &610 &3магмовых кубов",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:magma_cream"
+		},
+		entity: "minecraft:magma_cube",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "54ac2633",
+		type: "item",
+		auto: "enabled",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:magma_cream"
+		},
+		count: 3,
+		random_bonus: 4
+	},
+	{
+		uid: "ca99b0e0",
+		type: "xp_levels",
+		auto: "enabled",
+		xp_levels: 1
+	}]
+}

@@ -1,0 +1,60 @@
+{
+	title: "Алюминий",
+	icon: "thermalfoundation:ore 1 4",
+	x: -4.0d,
+	y: 0.5d,
+	shape: "diamond",
+	description: "Y:&640&7-&685",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "8752b8a4",
+		type: "item",
+		title: "Любой слиток алюминия",
+		icon: "thermalfoundation:material 1 132",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotAluminum"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotAluminum"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "b77eb66d",
+		type: "item",
+		title: "Любая алюминиевая руда",
+		icon: "thermalfoundation:ore 1 4",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreAluminum"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreAluminum"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "15194779",
+		type: "item",
+		item: {
+			Damage: 132s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

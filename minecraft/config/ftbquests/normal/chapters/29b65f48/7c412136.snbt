@@ -1,0 +1,29 @@
+{
+	x: -0.5d,
+	y: -2.5d,
+	description: "Создаёт сингулярность",
+	dependencies: [
+		"c2fc2708"
+	],
+	tasks: [{
+		uid: "b884ae18",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_if_spark",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "3cd5d279",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:singularity_spark"
+		}
+	}]
+}

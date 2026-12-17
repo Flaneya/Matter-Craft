@@ -1,0 +1,61 @@
+{
+	title: "&lНикель",
+	icon: "thermalfoundation:ore 1 5",
+	x: -5.0d,
+	y: 0.5d,
+	shape: "diamond",
+	description: "Y:&68&7-&624",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "6623ceed",
+		type: "item",
+		title: "&fСлиток &lникеля",
+		icon: "thermalfoundation:material 1 133",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotNickel"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotNickel"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "1996bbc3",
+		type: "item",
+		title: "&lНикелевая&f руда",
+		icon: "thermalfoundation:ore 1 5",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreNickel"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreNickel"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "1e80bef7",
+		type: "item",
+		title: "&lНикелевый &fслиток",
+		item: {
+			Damage: 133s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

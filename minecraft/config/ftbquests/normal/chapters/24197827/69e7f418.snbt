@@ -1,0 +1,36 @@
+{
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "appliedenergistics2:quartz_ore"
+	},
+	x: -2.0d,
+	y: 0.0d,
+	description: "Y:&612&7-&674",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "8da3ffbd",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material"
+		}]
+	},
+	{
+		uid: "c4c31d5b",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:quartz_ore"
+		}]
+	}],
+	rewards: [{
+		uid: "2cc9041c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:material"
+		}
+	}]
+}

@@ -1,0 +1,55 @@
+{
+	icon: {
+		Damage: 164s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "thermalfoundation:material"
+	},
+	x: 0.5d,
+	y: 2.5d,
+	description: "1 &3медь&7 и 1 &3никель",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"8c00e610",
+		"5e74dfd5"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "ca2194c9",
+		type: "item",
+		title: "Любой &3константан&f",
+		icon: {
+			Damage: 164s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotConstantan"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotConstantan"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "88ffe0c9",
+		type: "item",
+		item: {
+			Damage: 164s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

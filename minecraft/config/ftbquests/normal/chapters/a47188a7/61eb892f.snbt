@@ -1,0 +1,30 @@
+{
+	x: 5.5d,
+	y: -1.0d,
+	dependencies: [
+		"18de38fc"
+	],
+	tasks: [{
+		uid: "ee598d01",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:hazmat_paa_plate"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "8dd63747",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:plate_paa"
+		},
+		count: 2
+	}]
+}

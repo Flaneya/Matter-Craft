@@ -1,0 +1,29 @@
+{
+	x: 4.5d,
+	y: 3.0d,
+	description: "Для отливки &3пластин",
+	dependencies: [
+		"c96de6a8"
+	],
+	tasks: [{
+		uid: "f546379e",
+		type: "item",
+		items: [{
+			Damage: 3s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:cast_custom"
+		}]
+	}],
+	rewards: [{
+		uid: "787fc969",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

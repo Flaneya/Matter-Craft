@@ -1,0 +1,20 @@
+{
+	x: 6.0d,
+	y: -1.5d,
+	text: [
+		"Можно перекрасить три полоски",
+		"Синхронизируеться с одинаковым цветом трёх полосок"
+	],
+	tasks: [{
+		uid: "e7a3c34e",
+		type: "item",
+		items: [{
+			item: "enderstorage:ender_storage 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "048c0275",
+		type: "item",
+		item: "minecraft:blaze_rod"
+	}]
+}

@@ -1,0 +1,30 @@
+{
+	x: 5.5d,
+	y: 2.5d,
+	description: "Для отливки &3самородка",
+	dependencies: [
+		"c96de6a8"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "3493dc58",
+		type: "item",
+		items: [{
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:cast_custom"
+		}]
+	}],
+	rewards: [{
+		uid: "98ccaee8",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

@@ -1,0 +1,12 @@
+{
+	x: 0.5d,
+	y: -6.0d,
+	shape: "hexagon",
+	tasks: [{
+		uid: "8589947e",
+		type: "item",
+		items: [{
+			item: "minecraft:gravel"
+		}]
+	}]
+}

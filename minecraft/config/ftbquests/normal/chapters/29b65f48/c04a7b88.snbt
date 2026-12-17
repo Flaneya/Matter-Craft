@@ -1,0 +1,21 @@
+{
+	x: 3.5d,
+	y: 0.5d,
+	tasks: [{
+		uid: "51be9446",
+		type: "item",
+		items: [{
+			item: "hbm:nuke_solinium"
+		}]
+	}],
+	rewards: [{
+		uid: "0b09bb83",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:nuke_solinium"
+		}
+	}]
+}

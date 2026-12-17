@@ -1,0 +1,59 @@
+{
+	title: "Наковальня &b3&f Уровня",
+	icon: {
+		id: "hbm:anvil_meteorite",
+		Count: 1b,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		}
+	},
+	x: -3.0d,
+	y: 1.0d,
+	description: "3 Уровень - Разблокированы рецепты пуль из звёздного металла, Вспомогательной градирни, пластин из большинства металлов и сплавов, а так же пуль из звёздного металла, Композитных пластин из деш, Смешанных пластин, улучшений 2 уровня.",
+	dependencies: [
+		"8fc57090"
+	],
+	or_tasks: 1b,
+	tasks: [{
+		uid: "789c30ed",
+		type: "item",
+		items: [{
+			id: "hbm:anvil_meteorite",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	},
+	{
+		uid: "2a21f45b",
+		type: "item",
+		items: [{
+			id: "hbm:anvil_starmetal",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "5733d470",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_meteorite"
+		}
+	},
+	{
+		uid: "ff9163a2",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_starmetal"
+		}
+	}]
+}

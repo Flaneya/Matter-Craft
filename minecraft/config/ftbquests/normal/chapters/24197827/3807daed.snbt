@@ -1,0 +1,61 @@
+{
+	title: "&2Уран",
+	icon: "hbm:ore_uranium",
+	x: -3.0d,
+	y: 0.5d,
+	shape: "diamond",
+	description: "Y:&68&7-&624",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "7c40c566",
+		type: "item",
+		title: "Любой &2уран",
+		icon: "immersiveengineering:metal 1 5",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotUranium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotUranium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "8a8ef431",
+		type: "item",
+		title: "Любая &2урановая&f руда",
+		icon: "immersiveengineering:ore 1 5",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreUranium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreUranium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "53ad5756",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 5s,
+			id: "immersiveengineering:metal",
+			Count: 1b
+		}
+	}]
+}

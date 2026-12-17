@@ -1,0 +1,40 @@
+{
+	title: "Природный декор",
+	icon: "biomesoplenty:mushroom 1 1",
+	x: -6.5d,
+	y: 0.0d,
+	description: "Декор",
+	tasks: [{
+		uid: "21837a8b",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:waterlily 1 3"
+		}]
+	},
+	{
+		uid: "30af4f35",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:plant_1 1 8"
+		}]
+	},
+	{
+		uid: "3d35cf9f",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:mushroom 1 1"
+		}]
+	},
+	{
+		uid: "f91f3676",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:mudball"
+		}]
+	}],
+	rewards: [{
+		uid: "bc5a9830",
+		type: "item",
+		item: "minecraft:iron_ore"
+	}]
+}

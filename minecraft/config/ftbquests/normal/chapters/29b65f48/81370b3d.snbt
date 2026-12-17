@@ -1,0 +1,30 @@
+{
+	x: 3.0d,
+	y: -2.0d,
+	description: "Создаёт отравляющее облако",
+	dependencies: [
+		"42641a60"
+	],
+	tasks: [{
+		uid: "84f684b4",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_poison",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "2e9c5002",
+		type: "item",
+		item: {
+			id: "hbm:grenade_poison",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

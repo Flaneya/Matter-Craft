@@ -1,0 +1,30 @@
+{
+	x: -1.5d,
+	y: -5.5d,
+	description: "Положить в сборочную машину в слот батареи, и что-то скрафтить",
+	dependencies: [
+		"6818007b"
+	],
+	tasks: [{
+		uid: "316d07c1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:meteorite_sword_machined"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "4a5a29bb",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_steel"
+		}
+	}]
+}

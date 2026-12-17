@@ -1,0 +1,23 @@
+{
+	x: -1.5d,
+	y: -1.0d,
+	description: "Наносит урон любым сущностям",
+	hide: 1b,
+	tasks: [{
+		uid: "b455d0b1",
+		type: "item",
+		items: [{
+			item: "tconstruct:punji"
+		}]
+	}],
+	rewards: [{
+		uid: "5fe1800d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:reeds"
+		}
+	}]
+}

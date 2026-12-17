@@ -1,0 +1,24 @@
+{
+	x: 1.0d,
+	y: 4.5d,
+	tasks: [{
+		uid: "ffaf7d51",
+		type: "item",
+		items: [{
+			item: "hbm:steel_legs"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "eb0c444b",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_steel"
+		},
+		count: 2
+	}]
+}

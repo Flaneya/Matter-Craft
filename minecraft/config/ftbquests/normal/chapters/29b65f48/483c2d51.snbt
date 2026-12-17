@@ -1,0 +1,23 @@
+{
+	x: 0.5d,
+	y: -1.5d,
+	shape: "diamond",
+	description: "Взрыв толстяка в маленьком виде",
+	tasks: [{
+		uid: "1dba7418",
+		type: "item",
+		items: [{
+			item: "hbm:mine_fat"
+		}]
+	}],
+	rewards: [{
+		uid: "6274e05e",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:mine_fat"
+		}
+	}]
+}

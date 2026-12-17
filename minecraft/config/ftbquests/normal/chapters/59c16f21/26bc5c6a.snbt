@@ -1,0 +1,23 @@
+{
+	x: 0.0d,
+	y: 2.5d,
+	description: "&3Компонент&7",
+	hide: 1b,
+	tasks: [{
+		uid: "2f48e9bd",
+		type: "item",
+		items: [{
+			item: "tconstruct:pattern"
+		}]
+	}],
+	rewards: [{
+		uid: "11c47878",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:pattern"
+		}
+	}]
+}

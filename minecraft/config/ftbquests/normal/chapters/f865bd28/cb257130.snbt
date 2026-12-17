@@ -1,0 +1,58 @@
+{
+	title: "Убйство &3скелетов",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:skull"
+	},
+	x: -2.0d,
+	y: 0.0d,
+	shape: "diamond",
+	description: "Берёт из статистики персонажа",
+	can_repeat: 1b,
+	hide: 1b,
+	tasks: [{
+		uid: "e7ec75c7",
+		type: "kill",
+		title: "Убийство &625 &3скелетов",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:bone"
+		},
+		entity: "minecraft:skeleton",
+		value: 25L
+	}],
+	rewards: [{
+		uid: "582d4cf0",
+		type: "item",
+		auto: "enabled",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:skull"
+		}
+	},
+	{
+		uid: "5d6b518f",
+		type: "item",
+		auto: "enabled",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:bone"
+		},
+		count: 10,
+		random_bonus: 10
+	},
+	{
+		uid: "4871c28e",
+		type: "xp_levels",
+		auto: "enabled",
+		xp_levels: 1
+	}]
+}

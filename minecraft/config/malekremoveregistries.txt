@@ -1,0 +1,6 @@
+lucraftcore:ore_titanium
+lucraftcore:block_titanium
+infinity:reality_stone
+infinity:space_stone
+appliedenergistics2:smooth_sky_stone_chest
+mekanism:dust

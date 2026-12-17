@@ -1,0 +1,38 @@
+{
+	x: 4.5d,
+	y: -2.0d,
+	description: "Освещает место как &3факел",
+	dependencies: [
+		"4f9e33b9"
+	],
+	tasks: [{
+		uid: "635b8629",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone_lamp"
+		}]
+	}],
+	rewards: [{
+		uid: "d0156c7e",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		}
+	},
+	{
+		uid: "e6b0ad33",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:glowstone"
+		}
+	}]
+}

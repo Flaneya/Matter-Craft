@@ -1,0 +1,30 @@
+{
+	title: "Наковальня &c6&f Уровня",
+	x: -1.0d,
+	y: 0.0d,
+	description: "6 Уровень - Появляется рецепт Составной пластины из эвфемия и Фау-обшивки брони.",
+	dependencies: [
+		"8fc57090"
+	],
+	tasks: [{
+		uid: "a0910e4f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:anvil_schrabidate"
+		}]
+	}],
+	rewards: [{
+		uid: "8906e5e5",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_schrabidate"
+		},
+		count: 3
+	}]
+}

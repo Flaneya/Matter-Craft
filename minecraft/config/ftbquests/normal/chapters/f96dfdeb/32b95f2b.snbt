@@ -1,0 +1,43 @@
+{
+	icon: {
+		Damage: 6s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "thermalfoundation:ore"
+	},
+	x: 1.5d,
+	y: 0.5d,
+	description: "Сплавы: &3эндериум&f.",
+	hide: 1b,
+	tasks: [{
+		uid: "b1e1c0b4",
+		type: "item",
+		title: "Любая &3платина&f",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotPlatinum"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotPlatinum"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "df1ed05d",
+		type: "item",
+		item: {
+			Damage: 134s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

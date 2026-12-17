@@ -1,0 +1,25 @@
+{
+	x: -4.0d,
+	y: -2.0d,
+	text: [
+		"Сильный тык но ты замедлен"
+	],
+	dependencies: [
+		"70df330f"
+	],
+	tasks: [{
+		uid: "4679fe69",
+		type: "item",
+		items: [{
+			item: "hbm:schrabidium_hammer"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "4cdc5f25",
+		type: "item",
+		item: "hbm:block_schrabidium",
+		count: 10
+	}]
+}

@@ -1,0 +1,32 @@
+{
+	x: 11.5d,
+	y: 0.0d,
+	description: "Хранит &53 200 000 AE&f",
+	dependencies: [
+		"c339f5d4"
+	],
+	tasks: [{
+		uid: "a733b410",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {},
+			Count: 1b,
+			id: "appliedenergistics2:improved_energy_cell"
+		}]
+	}],
+	rewards: [{
+		uid: "de7aebde",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {},
+			Count: 1b,
+			id: "appliedenergistics2:improved_energy_cell"
+		}
+	}]
+}

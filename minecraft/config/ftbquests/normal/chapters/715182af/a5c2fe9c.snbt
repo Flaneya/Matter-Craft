@@ -1,0 +1,48 @@
+{
+	x: 6.5d,
+	y: 0.0d,
+	description: "Использует &5100 RF/t&f.",
+	text: [
+		"Максимально использует &51 kRF/t&f."
+	],
+	dependencies: [
+		"0bb349ad"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "8cf30ffb",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 6s,
+			tag: {
+				recipeType: 8
+			},
+			id: "mekanism:machineblock"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6aa56503",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		}
+	},
+	{
+		uid: "629c7487",
+		type: "item",
+		item: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

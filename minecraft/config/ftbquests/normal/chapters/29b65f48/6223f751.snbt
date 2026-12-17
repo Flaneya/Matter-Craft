@@ -1,0 +1,30 @@
+{
+	x: 3.0d,
+	y: -4.0d,
+	description: "Маленький взрыв",
+	dependencies: [
+		"42641a60"
+	],
+	tasks: [{
+		uid: "9b764d5f",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_strong",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "189e8f3d",
+		type: "item",
+		item: {
+			id: "hbm:grenade_strong",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

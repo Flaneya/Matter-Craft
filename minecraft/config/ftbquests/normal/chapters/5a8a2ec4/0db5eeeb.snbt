@@ -1,0 +1,21 @@
+{
+	x: -2.5d,
+	y: 5.5d,
+	tasks: [{
+		uid: "5aaf2593",
+		type: "item",
+		items: [{
+			item: "hbm:radaway_strong"
+		}]
+	}],
+	rewards: [{
+		uid: "42a4b072",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:radaway_strong"
+		}
+	}]
+}

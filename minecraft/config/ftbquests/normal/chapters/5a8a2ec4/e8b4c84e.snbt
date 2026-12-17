@@ -1,0 +1,21 @@
+{
+	x: -3.5d,
+	y: 1.5d,
+	tasks: [{
+		uid: "cae3a4f8",
+		type: "item",
+		items: [{
+			item: "hbm:syringe_awesome"
+		}]
+	}],
+	rewards: [{
+		uid: "b6e9ebfa",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:syringe_awesome"
+		}
+	}]
+}

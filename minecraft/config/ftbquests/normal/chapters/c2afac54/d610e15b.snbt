@@ -1,0 +1,64 @@
+{
+	x: 2.0d,
+	y: 4.0d,
+	description: "Хранит &3энергию",
+	text: [
+		"Можна &3усилить&f набором обновлений."
+	],
+	dependencies: [
+		"f6bf2daa",
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "7256e210",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Level: 0b,
+				Send: 1000,
+				SideCache: [B;
+					2b,
+					1b,
+					1b,
+					1b,
+					1b,
+					1b
+				],
+				Facing: 3b,
+				Recv: 1000
+			},
+			id: "thermalexpansion:cell"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "f19979d1",
+		type: "item",
+		item: {
+			Damage: 131s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 4
+	},
+	{
+		uid: "96ebf76e",
+		type: "item",
+		item: {
+			Damage: 161s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 4
+	}]
+}

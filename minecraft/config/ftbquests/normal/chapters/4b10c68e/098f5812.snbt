@@ -1,0 +1,24 @@
+{
+	x: -10.5d,
+	y: -1.0d,
+	description: "Гайд по первому РБМК",
+	tasks: [{
+		uid: "b859f658",
+		type: "item",
+		items: [{
+			item: "hbm:book_guide_book 1 1"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "94037146",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_steel"
+		},
+		count: 2
+	}]
+}

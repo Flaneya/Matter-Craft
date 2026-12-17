@@ -1,0 +1,28 @@
+{
+	x: 3.0d,
+	y: 0.0d,
+	description: "Нужен для &3крафтов",
+	dependencies: [
+		"72284716"
+	],
+	tasks: [{
+		uid: "69a5e6e1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:blaze_powder"
+		}]
+	}],
+	rewards: [{
+		uid: "809f8060",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:blaze_powder"
+		}
+	}]
+}

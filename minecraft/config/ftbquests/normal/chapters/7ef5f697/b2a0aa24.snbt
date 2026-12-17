@@ -1,0 +1,27 @@
+{
+	x: -4.5d,
+	y: -0.5d,
+	shape: "diamond",
+	description: "Алмазный уровень инструмента",
+	hide: 1b,
+	tasks: [{
+		uid: "6bd760a4",
+		type: "item",
+		items: [{
+			item: "mekanismtools:ironpaxel"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "67575768",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 2
+	}]
+}

@@ -1,0 +1,22 @@
+{
+	x: 0.5d,
+	y: 2.5d,
+	shape: "diamond",
+	tasks: [{
+		uid: "04039d64",
+		type: "item",
+		items: [{
+			item: "hbm:siox"
+		}]
+	}],
+	rewards: [{
+		uid: "e1fcba54",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:siox"
+		}
+	}]
+}

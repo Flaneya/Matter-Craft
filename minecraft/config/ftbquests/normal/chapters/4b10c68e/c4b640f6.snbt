@@ -1,0 +1,22 @@
+{
+	x: -8.5d,
+	y: 3.0d,
+	tasks: [{
+		uid: "bc4b68af",
+		type: "item",
+		items: [{
+			item: "hbm:rbmk_outgasser"
+		}]
+	}],
+	rewards: [{
+		uid: "06b557dd",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_steel"
+		},
+		count: 4
+	}]
+}

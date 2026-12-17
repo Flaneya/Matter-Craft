@@ -1,0 +1,25 @@
+{
+	x: 2.5d,
+	y: -2.0d,
+	description: "Отсылка на &3Terraria",
+	tasks: [{
+		uid: "0c867e7b",
+		type: "item",
+		items: [{
+			item: "hbm:rod_of_discord"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "2c0e3990",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:block_steel"
+		},
+		count: 10
+	}]
+}

@@ -1,0 +1,33 @@
+{
+	x: -0.5d,
+	y: 2.5d,
+	description: "Соединяет &3МЕ&7 с 1 а другой на другой стороне",
+	text: [
+		"Подключать их &3беспроводной комплект настройки&f."
+	],
+	dependencies: [
+		"a940c39a",
+		"a71826d7"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "20d66bee",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ae2stuff:wireless"
+		}]
+	}],
+	rewards: [{
+		uid: "d981652f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ae2stuff:wireless"
+		}
+	}]
+}

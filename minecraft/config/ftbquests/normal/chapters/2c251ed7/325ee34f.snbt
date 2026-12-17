@@ -1,0 +1,60 @@
+{
+	title: "&3Лазурит",
+	icon: "minecraft:lapis_ore",
+	x: 1.0d,
+	y: -3.5d,
+	description: "Y:&614&7-&615",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "16d33fe3",
+		type: "item",
+		title: "&3Лазурит",
+		icon: "minecraft:dye 1 4",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "gemLapis"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any gemLapis"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "b723ebf4",
+		type: "item",
+		title: "&3Лазуритовая &fруда",
+		icon: "minecraft:lapis_ore",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreLapis"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreLapis"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "dd10482b",
+		type: "item",
+		title: "&3Лазурит",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:dye"
+		}
+	}]
+}

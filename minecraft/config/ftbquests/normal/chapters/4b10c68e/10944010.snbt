@@ -1,0 +1,36 @@
+{
+	x: -2.5d,
+	y: 7.0d,
+	dependencies: [
+		"70df330f"
+	],
+	tasks: [{
+		uid: "8bba7636",
+		type: "item",
+		items: [{
+			item: "hbm:machine_fel"
+		}]
+	}],
+	rewards: [{
+		uid: "fa422c3f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_steel"
+		},
+		count: 4
+	},
+	{
+		uid: "0bc274ba",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_desh"
+		},
+		count: 2
+	}]
+}

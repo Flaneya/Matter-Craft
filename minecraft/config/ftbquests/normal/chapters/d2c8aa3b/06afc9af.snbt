@@ -1,0 +1,69 @@
+{
+	x: 2.5d,
+	y: 3.0d,
+	description: "Поставить можна только на &3Зарядник&f.",
+	text: [
+		"Вмещает &540kRF&f.",
+		"Имеет свой &3Инвентарь&f - размером з сундука",
+		"Имеет &3Печку&f.",
+		"Имеет &3Наковальню&f.",
+		"Имеет &3Верстак&f.",
+		"Имеет режим &3Следовать&f - следует за игроком.",
+		"Имеет режим &3Сбора предметов&f.",
+		"Радиус сбора &69&f блоков от робота.",
+		"Есть ячейку для &3Батарейки&f.",
+		"Кнопка &3Вернуться домой&f - телепортирует робота на зарядник к которому его поставили первоначально.",
+		"Принимает &4Урон&f тратя на это &5Энергию&f.",
+		"Если будет падать или далеко от игрока &3телепортируеться&f около него."
+	],
+	dependencies: [
+		"c0448e89",
+		"ed20a1c1"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "17715d4c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:robit"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "eba49f4a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		},
+		count: 2
+	},
+	{
+		uid: "958cb98f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	},
+	{
+		uid: "32f63e1e",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 2
+	}]
+}

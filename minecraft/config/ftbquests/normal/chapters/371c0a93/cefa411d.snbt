@@ -1,0 +1,64 @@
+{
+	x: 1.5d,
+	y: 1.5d,
+	description: "Включить &3умным ключом",
+	text: [
+		"Защищает от &3мобов&f, &3игроков&f и от большенства &3взрывов&f."
+	],
+	dependencies: [
+		"325ee34f",
+		"a940c39a",
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "40684e60",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:shield_block1"
+		}]
+	}],
+	rewards: [{
+		uid: "e4e6538f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:obsidian"
+		}
+	},
+	{
+		uid: "604a81c6",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	},
+	{
+		uid: "bcf2d7a0",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "f2738e0d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		}
+	}]
+}

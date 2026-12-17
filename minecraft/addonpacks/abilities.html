@@ -1,0 +1,2264 @@
+<html><head><title>Abilities</title><style>
+table{font-family:arial, sans-serif;border-collapse:collapse;}
+td,th{border:1px solid #666666;text-align:left;padding:8px;min-width:45px;}
+th{background-color:#CCCCCC;}
+p{margin:0;}
+tr:nth-child(even){background-color:#D8D8D8;}
+tr:nth-child(odd){background-color:#EEEEEE;}
+td.true{background-color:#72FF85AA;}
+td.false{background-color:#FF6666AA;}
+td.other{background-color:#42A3FFAA;}
+td.error{color:#FF0000;}
+th,td.true,td.false,td.other{text-align:center;}
+</style></head><body><h1>Infinityraft</h1>
+<ul>
+<li><a href="#infinity:snap">infinity.abilities.snap.name</a></li>
+<li><a href="#infinity:kill">infinity.abilities.kill.name</a></li>
+<li><a href="#infinity:changesnap">infinity.abilities.changesnap.name</a></li>
+<li><a href="#infinity:saturation">infinity.abilities.saturation.name</a></li>
+<li><a href="#infinity:locate">infinity.abilities.locate.name</a></li>
+</ul>
+<h1>PymTech</h1>
+<ul>
+<li><a href="#pymtech:pym_particle_size">Частица Пима</a></li>
+<li><a href="#pymtech:regulator">Регулятор</a></li>
+<li><a href="#pymtech:shrink_suit">Уменьшенный Костюм</a></li>
+<li><a href="#pymtech:soul_detect">Отслеживание Души</a></li>
+<li><a href="#pymtech:soul_world_teleport">Телепорт в Мир Душ</a></li>
+<li><a href="#pymtech:soul_world_teleport_target">Цель телепортируется в Мир Душ</a></li>
+</ul>
+<h1>Lucraft: Core Unofficial</h1>
+<ul>
+<li><a href="#lucraftcore:toggle_power">Включить Силу</a></li>
+<li><a href="#lucraftcore:health">Здоровье</a></li>
+<li><a href="#lucraftcore:healing">Исцеление</a></li>
+<li><a href="#lucraftcore:strength">Сила</a></li>
+<li><a href="#lucraftcore:punch">Урон От Удара</a></li>
+<li><a href="#lucraftcore:sprint">Скорость Бега</a></li>
+<li><a href="#lucraftcore:jump_boost">Прыжок</a></li>
+<li><a href="#lucraftcore:resistance">Сопротивление</a></li>
+<li><a href="#lucraftcore:fall_resistance">Сопротивление Падению</a></li>
+<li><a href="#lucraftcore:fire_resistance">Огнестойкость</a></li>
+<li><a href="#lucraftcore:step_assist">Шаг Через Блоки</a></li>
+<li><a href="#lucraftcore:size_change">Изменение Размера</a></li>
+<li><a href="#lucraftcore:teleport">Телепортация</a></li>
+<li><a href="#lucraftcore:knockback_resistance">Сопротивление Отдаче</a></li>
+<li><a href="#lucraftcore:potion_punch">Зелье-Удар</a></li>
+<li><a href="#lucraftcore:slowfall">Медленное Падение</a></li>
+<li><a href="#lucraftcore:energy_blast">Энергетический Взрыв</a></li>
+<li><a href="#lucraftcore:fire_punch">Огненный Удар</a></li>
+<li><a href="#lucraftcore:flight">Полет</a></li>
+<li><a href="#lucraftcore:water_breathing">Подводное Дыхание</a></li>
+<li><a href="#lucraftcore:tough_lungs">Крепкие Лёгкие</a></li>
+<li><a href="#lucraftcore:invisibility">Невидимость</a></li>
+<li><a href="#lucraftcore:command">Команда</a></li>
+<li><a href="#lucraftcore:command_loop">Команда</a></li>
+<li><a href="#lucraftcore:command_toggle">Команда</a></li>
+<li><a href="#lucraftcore:command_held">Команда</a></li>
+<li><a href="#lucraftcore:command_on_gain">Команда При Получении</a></li>
+<li><a href="#lucraftcore:command_on_lose">Команда При Потере</a></li>
+<li><a href="#lucraftcore:set_punch">Сильный Удар</a></li>
+<li><a href="#lucraftcore:optic_blast">Оптическое зрение</a></li>
+<li><a href="#lucraftcore:sword_hand_breaker">lucraftcore.abilities.sword_hand_breaker.name</a></li>
+<li><a href="#lucraftcore:pickaxe_hand_breaker">lucraftcore.abilities.pickaxe_hand_breaker.name</a></li>
+<li><a href="#lucraftcore:axe_hand_breaker">lucraftcore.abilities.axe_hand_breaker.name</a></li>
+<li><a href="#lucraftcore:shovel_hand_breaker">lucraftcore.abilities.shovel_hand_breaker.name</a></li>
+</ul>
+
+<hr>
+<p><h1 id="lucraftcore:toggle_power">Включить Силу</h1>
+<h3>lucraftcore:toggle_power</h3>
+Type: TOGGLE</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:toggle_power",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"lucraftcore.abilities.toggle_power.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.toggle_power.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:health">Здоровье</h1>
+<h3>lucraftcore:health</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:health",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.health.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "amount": 1.0,<br>
+  "operation": 0,<br>
+  "uuid": "0669d99d-b34d-40fc-a4d8-c7ee963cc842"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.health.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>amount</code></td>
+<td><code>Float</code></td>
+<td><code>1.0</code></td>
+<td><p>The amount for the giving attribute modifier</p>
+</td></tr><br><tr>
+<td><code>operation</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>The operation for the giving attribute modifier (More: https://minecraft.gamepedia.com/Attribute#Operations)</p>
+</td></tr><br><tr>
+<td><code>uuid</code></td>
+<td><code>UUID</code></td>
+<td><code>"0669d99d-b34d-40fc-a4d8-c7ee963cc842"</code></td>
+<td><p>Sets the unique identifier for this attribute modifier</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:healing">Исцеление</h1>
+<h3>lucraftcore:healing</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:healing",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.healing.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "frequency": 20,<br>
+  "amount": 0.5<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.healing.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>frequency</code></td>
+<td><code>Integer</code></td>
+<td><code>20</code></td>
+<td><p>Sets the frequency of healing (in ticks)</p>
+</td></tr><br><tr>
+<td><code>amount</code></td>
+<td><code>Float</code></td>
+<td><code>0.5</code></td>
+<td><p>Sets the amount of hearts for each healing</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:strength">Сила</h1>
+<h3>lucraftcore:strength</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:strength",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.strength.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "amount": 1.0,<br>
+  "operation": 0,<br>
+  "uuid": "0669d99d-b34d-40fc-a4d8-c7ee963cc842"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.strength.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>amount</code></td>
+<td><code>Float</code></td>
+<td><code>1.0</code></td>
+<td><p>The amount for the giving attribute modifier</p>
+</td></tr><br><tr>
+<td><code>operation</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>The operation for the giving attribute modifier (More: https://minecraft.gamepedia.com/Attribute#Operations)</p>
+</td></tr><br><tr>
+<td><code>uuid</code></td>
+<td><code>UUID</code></td>
+<td><code>"0669d99d-b34d-40fc-a4d8-c7ee963cc842"</code></td>
+<td><p>Sets the unique identifier for this attribute modifier</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:punch">Урон От Удара</h1>
+<h3>lucraftcore:punch</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:punch",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.punch.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "amount": 1.0,<br>
+  "operation": 0,<br>
+  "uuid": "0669d99d-b34d-40fc-a4d8-c7ee963cc842"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.punch.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>amount</code></td>
+<td><code>Float</code></td>
+<td><code>1.0</code></td>
+<td><p>The amount for the giving attribute modifier</p>
+</td></tr><br><tr>
+<td><code>operation</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>The operation for the giving attribute modifier (More: https://minecraft.gamepedia.com/Attribute#Operations)</p>
+</td></tr><br><tr>
+<td><code>uuid</code></td>
+<td><code>UUID</code></td>
+<td><code>"0669d99d-b34d-40fc-a4d8-c7ee963cc842"</code></td>
+<td><p>Sets the unique identifier for this attribute modifier</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:sprint">Скорость Бега</h1>
+<h3>lucraftcore:sprint</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:sprint",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.sprint.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "amount": 1.0,<br>
+  "operation": 0,<br>
+  "uuid": "0669d99d-b34d-40fc-a4d8-c7ee963cc842"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.sprint.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>amount</code></td>
+<td><code>Float</code></td>
+<td><code>1.0</code></td>
+<td><p>The amount for the giving attribute modifier</p>
+</td></tr><br><tr>
+<td><code>operation</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>The operation for the giving attribute modifier (More: https://minecraft.gamepedia.com/Attribute#Operations)</p>
+</td></tr><br><tr>
+<td><code>uuid</code></td>
+<td><code>UUID</code></td>
+<td><code>"0669d99d-b34d-40fc-a4d8-c7ee963cc842"</code></td>
+<td><p>Sets the unique identifier for this attribute modifier</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:jump_boost">Прыжок</h1>
+<h3>lucraftcore:jump_boost</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:jump_boost",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.jump_boost.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "amount": 1.0,<br>
+  "operation": 0,<br>
+  "uuid": "0669d99d-b34d-40fc-a4d8-c7ee963cc842"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.jump_boost.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>amount</code></td>
+<td><code>Float</code></td>
+<td><code>1.0</code></td>
+<td><p>The amount for the giving attribute modifier</p>
+</td></tr><br><tr>
+<td><code>operation</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>The operation for the giving attribute modifier (More: https://minecraft.gamepedia.com/Attribute#Operations)</p>
+</td></tr><br><tr>
+<td><code>uuid</code></td>
+<td><code>UUID</code></td>
+<td><code>"0669d99d-b34d-40fc-a4d8-c7ee963cc842"</code></td>
+<td><p>Sets the unique identifier for this attribute modifier</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:resistance">Сопротивление</h1>
+<h3>lucraftcore:resistance</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:resistance",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.resistance.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "amount": 1.0,<br>
+  "operation": 0,<br>
+  "uuid": "0669d99d-b34d-40fc-a4d8-c7ee963cc842"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.resistance.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>amount</code></td>
+<td><code>Float</code></td>
+<td><code>1.0</code></td>
+<td><p>The amount for the giving attribute modifier</p>
+</td></tr><br><tr>
+<td><code>operation</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>The operation for the giving attribute modifier (More: https://minecraft.gamepedia.com/Attribute#Operations)</p>
+</td></tr><br><tr>
+<td><code>uuid</code></td>
+<td><code>UUID</code></td>
+<td><code>"0669d99d-b34d-40fc-a4d8-c7ee963cc842"</code></td>
+<td><p>Sets the unique identifier for this attribute modifier</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:fall_resistance">Сопротивление Падению</h1>
+<h3>lucraftcore:fall_resistance</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:fall_resistance",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.fall_resistance.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "amount": 1.0,<br>
+  "operation": 0,<br>
+  "uuid": "0669d99d-b34d-40fc-a4d8-c7ee963cc842"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.fall_resistance.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>amount</code></td>
+<td><code>Float</code></td>
+<td><code>1.0</code></td>
+<td><p>The amount for the giving attribute modifier</p>
+</td></tr><br><tr>
+<td><code>operation</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>The operation for the giving attribute modifier (More: https://minecraft.gamepedia.com/Attribute#Operations)</p>
+</td></tr><br><tr>
+<td><code>uuid</code></td>
+<td><code>UUID</code></td>
+<td><code>"0669d99d-b34d-40fc-a4d8-c7ee963cc842"</code></td>
+<td><p>Sets the unique identifier for this attribute modifier</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:fire_resistance">Огнестойкость</h1>
+<h3>lucraftcore:fire_resistance</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:fire_resistance",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.fire_resistance.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.fire_resistance.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:step_assist">Шаг Через Блоки</h1>
+<h3>lucraftcore:step_assist</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:step_assist",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.step_assist.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "amount": 1.0,<br>
+  "operation": 0,<br>
+  "uuid": "0669d99d-b34d-40fc-a4d8-c7ee963cc842"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.step_assist.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>amount</code></td>
+<td><code>Float</code></td>
+<td><code>1.0</code></td>
+<td><p>The amount for the giving attribute modifier</p>
+</td></tr><br><tr>
+<td><code>operation</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>The operation for the giving attribute modifier (More: https://minecraft.gamepedia.com/Attribute#Operations)</p>
+</td></tr><br><tr>
+<td><code>uuid</code></td>
+<td><code>UUID</code></td>
+<td><code>"0669d99d-b34d-40fc-a4d8-c7ee963cc842"</code></td>
+<td><p>Sets the unique identifier for this attribute modifier</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:size_change">Изменение Размера</h1>
+<h3>lucraftcore:size_change</h3>
+Type: TOGGLE</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:size_change",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"lucraftcore.abilities.size_change.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "size": 0.1,<br>
+  "size_changer": "lucraftcore:default"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.size_change.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>size</code></td>
+<td><code>Float</code></td>
+<td><code>0.1</code></td>
+<td><p>Well...the size you want to change to</p>
+</td></tr><br><tr>
+<td><code>size_changer</code></td>
+<td><code>SizeChanger</code></td>
+<td><code>"lucraftcore:default"</code></td>
+<td><p>The way to change size</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:teleport">Телепортация</h1>
+<h3>lucraftcore:teleport</h3>
+Type: ACTION</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:teleport",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"lucraftcore.abilities.teleport.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "distance": 1.0<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.teleport.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>distance</code></td>
+<td><code>Float</code></td>
+<td><code>1.0</code></td>
+<td><p>The maximum amount of blocks you can teleport to</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:knockback_resistance">Сопротивление Отдаче</h1>
+<h3>lucraftcore:knockback_resistance</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:knockback_resistance",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.knockback_resistance.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "amount": 1.0,<br>
+  "operation": 0,<br>
+  "uuid": "0669d99d-b34d-40fc-a4d8-c7ee963cc842"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.knockback_resistance.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>amount</code></td>
+<td><code>Float</code></td>
+<td><code>1.0</code></td>
+<td><p>The amount for the giving attribute modifier</p>
+</td></tr><br><tr>
+<td><code>operation</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>The operation for the giving attribute modifier (More: https://minecraft.gamepedia.com/Attribute#Operations)</p>
+</td></tr><br><tr>
+<td><code>uuid</code></td>
+<td><code>UUID</code></td>
+<td><code>"0669d99d-b34d-40fc-a4d8-c7ee963cc842"</code></td>
+<td><p>Sets the unique identifier for this attribute modifier</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:potion_punch">Зелье-Удар</h1>
+<h3>lucraftcore:potion_punch</h3>
+Type: TOGGLE</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:potion_punch",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"lucraftcore.abilities.potion_punch.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "potion": "minecraft:poison",<br>
+  "amplifier": 0,<br>
+  "duration": 20<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.potion_punch.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>potion</code></td>
+<td><code>Potion</code></td>
+<td><code>"minecraft:poison"</code></td>
+<td><p>Sets the actual potion</p>
+</td></tr><br><tr>
+<td><code>amplifier</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Sets the amplifier for the potion effect</p>
+</td></tr><br><tr>
+<td><code>duration</code></td>
+<td><code>Integer</code></td>
+<td><code>20</code></td>
+<td><p>Sets the duration for the potion effect</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:slowfall">Медленное Падение</h1>
+<h3>lucraftcore:slowfall</h3>
+Type: TOGGLE</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:slowfall",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"lucraftcore.abilities.slowfall.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.slowfall.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:energy_blast">Энергетический Взрыв</h1>
+<h3>lucraftcore:energy_blast</h3>
+Type: ACTION</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:energy_blast",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"lucraftcore.abilities.energy_blast.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "damage": 3.0,<br>
+  "color": [255, 0, 0],<br>
+  "entity_data": {},<br>
+  "play_sound": true,<br>
+  "invisible": false<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.energy_blast.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>damage</code></td>
+<td><code>Float</code></td>
+<td><code>3.0</code></td>
+<td><p>The amount of damage that the energy blast entity will cause</p>
+</td></tr><br><tr>
+<td><code>color</code></td>
+<td><code>Color</code></td>
+<td><code>[255, 0, 0]</code></td>
+<td><p>Sets the color for the energy blast</p>
+</td></tr><br><tr>
+<td><code>entity_data</code></td>
+<td><code>NBTTagCompound</code></td>
+<td><code>{}</code></td>
+<td><p>NBT tag for the entity that will be spawned</p>
+</td></tr><br><tr>
+<td><code>play_sound</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if a laser sound is played upon shooting the entity</p>
+</td></tr><br><tr>
+<td><code>invisible</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Makes the energy blast invisible</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:fire_punch">Огненный Удар</h1>
+<h3>lucraftcore:fire_punch</h3>
+Type: TOGGLE</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:fire_punch",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"lucraftcore.abilities.fire_punch.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "duration": 20<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.fire_punch.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>duration</code></td>
+<td><code>Integer</code></td>
+<td><code>20</code></td>
+<td><p>Sets for how long a hurt entity will be on fire</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:flight">Полет</h1>
+<h3>lucraftcore:flight</h3>
+Type: TOGGLE</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:flight",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"lucraftcore.abilities.flight.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "speed": 0.1,<br>
+  "sprint_speed": 0.2,<br>
+  "rotate_arms": true<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.flight.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>speed</code></td>
+<td><code>Float</code></td>
+<td><code>0.1</code></td>
+<td><p>Sets the speed multiplier for flying when you are NOT sprinting</p>
+</td></tr><br><tr>
+<td><code>sprint_speed</code></td>
+<td><code>Float</code></td>
+<td><code>0.2</code></td>
+<td><p>Sets the speed multiplier for flying when you are sprinting</p>
+</td></tr><br><tr>
+<td><code>rotate_arms</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>If enabled the players arms will face in your direction (like Superman)</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:water_breathing">Подводное Дыхание</h1>
+<h3>lucraftcore:water_breathing</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:water_breathing",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.water_breathing.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.water_breathing.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:tough_lungs">Крепкие Лёгкие</h1>
+<h3>lucraftcore:tough_lungs</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:tough_lungs",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.tough_lungs.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.tough_lungs.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:invisibility">Невидимость</h1>
+<h3>lucraftcore:invisibility</h3>
+Type: TOGGLE</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:invisibility",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"lucraftcore.abilities.invisibility.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.invisibility.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:command">Команда</h1>
+<h3>lucraftcore:command</h3>
+Type: ACTION</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:command",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"lucraftcore.abilities.command.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "commands": ["say Hello", "say World"]<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.command.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>commands</code></td>
+<td><code>AbilityCommand$CommandList</code></td>
+<td><code>["say Hello", "say World"]</code></td>
+<td><p>Sets the commands which get executed when using the ability</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:command_loop">Команда</h1>
+<h3>lucraftcore:command_loop</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:command_loop",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.command_loop.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "commands": ["say Hello", "say World"]<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.command_loop.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>commands</code></td>
+<td><code>AbilityCommand$CommandList</code></td>
+<td><code>["say Hello", "say World"]</code></td>
+<td><p>Sets the commands which get executed when using the ability</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:command_toggle">Команда</h1>
+<h3>lucraftcore:command_toggle</h3>
+Type: TOGGLE</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:command_toggle",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"lucraftcore.abilities.command_toggle.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "commands": ["say Hello", "say World"]<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.command_toggle.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>commands</code></td>
+<td><code>AbilityCommand$CommandList</code></td>
+<td><code>["say Hello", "say World"]</code></td>
+<td><p>Sets the commands which get executed when using the ability</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:command_held">Команда</h1>
+<h3>lucraftcore:command_held</h3>
+Type: HELD</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:command_held",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"lucraftcore.abilities.command_held.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "commands": ["say Hello", "say World"]<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.command_held.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>commands</code></td>
+<td><code>AbilityCommand$CommandList</code></td>
+<td><code>["say Hello", "say World"]</code></td>
+<td><p>Sets the commands which get executed when using the ability</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:command_on_gain">Команда При Получении</h1>
+<h3>lucraftcore:command_on_gain</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:command_on_gain",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.command_on_gain.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "commands": ["say Hello", "say World"]<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.command_on_gain.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>commands</code></td>
+<td><code>AbilityCommand$CommandList</code></td>
+<td><code>["say Hello", "say World"]</code></td>
+<td><p>Sets the commands which get executed when using the ability</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:command_on_lose">Команда При Потере</h1>
+<h3>lucraftcore:command_on_lose</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:command_on_lose",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.command_on_lose.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "commands": ["say Hello", "say World"]<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.command_on_lose.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>commands</code></td>
+<td><code>AbilityCommand$CommandList</code></td>
+<td><code>["say Hello", "say World"]</code></td>
+<td><p>Sets the commands which get executed when using the ability</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:set_punch">Сильный Удар</h1>
+<h3>lucraftcore:set_punch</h3>
+Type: ACTION</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:set_punch",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"lucraftcore.abilities.set_punch.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "arm": 0,<br>
+  "reach_distance": 5.0,<br>
+  "damage": -1.0,<br>
+  "knockback_strength": 1.0<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.set_punch.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>arm</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>The arm that will be used for this. 0 - main hand. 1 - off hand. 2 - both arms. 3 - random arm</p>
+</td></tr><br><tr>
+<td><code>reach_distance</code></td>
+<td><code>Float</code></td>
+<td><code>5.0</code></td>
+<td><p>The maximum distance you can hit entities at</p>
+</td></tr><br><tr>
+<td><code>damage</code></td>
+<td><code>Float</code></td>
+<td><code>-1.0</code></td>
+<td><p>The amount of damage dealt with each hit. If you set it to -1 it will use the current attack stat of the player</p>
+</td></tr><br><tr>
+<td><code>knockback_strength</code></td>
+<td><code>Float</code></td>
+<td><code>1.0</code></td>
+<td><p>The strength of the knockback applied to the target. 0 = no knockback, 1 = normal knockback, 2+ = stronger knockback</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:optic_blast">Оптическое зрение</h1>
+<h3>lucraftcore:optic_blast</h3>
+Type: HELD</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:optic_blast",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"lucraftcore.abilities.optic_blast.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "color": [255, 0, 0],<br>
+  "damage": 3.0<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.optic_blast.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>color</code></td>
+<td><code>Color</code></td>
+<td><code>[255, 0, 0]</code></td>
+<td><p>The color of the beams</p>
+</td></tr><br><tr>
+<td><code>damage</code></td>
+<td><code>Float</code></td>
+<td><code>3.0</code></td>
+<td><p>The damage dealt by the heat vision</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:sword_hand_breaker">lucraftcore.abilities.sword_hand_breaker.name</h1>
+<h3>lucraftcore:sword_hand_breaker</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:sword_hand_breaker",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.sword_hand_breaker.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "tool_level": 1,<br>
+  "efficiency": 4.0<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.sword_hand_breaker.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>tool_level</code></td>
+<td><code>Integer</code></td>
+<td><code>1</code></td>
+<td><p>Уровень меча (1=дерево, 2=камень, 3=железо, 4=алмаз)</p>
+</td></tr><br><tr>
+<td><code>efficiency</code></td>
+<td><code>Float</code></td>
+<td><code>4.0</code></td>
+<td><p>Эффективность ломания</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:pickaxe_hand_breaker">lucraftcore.abilities.pickaxe_hand_breaker.name</h1>
+<h3>lucraftcore:pickaxe_hand_breaker</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:pickaxe_hand_breaker",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.pickaxe_hand_breaker.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "tool_level": 1,<br>
+  "efficiency": 4.0<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.pickaxe_hand_breaker.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>tool_level</code></td>
+<td><code>Integer</code></td>
+<td><code>1</code></td>
+<td><p>Уровень кирки (1=дерево, 2=камень, 3=железо, 4=алмаз)</p>
+</td></tr><br><tr>
+<td><code>efficiency</code></td>
+<td><code>Float</code></td>
+<td><code>4.0</code></td>
+<td><p>Эффективность ломания</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:axe_hand_breaker">lucraftcore.abilities.axe_hand_breaker.name</h1>
+<h3>lucraftcore:axe_hand_breaker</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:axe_hand_breaker",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.axe_hand_breaker.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "tool_level": 1,<br>
+  "efficiency": 4.0<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.axe_hand_breaker.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>tool_level</code></td>
+<td><code>Integer</code></td>
+<td><code>1</code></td>
+<td><p>Уровень топора (1=дерево, 2=камень, 3=железо, 4=алмаз)</p>
+</td></tr><br><tr>
+<td><code>efficiency</code></td>
+<td><code>Float</code></td>
+<td><code>4.0</code></td>
+<td><p>Эффективность ломания</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="lucraftcore:shovel_hand_breaker">lucraftcore.abilities.shovel_hand_breaker.name</h1>
+<h3>lucraftcore:shovel_hand_breaker</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "lucraftcore:shovel_hand_breaker",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"lucraftcore.abilities.shovel_hand_breaker.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "tool_level": 1,<br>
+  "efficiency": 4.0<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"lucraftcore.abilities.shovel_hand_breaker.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>tool_level</code></td>
+<td><code>Integer</code></td>
+<td><code>1</code></td>
+<td><p>Уровень лопаты (1=дерево, 2=камень, 3=железо, 4=алмаз)</p>
+</td></tr><br><tr>
+<td><code>efficiency</code></td>
+<td><code>Float</code></td>
+<td><code>4.0</code></td>
+<td><p>Эффективность ломания</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="infinity:snap">infinity.abilities.snap.name</h1>
+<h3>infinity:snap</h3>
+Type: ACTION</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "infinity:snap",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"infinity.abilities.snap.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"infinity.abilities.snap.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="infinity:kill">infinity.abilities.kill.name</h1>
+<h3>infinity:kill</h3>
+Type: ACTION</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "infinity:kill",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"infinity.abilities.kill.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"infinity.abilities.kill.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="infinity:changesnap">infinity.abilities.changesnap.name</h1>
+<h3>infinity:changesnap</h3>
+Type: ACTION</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "infinity:changesnap",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"infinity.abilities.changesnap.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"infinity.abilities.changesnap.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="infinity:saturation">infinity.abilities.saturation.name</h1>
+<h3>infinity:saturation</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "infinity:saturation",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"infinity.abilities.saturation.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"infinity.abilities.saturation.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="infinity:locate">infinity.abilities.locate.name</h1>
+<h3>infinity:locate</h3>
+Type: CONSTANT</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "infinity:locate",<br>
+  "show_in_bar": false,<br>
+  "title": {"translate":"infinity.abilities.locate.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray"<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"infinity.abilities.locate.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="pymtech:pym_particle_size">Частица Пима</h1>
+<h3>pymtech:pym_particle_size</h3>
+Type: ACTION</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "pymtech:pym_particle_size",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"pymtech.abilities.pym_particle_size.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "size": 0.1<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"pymtech.abilities.pym_particle_size.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>size</code></td>
+<td><code>Float</code></td>
+<td><code>0.1</code></td>
+<td><p>Sets the size you want to change to</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="pymtech:regulator">Регулятор</h1>
+<h3>pymtech:regulator</h3>
+Type: ACTION</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "pymtech:regulator",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"pymtech.abilities.regulator.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "advanced": false<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"pymtech.abilities.regulator.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>advanced</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td><p>Determines if you have access to the advanced regulator GUI</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="pymtech:shrink_suit">Уменьшенный Костюм</h1>
+<h3>pymtech:shrink_suit</h3>
+Type: ACTION</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "pymtech:shrink_suit",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"pymtech.abilities.shrink_suit.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "advanced": true<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"pymtech.abilities.shrink_suit.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>advanced</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if you need Pym Particles to shrink the suit</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="pymtech:soul_detect">Отслеживание Души</h1>
+<h3>pymtech:soul_detect</h3>
+Type: TOGGLE</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "pymtech:soul_detect",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"pymtech.abilities.soul_detect.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "update_frequency": 20,<br>
+  "raycast_distance": 100,<br>
+  "nearby_radius": 16<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"pymtech.abilities.soul_detect.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>update_frequency</code></td>
+<td><code>Integer</code></td>
+<td><code>20</code></td>
+<td><p>Update frequency in ticks (20 = 1 second)</p>
+</td></tr><br><tr>
+<td><code>raycast_distance</code></td>
+<td><code>Integer</code></td>
+<td><code>100</code></td>
+<td><p>Raycast distance for detecting entity by line of sight</p>
+</td></tr><br><tr>
+<td><code>nearby_radius</code></td>
+<td><code>Integer</code></td>
+<td><code>16</code></td>
+<td><p>Radius for finding the nearest entity (in blocks)</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="pymtech:soul_world_teleport">Телепорт в Мир Душ</h1>
+<h3>pymtech:soul_world_teleport</h3>
+Type: ACTION</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "pymtech:soul_world_teleport",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"pymtech.abilities.soul_world_teleport.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "range": 10<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"pymtech.abilities.soul_world_teleport.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>range</code></td>
+<td><code>Integer</code></td>
+<td><code>10</code></td>
+<td><p>Maximum range for finding safe teleport position</p>
+</td></tr><br></table>
+
+<hr>
+<p><h1 id="pymtech:soul_world_teleport_target">Цель телепортируется в Мир Душ</h1>
+<h3>pymtech:soul_world_teleport_target</h3>
+Type: ACTION</p><br>
+<p>Example:<br>
+<code>"example_ability": {<br>
+  "ability": "pymtech:soul_world_teleport_target",<br>
+  "cooldown": 0,<br>
+  "show_in_bar": true,<br>
+  "title": {"translate":"pymtech.abilities.soul_world_teleport_target.name"},<br>
+  "icon": { "type": "internal" },<br>
+  "bar_color": "light_gray",<br>
+  "range": 10,<br>
+  "look_distance": 50<br>
+}</code>
+<table>
+<tr><th>Setting</th><th>Type</th><th>Default</th><th>Description</th></tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>Integer</code></td>
+<td><code>0</code></td>
+<td><p>Maximum cooldown for using this ability</p>
+</td></tr><br><tr>
+<td><code>show_in_bar</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td><p>Determines if this ability should be displayed in the ability bar</p>
+</td></tr><br><tr>
+<td><code>title</code></td>
+<td><code>ITextComponent</code></td>
+<td><code>{"translate":"pymtech.abilities.soul_world_teleport_target.name"}</code></td>
+<td><p>Allows you to set a custom title for this ability</p>
+</td></tr><br><tr>
+<td><code>icon</code></td>
+<td><code>AbilityDataIcon$Icon</code></td>
+<td><code>{ "type": "internal" }</code></td>
+<td><p>Lets you customize the icon for the ability</p>
+</td></tr><br><tr>
+<td><code>bar_color</code></td>
+<td><code>EnumAbilityBarColor</code></td>
+<td><code>"light_gray"</code></td>
+<td><p>Lets you choose the color of the ability bar frame for this ability. Available options: white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black</p>
+</td></tr><br><tr>
+<td><code>range</code></td>
+<td><code>Integer</code></td>
+<td><code>10</code></td>
+<td><p>Maximum range for finding safe teleport position</p>
+</td></tr><br><tr>
+<td><code>look_distance</code></td>
+<td><code>Integer</code></td>
+<td><code>50</code></td>
+<td><p>Maximum distance to look for entities</p>
+</td></tr><br></table>
+
+</body></html>

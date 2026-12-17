@@ -1,0 +1,31 @@
+{
+	x: 0.5d,
+	y: -2.0d,
+	shape: "diamond",
+	dependencies: [
+		"caab4687",
+		"fefdb942"
+	],
+	tasks: [{
+		uid: "47278959",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:inf_water"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "d6e8d402",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		}
+	}]
+}

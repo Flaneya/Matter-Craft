@@ -1,0 +1,27 @@
+{
+	x: -3.0d,
+	y: -5.5d,
+	shape: "diamond",
+	description: "В основном декор",
+	text: [
+		"Можно зделать гравий",
+		"Участвует во многих декорациях"
+	],
+	tasks: [{
+		uid: "25d7f843",
+		type: "item",
+		items: [{
+			item: "minecraft:stone"
+		}]
+	}],
+	rewards: [{
+		uid: "7ba44b38",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:stone"
+		}
+	}]
+}

@@ -1,0 +1,40 @@
+{
+	x: 2.5d,
+	y: -3.5d,
+	description: "Скорость выхода &51.63 MRF/t&f.",
+	text: [
+		"Нужен &3индукционной матрице&f."
+	],
+	dependencies: [
+		"6c96d782"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "fe896728",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 4s,
+			tag: {
+				tier: 2
+			},
+			id: "mekanism:basicblock2"
+		}]
+	}],
+	rewards: [{
+		uid: "9318bc79",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 4s,
+			tag: {
+				tier: 2
+			},
+			id: "mekanism:basicblock2"
+		}
+	}]
+}

@@ -1,0 +1,38 @@
+{
+	x: 4.5d,
+	y: -3.0d,
+	description: "Нужен для создания &3механизмов&f",
+	dependencies: [
+		"4f9e33b9"
+	],
+	tasks: [{
+		uid: "f2651ccc",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:piston"
+		}]
+	}],
+	rewards: [{
+		uid: "efe8e965",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "ad957e30",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		}
+	}]
+}

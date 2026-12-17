@@ -1,0 +1,16 @@
+filename = 'ServerTabInfo-1.12.2-1.2.6.jar'
+name = 'Server Tab Info'
+side = 'both'
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.12', '1.12.1', '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '701ec14cff7a64858e71095ddaacce5d62ca6724'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 2798112
+project-id = 291788

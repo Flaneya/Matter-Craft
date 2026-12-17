@@ -1,0 +1,31 @@
+{
+	x: 5.5d,
+	y: 1.0d,
+	description: "Нужен для отливки в блок",
+	dependencies: [
+		"51faa69c"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "62118d87",
+		type: "item",
+		items: [{
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:casting"
+		}]
+	}],
+	rewards: [{
+		uid: "097123dc",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:materials"
+		},
+		count: 2
+	}]
+}

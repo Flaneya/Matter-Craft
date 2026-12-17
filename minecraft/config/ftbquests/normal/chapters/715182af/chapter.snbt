@@ -1,0 +1,16 @@
+{
+	title: "Механизмы",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		Damage: 8s,
+		tag: {
+			mekData: {}
+		},
+		id: "mekanism:machineblock"
+	},
+	always_invisible: 0b,
+	group: -758601157,
+	default_quest_shape: "rsquare"
+}

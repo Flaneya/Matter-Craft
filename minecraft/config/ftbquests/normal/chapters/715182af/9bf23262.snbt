@@ -1,0 +1,41 @@
+{
+	x: 0.5d,
+	y: -3.5d,
+	description: "Скорость выхода &525.6 kRF/t&f.",
+	text: [
+		"Нужен &3индукционной матрице&f."
+	],
+	dependencies: [
+		"754b7117",
+		"ed20a1c1"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "8c9f0082",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 4s,
+			tag: {
+				tier: 0
+			},
+			id: "mekanism:basicblock2"
+		}]
+	}],
+	rewards: [{
+		uid: "a0fb3b4e",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 4s,
+			tag: {
+				tier: 0
+			},
+			id: "mekanism:basicblock2"
+		}
+	}]
+}

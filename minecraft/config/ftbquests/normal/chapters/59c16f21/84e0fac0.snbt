@@ -1,0 +1,24 @@
+{
+	x: 1.5d,
+	y: -1.0d,
+	description: "Выпадает &b100&7%  предметов после взрыва",
+	hide: 1b,
+	tasks: [{
+		uid: "5397d720",
+		type: "item",
+		items: [{
+			item: "tconstruct:throwball 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "db239d47",
+		type: "item",
+		item: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:throwball"
+		}
+	}]
+}

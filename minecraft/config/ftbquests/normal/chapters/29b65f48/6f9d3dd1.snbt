@@ -1,0 +1,30 @@
+{
+	x: 2.0d,
+	y: -5.0d,
+	description: "Копает до бедрока размером в чанк",
+	dependencies: [
+		"3aff8041"
+	],
+	tasks: [{
+		uid: "56091920",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_nuke",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "047f2f94",
+		type: "item",
+		item: {
+			id: "hbm:grenade_nuke",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

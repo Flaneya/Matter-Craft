@@ -1,0 +1,27 @@
+{
+	x: -3.5d,
+	y: -0.5d,
+	shape: "diamond",
+	description: "Лутший мульти-инструмент",
+	hide: 1b,
+	tasks: [{
+		uid: "893be4ad",
+		type: "item",
+		items: [{
+			item: "mekanismtools:obsidianpaxel"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "f79182e9",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 2
+	}]
+}

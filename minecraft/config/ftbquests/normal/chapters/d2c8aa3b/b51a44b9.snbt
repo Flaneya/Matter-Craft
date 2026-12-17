@@ -1,0 +1,45 @@
+{
+	x: 3.5d,
+	y: 4.0d,
+	description: "Если встать на него то &3заряжает&f ваши предметы.",
+	text: [
+		"Заряжает &3робота&f, и являеться домом робота."
+	],
+	dependencies: [
+		"ed20a1c1"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "937505a4",
+		type: "item",
+		items: [{
+			Damage: 14s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "2a27f514",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		},
+		count: 2
+	},
+	{
+		uid: "5d76c482",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

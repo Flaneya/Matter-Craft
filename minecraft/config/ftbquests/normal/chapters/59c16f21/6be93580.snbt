@@ -1,0 +1,25 @@
+{
+	x: 2.5d,
+	y: -1.0d,
+	description: "Скорость как у обычных рельсах",
+	text: [
+		"Не может согнуться в другую сторону."
+	],
+	tasks: [{
+		uid: "52b891df",
+		type: "item",
+		items: [{
+			item: "tconstruct:wood_rail"
+		}]
+	}],
+	rewards: [{
+		uid: "2e6dd54f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:wood_rail"
+		}
+	}]
+}

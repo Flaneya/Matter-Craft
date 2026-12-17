@@ -1,0 +1,33 @@
+{
+	x: -4.0d,
+	y: -1.0d,
+	shape: "diamond",
+	dependencies: [
+		"d70b85f1"
+	],
+	tasks: [{
+		uid: "2d49ce6f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				charge: 10000000L
+			},
+			id: "hbm:bj_plate_jetpack"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "5f9b7b1a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_titanium"
+		}
+	}]
+}

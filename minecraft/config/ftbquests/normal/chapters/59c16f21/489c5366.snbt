@@ -1,0 +1,40 @@
+{
+	x: 2.0d,
+	y: 3.5d,
+	description: "Больше крафтов инструметов",
+	dependencies: [
+		"4ff5848c"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "d50bcba1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				textureBlock: {
+					ForgeCaps: {
+						"customnpcs:itemscripteddata": {}
+					},
+					Count: 1b,
+					Damage: 0s,
+					id: "minecraft:iron_block"
+				}
+			},
+			id: "tconstruct:toolforge"
+		}]
+	}],
+	rewards: [{
+		uid: "6aa50ab6",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 12
+	}]
+}

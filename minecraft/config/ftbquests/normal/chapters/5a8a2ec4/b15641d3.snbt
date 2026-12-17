@@ -1,0 +1,21 @@
+{
+	x: 3.0d,
+	y: 4.0d,
+	tasks: [{
+		uid: "f25462a6",
+		type: "item",
+		items: [{
+			item: "hbm:can_redbomb"
+		}]
+	}],
+	rewards: [{
+		uid: "26ce7700",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:can_redbomb"
+		}
+	}]
+}

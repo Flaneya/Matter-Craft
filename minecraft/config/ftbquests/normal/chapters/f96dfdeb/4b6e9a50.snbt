@@ -1,0 +1,42 @@
+{
+	icon: {
+		Damage: 770s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "thermalfoundation:material"
+	},
+	x: -0.5d,
+	y: 2.5d,
+	description: "Передробить &3обсидиан",
+	hide: 1b,
+	tasks: [{
+		uid: "c2333c6d",
+		type: "item",
+		title: "Любой измельчённый &3обсидиан&f",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "dustObsidian"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any dustObsidian"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "898366e0",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:obsidian"
+		}
+	}]
+}

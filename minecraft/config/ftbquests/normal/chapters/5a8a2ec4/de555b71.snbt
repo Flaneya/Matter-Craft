@@ -1,0 +1,21 @@
+{
+	x: 0.5d,
+	y: 6.5d,
+	tasks: [{
+		uid: "efa8fb24",
+		type: "item",
+		items: [{
+			item: "hbm:fmn"
+		}]
+	}],
+	rewards: [{
+		uid: "9829ac8a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:fmn"
+		}
+	}]
+}

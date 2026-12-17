@@ -1,0 +1,47 @@
+{
+	title: "Убийство &3гастов",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:ghast_tear"
+	},
+	x: 1.5d,
+	y: 0.5d,
+	shape: "diamond",
+	description: "Берёт из статистики персонажа",
+	can_repeat: 1b,
+	hide: 1b,
+	tasks: [{
+		uid: "7f7a6deb",
+		type: "kill",
+		title: "Убийство &610&f &3гастов&f",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:ghast_tear"
+		},
+		entity: "minecraft:ghast",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "4db6ccff",
+		type: "item",
+		auto: "enabled",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:ghast_tear"
+		},
+		count: 3,
+		random_bonus: 4
+	},
+	{
+		uid: "0d046cbf",
+		type: "xp_levels",
+		auto: "enabled",
+		xp_levels: 1
+	}]
+}

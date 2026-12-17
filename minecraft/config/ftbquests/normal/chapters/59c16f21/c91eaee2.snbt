@@ -1,0 +1,40 @@
+{
+	x: 0.0d,
+	y: 3.5d,
+	description: "Создает части оружия",
+	dependencies: [
+		"26bc5c6a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "df76de94",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 2s,
+			tag: {
+				textureBlock: {
+					ForgeCaps: {
+						"customnpcs:itemscripteddata": {}
+					},
+					Count: 1b,
+					Damage: 0s,
+					id: "minecraft:log"
+				}
+			},
+			id: "tconstruct:tooltables"
+		}]
+	}],
+	rewards: [{
+		uid: "94b09716",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:pattern"
+		}
+	}]
+}

@@ -1,0 +1,26 @@
+{
+	x: -4.0d,
+	y: 0.0d,
+	description: "Алмазный уровень инструмента",
+	tasks: [{
+		uid: "abbf5a7b",
+		type: "item",
+		items: [{
+			item: "mekanismtools:steelpaxel"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "f17b2b69",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 2
+	}]
+}

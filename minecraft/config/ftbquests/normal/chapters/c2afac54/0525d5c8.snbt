@@ -1,0 +1,50 @@
+{
+	x: 1.0d,
+	y: 3.0d,
+	description: "Работает на &3топливе",
+	dependencies: [
+		"d114e36c",
+		"5e74dfd5",
+		"a940c39a",
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "dd7eb51d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Facing: 1b,
+				Level: 0b
+			},
+			id: "thermalexpansion:dynamo"
+		}]
+	}],
+	rewards: [{
+		uid: "63f22886",
+		type: "item",
+		item: {
+			Damage: 128s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 2
+	},
+	{
+		uid: "cba0facf",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

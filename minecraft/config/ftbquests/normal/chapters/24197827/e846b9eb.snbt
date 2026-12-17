@@ -1,0 +1,55 @@
+{
+	title: "Цирконий",
+	icon: "hbm:ore_depth_zirconium",
+	x: 2.0d,
+	y: 1.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "fcab0ae4",
+		type: "item",
+		title: "Цирконий",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreZirconium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreZirconium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "680b9af5",
+		type: "item",
+		title: "Циркониевый куб",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotZirconium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotZirconium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "858e67d1",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_zirconium"
+		}
+	}]
+}

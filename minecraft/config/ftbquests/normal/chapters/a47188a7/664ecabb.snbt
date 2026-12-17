@@ -1,0 +1,43 @@
+{
+	x: 9.0d,
+	y: 0.0d,
+	description: "Отсылка на &3Fallout",
+	dependencies: [
+		"c5d7a4e7"
+	],
+	tasks: [{
+		uid: "075dfbf2",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				charge: 50000000L
+			},
+			id: "hbm:rpa_legs"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "5cc82340",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:plate_armor_lunar"
+		}
+	},
+	{
+		uid: "8c5012a7",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_desh"
+		}
+	}]
+}

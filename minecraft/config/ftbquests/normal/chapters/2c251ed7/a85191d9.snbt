@@ -1,0 +1,58 @@
+{
+	title: "&8Уголь",
+	icon: "minecraft:coal_ore",
+	x: 1.0d,
+	y: -1.5d,
+	description: "Y:&65&7-&652",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "25636777",
+		type: "item",
+		title: "&8Уголь",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "coal"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any coal"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "31abb8e5",
+		type: "item",
+		title: "&8Угольная &fруда",
+		icon: "minecraft:coal_ore",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreCoal"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreCoal"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "3786a22c",
+		type: "item",
+		title: "&8Уголь",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:coal"
+		}
+	}]
+}

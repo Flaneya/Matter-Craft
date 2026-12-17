@@ -1,0 +1,25 @@
+{
+	x: 2.0d,
+	y: 0.0d,
+	shape: "diamond",
+	description: "Отсылка на &3Fallout",
+	dependencies: [
+		"e08f88a7"
+	],
+	tasks: [{
+		uid: "3fedebb3",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Count: 1b,
+			tag: {
+				charge: 1000000L
+			},
+			id: "hbm:t45_legs"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

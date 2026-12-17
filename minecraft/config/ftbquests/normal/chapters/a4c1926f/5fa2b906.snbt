@@ -1,0 +1,76 @@
+{
+	title: "&lКварц",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:quartz_ore"
+	},
+	x: 0.0d,
+	y: -4.0d,
+	description: "Y:&60&7-&6125",
+	text: [
+		"Работает зачарование &3удача&f."
+	],
+	tasks: [{
+		uid: "6b8ba296",
+		type: "item",
+		title: "&lНезер-кварц",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:quartz"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "gemNetherQuartz"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any gemNetherQuartz"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "0a77f1fc",
+		type: "item",
+		title: "Любая &lнезер-кварц&f руда",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:quartz_ore"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreQuartz"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreQuartz"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "be3c2fb2",
+		type: "item",
+		title: "&lНезер-кварц",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:quartz"
+		}
+	}]
+}

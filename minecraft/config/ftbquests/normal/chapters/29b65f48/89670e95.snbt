@@ -1,0 +1,23 @@
+{
+	x: 6.5d,
+	y: -3.0d,
+	description: "Осторожно радиация",
+	tasks: [{
+		uid: "81248657",
+		type: "item",
+		items: [{
+			item: "hbm:grenade_nuclear"
+		}]
+	}],
+	rewards: [{
+		uid: "67e5e774",
+		type: "item",
+		item: {
+			id: "hbm:grenade_nuclear",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

@@ -1,0 +1,50 @@
+{
+	title: "&dДаффергон",
+	icon: "hbm:ore_daffergon",
+	x: 0.0d,
+	y: 0.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "4f4d4ca0",
+		type: "item",
+		title: "Деллит",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreDaffergon"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreDaffergon"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "264e5d7c",
+		type: "item",
+		title: "&dДаффергоновый&f слиток",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_daffergon"
+		},
+		items: [{
+			item: "hbm:ingot_daffergon"
+		}]
+	}],
+	rewards: [{
+		uid: "cd2230e6",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_daffergon"
+		}
+	}]
+}

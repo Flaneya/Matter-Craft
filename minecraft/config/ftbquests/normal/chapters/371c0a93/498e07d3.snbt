@@ -1,0 +1,54 @@
+{
+	x: 0.0d,
+	y: 2.0d,
+	description: "Потребляет &514Rf/t&f",
+	text: [
+		"&3Улучшает&f некоторые механизма мода.",
+		"Для прокачки нужно &6256&f - осколков измерения",
+		"У предмета в описании должно быть написано &3Infused&f."
+	],
+	dependencies: [
+		"28b70cf9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "6f2f0d13",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:machine_infuser"
+		}]
+	}],
+	rewards: [{
+		uid: "6e78d584",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		}
+	},
+	{
+		uid: "175ae5c7",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:dimensional_shard"
+		}
+	},
+	{
+		uid: "e0c34ea0",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

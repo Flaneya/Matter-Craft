@@ -1,0 +1,14 @@
+{
+	x: 1.5d,
+	y: 0.5d,
+	shape: "diamond",
+	tasks: [{
+		uid: "c3a2c779",
+		type: "item",
+		items: [{
+			item: "hbm:titanium_legs"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,67 @@
+{
+	title: "&lТитан",
+	icon: "hbm:ore_titanium",
+	x: 0.0d,
+	y: -1.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "ea75dfb6",
+		type: "item",
+		title: "Любая &lтитановая&f руда",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ore_titanium"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreTitanium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreTitanium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "9c2c2964",
+		type: "item",
+		title: "Любой &lтитановый&f слиток",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_titanium"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotTitanium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotTitanium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "6c77cbfe",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_titanium"
+		}
+	}]
+}

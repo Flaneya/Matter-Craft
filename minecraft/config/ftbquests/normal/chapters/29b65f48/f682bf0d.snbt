@@ -1,0 +1,30 @@
+{
+	x: 0.5d,
+	y: -3.0d,
+	description: "Удаляет блоки в форме квадрата",
+	dependencies: [
+		"c2fc2708"
+	],
+	tasks: [{
+		uid: "ba2449a9",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_if_null",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "b74532c2",
+		type: "item",
+		item: {
+			id: "hbm:grenade_if_null",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

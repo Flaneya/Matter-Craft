@@ -1,0 +1,60 @@
+{
+	title: "Убийство &3криперов",
+	icon: {
+		Damage: 4s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:skull"
+	},
+	x: -1.5d,
+	y: 0.5d,
+	shape: "diamond",
+	description: "Берёт из статистики персонажа",
+	can_repeat: 1b,
+	hide: 1b,
+	tasks: [{
+		uid: "36b95cda",
+		type: "kill",
+		title: "Убийство &625 &3криперов",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gunpowder"
+		},
+		entity: "minecraft:creeper",
+		value: 25L
+	}],
+	rewards: [{
+		uid: "1f81e36b",
+		type: "item",
+		auto: "enabled",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:skull"
+		}
+	},
+	{
+		uid: "ae42b948",
+		type: "item",
+		auto: "enabled",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gunpowder"
+		},
+		count: 10,
+		random_bonus: 10
+	},
+	{
+		uid: "aa686841",
+		type: "xp_levels",
+		auto: "enabled",
+		xp_levels: 1
+	}]
+}

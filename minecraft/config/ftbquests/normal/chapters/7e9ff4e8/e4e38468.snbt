@@ -1,0 +1,31 @@
+{
+	x: -2.475d,
+	y: -3.3d,
+	dependencies: [
+		"fe24ab1c"
+	],
+	size: 1.65d,
+	tasks: [{
+		uid: "02994a9b",
+		type: "item",
+		items: [{
+			id: "hbm:meteorite_sword_demonic",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "55d6774b",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:block_tungsten"
+		}
+	}]
+}

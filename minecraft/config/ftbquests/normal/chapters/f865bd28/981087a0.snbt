@@ -1,0 +1,46 @@
+{
+	title: "Убийство &3свинозомби",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:rotten_flesh"
+	},
+	x: 2.0d,
+	y: -1.0d,
+	shape: "diamond",
+	description: "Берёт из статистики персонажа",
+	can_repeat: 1b,
+	hide: 1b,
+	tasks: [{
+		uid: "2ba3f325",
+		type: "kill",
+		title: "Убийство &625 &3свинозомби",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:rotten_flesh"
+		},
+		entity: "minecraft:zombie_pigman",
+		value: 25L
+	}],
+	rewards: [{
+		uid: "a6ae034e",
+		type: "item",
+		auto: "enabled",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		},
+		random_bonus: 2
+	},
+	{
+		uid: "56aa04f6",
+		type: "xp_levels",
+		auto: "enabled",
+		xp_levels: 1
+	}]
+}

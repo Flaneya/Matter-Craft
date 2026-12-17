@@ -1,0 +1,41 @@
+{
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:glowstone"
+	},
+	x: 1.0d,
+	y: -4.0d,
+	description: "Нужен для &3ламп",
+	text: [
+		"Усиляет &3эфект&f зелий.",
+		"Работает зачарование &3удача&f.",
+		"Уровень освещение светокамня &615&f."
+	],
+	or_tasks: 1b,
+	tasks: [{
+		uid: "84260755",
+		type: "item",
+		items: [{
+			item: "minecraft:glowstone_dust"
+		}]
+	},
+	{
+		uid: "c74db8e2",
+		type: "item",
+		items: [{
+			item: "minecraft:glowstone"
+		}]
+	}],
+	rewards: [{
+		uid: "24e2d94f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:glowstone"
+		}
+	}]
+}

@@ -1,0 +1,45 @@
+{
+	x: 6.5d,
+	y: 0.5d,
+	shape: "diamond",
+	description: "Из руды в 2 пыли добывает",
+	text: [
+		"Сначала используеться зачар дробление а уже потом плавление."
+	],
+	dependencies: [
+		"4295dcdf"
+	],
+	tasks: [{
+		uid: "eb73ea16",
+		type: "item",
+		title: "Дробление",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 47s
+				}]
+			},
+			id: "minecraft:enchanted_book"
+		}]
+	}],
+	rewards: [{
+		uid: "20bc3450",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 47s
+				}]
+			},
+			id: "minecraft:enchanted_book"
+		}
+	}]
+}

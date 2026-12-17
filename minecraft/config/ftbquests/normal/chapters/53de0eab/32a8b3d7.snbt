@@ -1,0 +1,38 @@
+{
+	x: -1.5d,
+	y: 2.5d,
+	description: "Для работы нужны &3Пресса&7 которые находяться в метеорите",
+	text: [
+		"Работает с &3Воронками&f и &3МЕ&f системой.",
+		"&3Пресса&f должны быть только сверху."
+	],
+	dependencies: [
+		"f16a7b03",
+		"904a99b8",
+		"a940c39a",
+		"a71826d7",
+		"395787a0",
+		"4b970a10"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "447ffb02",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:inscriber"
+		}]
+	}],
+	rewards: [{
+		uid: "7bab560e",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:inscriber"
+		}
+	}]
+}

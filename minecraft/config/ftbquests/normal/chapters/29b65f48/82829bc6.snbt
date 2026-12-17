@@ -1,0 +1,30 @@
+{
+	x: -2.5d,
+	y: -5.5d,
+	description: "Взрываеться при контакте с блоком +Визульно бросает блоки",
+	dependencies: [
+		"c2fc2708"
+	],
+	tasks: [{
+		uid: "47d2a6ae",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_if_impact",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "c637b465",
+		type: "item",
+		item: {
+			id: "hbm:grenade_if_impact",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

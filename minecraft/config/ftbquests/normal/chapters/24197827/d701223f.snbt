@@ -1,0 +1,72 @@
+{
+	title: "&8Вольфрам",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "hbm:ore_tungsten"
+	},
+	x: 5.0d,
+	y: -2.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "0aba6079",
+		type: "item",
+		title: "Любая &8вольфрам&f руда",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ore_tungsten"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreTungsten"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreTungsten"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "685fe53f",
+		type: "item",
+		title: "Любой &8слиток&f вольфрама",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_tungsten"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotTungsten"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotTungsten"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "26f724c9",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_tungsten"
+		}
+	}]
+}

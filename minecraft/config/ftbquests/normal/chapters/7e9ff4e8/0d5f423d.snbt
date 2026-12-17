@@ -1,0 +1,23 @@
+{
+	x: -1.0d,
+	y: 3.0d,
+	description: "Небольшой взрыв, поджигает местность, +Фосфорные ожоги на 1 минуту",
+	tasks: [{
+		uid: "ee113772",
+		type: "item",
+		items: [{
+			item: "hbm:ammo_grenade_phosphorus"
+		}]
+	}],
+	rewards: [{
+		uid: "e091baa9",
+		type: "item",
+		item: {
+			id: "hbm:ammo_grenade_phosphorus",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

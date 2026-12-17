@@ -1,0 +1,43 @@
+{
+	x: 0.5d,
+	y: -3.0d,
+	description: "Запихнуть в &3измельчитель",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"8d544542"
+	],
+	tasks: [{
+		uid: "34e7b418",
+		type: "item",
+		items: [{
+			Damage: 273s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalexpansion:augment"
+		}]
+	}],
+	rewards: [{
+		uid: "b1d03e7d",
+		type: "item",
+		item: {
+			Damage: 163s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	},
+	{
+		uid: "d2514440",
+		type: "item",
+		item: {
+			Damage: 165s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 2
+	}]
+}

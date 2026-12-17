@@ -1,0 +1,18 @@
+{
+	x: 2.0d,
+	y: 1.0d,
+	tasks: [{
+		uid: "a3cbd6d1",
+		type: "item",
+		items: [{
+			item: "mattercraft:creatorbox"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "02b6a99c",
+		type: "item",
+		item: "minecraft:iron_ore"
+	}]
+}

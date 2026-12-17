@@ -1,0 +1,24 @@
+{
+	x: -4.0d,
+	y: -3.0d,
+	description: "На &f\"&3ПКМ&f\"&7 надаёт информацию про радиацию в игроке.",
+	tasks: [{
+		uid: "d5c6bee4",
+		type: "item",
+		items: [{
+			item: "hbm:geiger_counter"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "fac07bb1",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

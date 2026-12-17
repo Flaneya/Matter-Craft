@@ -1,0 +1,41 @@
+{
+	x: -1.0d,
+	y: 3.5d,
+	description: "Схемы для частей оружия",
+	dependencies: [
+		"26bc5c6a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "af45e311",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 1s,
+			tag: {
+				textureBlock: {
+					ForgeCaps: {
+						"customnpcs:itemscripteddata": {}
+					},
+					Count: 1b,
+					Damage: 0s,
+					id: "minecraft:planks"
+				}
+			},
+			id: "tconstruct:tooltables"
+		}],
+		consume_items: 0b
+	}],
+	rewards: [{
+		uid: "845aee7d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:pattern"
+		}
+	}]
+}

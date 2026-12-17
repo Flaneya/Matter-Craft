@@ -1,0 +1,43 @@
+{
+	x: 0.0d,
+	y: 1.5d,
+	description: "&3Кристал истиного кварца&f --> &3Заряженный кристал истиного кварца&f",
+	text: [
+		"Можно заряжать &3Деревяной рукояткой&f или другим источником энергии подключоной сверху."
+	],
+	dependencies: [
+		"f16a7b03"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "d84751e1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:charger"
+		}]
+	}],
+	rewards: [{
+		uid: "1e69cc3a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "0ae098b6",
+		type: "item",
+		item: {
+			Damage: 7s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:material"
+		}
+	}]
+}

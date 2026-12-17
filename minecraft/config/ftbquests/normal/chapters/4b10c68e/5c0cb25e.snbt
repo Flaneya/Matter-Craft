@@ -1,0 +1,23 @@
+{
+	x: -4.0d,
+	y: 2.0d,
+	description: "Коксовая печь",
+	text: [
+		"Создать кокс и серу"
+	],
+	dependencies: [
+		"61136aad"
+	],
+	tasks: [{
+		uid: "757e3fad",
+		type: "item",
+		items: [{
+			item: "hbm:furnace_combination"
+		}]
+	}],
+	rewards: [{
+		uid: "95f9d00d",
+		type: "item",
+		item: "hbm:ingot_copper"
+	}]
+}

@@ -1,0 +1,30 @@
+{
+	x: 3.75d,
+	y: 0.0d,
+	description: "Нужен для &3крафтов&7",
+	dependencies: [
+		"24d9914b"
+	],
+	hide: 1b,
+	size: 1.5d,
+	tasks: [{
+		uid: "332be94e",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:materials"
+		}]
+	}],
+	rewards: [{
+		uid: "87c01881",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:materials"
+		}
+	}]
+}

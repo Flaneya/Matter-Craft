@@ -1,0 +1,26 @@
+{
+	x: 1.5d,
+	y: 2.0d,
+	description: "Выставляет на показ один предмет.",
+	dependencies: [
+		"a940c39a"
+	],
+	tasks: [{
+		uid: "9c7673b6",
+		type: "item",
+		items: [{
+			item: "rewired:canopic_jar"
+		}]
+	}],
+	rewards: [{
+		uid: "9ac0e7d4",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 2
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	x: 0.0d,
+	y: 0.5d,
+	text: [
+		"Приветствую в зборку Matter Craft.",
+		"Если найдёте проблемы. ошибки и предложение пишите."
+	],
+	tasks: [{
+		uid: "6f22f1ae",
+		type: "checkmark",
+		title: "Вступление",
+		icon: "ftbquests:book"
+	}],
+	rewards: [{
+		uid: "6b12db4d",
+		type: "item",
+		item: "minecraft:stick"
+	}]
+}

@@ -1,0 +1,28 @@
+{
+	x: -7.0d,
+	y: -0.5d,
+	description: "Прочность: &624",
+	dependencies: [
+		"fefdb942"
+	],
+	tasks: [{
+		uid: "525e307c",
+		type: "item",
+		items: [{
+			item: "hbm:blades_aluminum"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "764e2bfc",
+		type: "item",
+		item: {
+			id: "hbm:blades_aluminum",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

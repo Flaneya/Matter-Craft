@@ -1,0 +1,23 @@
+{
+	x: 1.5d,
+	y: 1.0d,
+	description: "Самое чистое стекло в сборке",
+	hide: 1b,
+	tasks: [{
+		uid: "86958200",
+		type: "item",
+		items: [{
+			item: "tconstruct:clear_glass"
+		}]
+	}],
+	rewards: [{
+		uid: "412e50a5",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:clear_glass"
+		}
+	}]
+}

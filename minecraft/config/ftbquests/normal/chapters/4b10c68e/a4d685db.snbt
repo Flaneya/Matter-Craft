@@ -1,0 +1,32 @@
+{
+	x: -5.0d,
+	y: 0.5d,
+	description: "Прочность: &64 096",
+	dependencies: [
+		"9577f9ba"
+	],
+	tasks: [{
+		uid: "37d71fcf",
+		type: "item",
+		items: [{
+			id: "hbm:blades_schrabidium",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "e9c6b8d8",
+		type: "item",
+		item: {
+			id: "hbm:blades_schrabidium",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

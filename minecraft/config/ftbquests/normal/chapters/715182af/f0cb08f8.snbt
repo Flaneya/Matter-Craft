@@ -1,0 +1,80 @@
+{
+	title: "Термоэлектрический бойлер",
+	icon: {
+		Damage: 7s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "mekanism:basicblock2"
+	},
+	x: 1.0d,
+	y: 1.0d,
+	description: "Минимальна структура &63x4x3&f, вентилями вкачувать воду.",
+	text: [
+		"Обшивку ставить как каркас, стекло как стены,"
+	],
+	dependencies: [
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "750eac38",
+		type: "item",
+		items: [{
+			item: "mekanism:basicblock2 1 7"
+		}],
+		count: 24L
+	},
+	{
+		uid: "5446e992",
+		type: "item",
+		items: [{
+			item: "mekanism:basicblock 1 10"
+		}],
+		count: 9L
+	},
+	{
+		uid: "56a7f7ce",
+		type: "item",
+		items: [{
+			item: "mekanism:basicblock2 1 6"
+		}]
+	},
+	{
+		uid: "925973d2",
+		type: "item",
+		items: [{
+			item: "mekanism:basicblock2 1 5"
+		}]
+	},
+	{
+		uid: "06177ec6",
+		type: "item",
+		items: [{
+			item: "mekanism:basicblock2 1 8"
+		}]
+	}],
+	rewards: [{
+		uid: "b7df5547",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 10
+	},
+	{
+		uid: "0bdd3466",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 4
+	}]
+}

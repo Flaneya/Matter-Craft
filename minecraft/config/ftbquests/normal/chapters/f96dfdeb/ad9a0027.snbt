@@ -1,0 +1,32 @@
+{
+	x: -1.5d,
+	y: -2.0d,
+	description: "Запихнуть в &3магмовый тигель",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"0450ee78"
+	],
+	tasks: [{
+		uid: "d2d1f2c3",
+		type: "item",
+		items: [{
+			Damage: 352s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalexpansion:augment"
+		}]
+	}],
+	rewards: [{
+		uid: "672d6c61",
+		type: "item",
+		item: {
+			Damage: 162s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 2
+	}]
+}

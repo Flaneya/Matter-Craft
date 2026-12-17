@@ -1,0 +1,22 @@
+{
+	x: 0.5d,
+	y: 1.5d,
+	shape: "diamond",
+	tasks: [{
+		uid: "52a39fe9",
+		type: "item",
+		items: [{
+			item: "hbm:radx"
+		}]
+	}],
+	rewards: [{
+		uid: "f05d5d93",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:radx"
+		}
+	}]
+}

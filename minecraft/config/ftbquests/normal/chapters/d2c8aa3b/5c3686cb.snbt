@@ -1,0 +1,46 @@
+{
+	x: -0.5d,
+	y: -1.0d,
+	description: "Вмещает &525.6kRF&f.",
+	text: [
+		"Анулирует &3урон&f от падения."
+	],
+	dependencies: [
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "c6e7e6ad",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:freerunners"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "c9b1ec97",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		},
+		count: 3
+	},
+	{
+		uid: "36ce167f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		},
+		count: 2
+	}]
+}

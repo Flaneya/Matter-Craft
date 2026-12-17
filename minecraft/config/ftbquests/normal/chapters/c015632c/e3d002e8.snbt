@@ -1,0 +1,43 @@
+{
+	x: 0.0d,
+	y: 2.5d,
+	description: "Для механизмов без энергии.",
+	dependencies: [
+		"3566351a",
+		"a77ed13f"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "ad8b3c69",
+		type: "item",
+		items: [{
+			Damage: 64s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalexpansion:frame"
+		}]
+	}],
+	rewards: [{
+		uid: "ed56cbb5",
+		type: "item",
+		item: {
+			Damage: 129s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	},
+	{
+		uid: "adda4582",
+		type: "item",
+		item: {
+			Damage: 128s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

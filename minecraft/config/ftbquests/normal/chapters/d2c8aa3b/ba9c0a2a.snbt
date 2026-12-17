@@ -1,0 +1,33 @@
+{
+	x: -3.0d,
+	y: 2.0d,
+	description: "Нужен &3акваланг&f.",
+	dependencies: [
+		"754b7117",
+		"03e21122"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "22d1529c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:gasmask"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "0d848a0a",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

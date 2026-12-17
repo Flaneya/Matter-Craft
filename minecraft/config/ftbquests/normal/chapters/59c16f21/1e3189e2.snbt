@@ -1,0 +1,30 @@
+{
+	x: 3.5d,
+	y: -1.5d,
+	description: "Обязательный пол плавильни",
+	dependencies: [
+		"51faa69c"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "46eb6b94",
+		type: "item",
+		items: [{
+			Damage: 3s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:seared"
+		}]
+	}],
+	rewards: [{
+		uid: "cbedc191",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:materials"
+		}
+	}]
+}

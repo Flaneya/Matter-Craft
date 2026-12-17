@@ -1,0 +1,40 @@
+{
+	x: 1.0d,
+	y: 1.5d,
+	description: "Можно использовать для одной ячейки.",
+	dependencies: [
+		"696906ec"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "3fd0028e",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:chest"
+		}]
+	}],
+	rewards: [{
+		uid: "7c24dbc6",
+		type: "item",
+		item: {
+			Damage: 7s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:material"
+		}
+	},
+	{
+		uid: "85f654ce",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

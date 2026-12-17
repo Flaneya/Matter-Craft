@@ -1,0 +1,38 @@
+{
+	x: -3.0d,
+	y: -1.0d,
+	description: "Первая энергия в моде.",
+	text: [
+		"Хранит &564 kRF&f.",
+		"Производит &529.96 RF/t&f.",
+		"Макс. выход &5120 RF/t&f.",
+		"Если соприкасаеться с &3лавой&f вырабатывает пасивно &51.42 RF/t&f."
+	],
+	dependencies: [
+		"ef1a169e",
+		"a940c39a",
+		"0e57f410"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "4746acb6",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanismgenerators:generator"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "2776828f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

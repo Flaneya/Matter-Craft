@@ -1,0 +1,21 @@
+{
+	x: -2.0d,
+	y: 4.0d,
+	tasks: [{
+		uid: "9547c644",
+		type: "item",
+		items: [{
+			item: "hbm:bottle_rad"
+		}]
+	}],
+	rewards: [{
+		uid: "2d2e146d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:bottle_rad"
+		}
+	}]
+}

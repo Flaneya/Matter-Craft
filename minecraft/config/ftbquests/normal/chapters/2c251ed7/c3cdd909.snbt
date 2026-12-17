@@ -1,0 +1,58 @@
+{
+	title: "&6Золото",
+	icon: "minecraft:gold_ore",
+	x: 2.0d,
+	y: -4.0d,
+	description: "Y:&65&7-&629",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "2a1e672a",
+		type: "item",
+		title: "&6Золотой&f слиток",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotGold"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotGold"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "46d16d34",
+		type: "item",
+		title: "&6Золотая&f руда",
+		icon: "minecraft:gold_ore",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreGold"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreGold"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "9df7ba57",
+		type: "item",
+		title: "&6Золотой &fслиток",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

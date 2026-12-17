@@ -1,0 +1,28 @@
+{
+	title: "Рюкзак &3летучей мыши",
+	icon: "travelersbackpack:travelers_backpack 1 2",
+	x: 0.5d,
+	y: -3.0d,
+	description: "Даёт ефект &3ночного зрения",
+	hide: 1b,
+	tasks: [{
+		uid: "fa6fd203",
+		type: "kill",
+		title: "Убить x5 &3летучих мишей&f",
+		icon: "travelersbackpack:travelers_backpack 1 2",
+		entity: "minecraft:bat",
+		value: 250L
+	}],
+	rewards: [{
+		uid: "16ddcc0d",
+		type: "item",
+		title: "Рюкзак &3летучей мыши&f",
+		item: {
+			Damage: 2s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "travelersbackpack:travelers_backpack"
+		}
+	}]
+}

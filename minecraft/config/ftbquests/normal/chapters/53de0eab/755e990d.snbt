@@ -1,0 +1,42 @@
+{
+	x: 3.5d,
+	y: 3.0d,
+	description: "Нужен для создания &3шаблонов&f.",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"4b970a10",
+		"a71826d7"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "c528f24b",
+		type: "item",
+		items: [{
+			Damage: 340s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:part"
+		}]
+	}],
+	rewards: [{
+		uid: "230d7d8f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		}
+	},
+	{
+		uid: "937ecc56",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

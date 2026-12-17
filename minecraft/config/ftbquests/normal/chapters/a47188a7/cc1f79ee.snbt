@@ -1,0 +1,31 @@
+{
+	x: -3.0d,
+	y: -1.0d,
+	shape: "diamond",
+	dependencies: [
+		"0d220d9e"
+	],
+	tasks: [{
+		uid: "04ca4370",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:schrabidium_plate"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "c8eeea56",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_schrabidium"
+		},
+		count: 3
+	}]
+}

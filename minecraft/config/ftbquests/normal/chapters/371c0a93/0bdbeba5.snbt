@@ -1,0 +1,43 @@
+{
+	x: -2.0d,
+	y: 0.0d,
+	description: "Поэтапный &3авто-крафт&7 предметов",
+	text: [
+		"Режим &3Slow&f - медлено крафтит преметы.",
+		"Режим &3Fast&f - максимальна скорость крафта"
+	],
+	dependencies: [
+		"1eae2c87"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "2f19377a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:crafter2"
+		}]
+	}],
+	rewards: [{
+		uid: "84ed210a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	},
+	{
+		uid: "5435a770",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		}
+	}]
+}

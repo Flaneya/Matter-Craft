@@ -1,0 +1,54 @@
+{
+	title: "Рюкзак &3путешественника&f",
+	x: 0.0d,
+	y: 0.0d,
+	description: "Самый стандартый рюкзак",
+	dependencies: [
+		"c3cdd909",
+		"a940c39a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "f871a0be",
+		type: "item",
+		title: "Рюкзак &3путешественника&f",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "travelersbackpack:travelers_backpack"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "76b94b73",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:leather"
+		}
+	},
+	{
+		uid: "e9d63060",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:glass"
+		},
+		count: 2
+	},
+	{
+		uid: "1b6392bc",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

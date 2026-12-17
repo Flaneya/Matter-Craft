@@ -1,0 +1,29 @@
+{
+	x: 0.5d,
+	y: -4.0d,
+	dependencies: [
+		"c2fc2708"
+	],
+	tasks: [{
+		uid: "e7a48bd0",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_if_incendiary",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "61a5ee77",
+		type: "item",
+		item: {
+			id: "hbm:grenade_if_incendiary",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

@@ -1,0 +1,25 @@
+{
+	x: -1.5d,
+	y: -3.5d,
+	description: "Порыыбачь может что-то наклюёт, наложи чары помогут",
+	hide: 1b,
+	tasks: [{
+		uid: "61b16e62",
+		type: "item",
+		items: [{
+			item: "minecraft:fishing_rod"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "c25e8f58",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:string"
+		}
+	}]
+}

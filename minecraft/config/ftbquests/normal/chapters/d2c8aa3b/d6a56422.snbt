@@ -1,0 +1,32 @@
+{
+	x: 0.5d,
+	y: 3.0d,
+	description: "&3Рамка&f телепорта.",
+	dependencies: [
+		"c0448e89",
+		"05d3e8f8"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "d33d5305",
+		type: "item",
+		items: [{
+			Damage: 7s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:basicblock"
+		}]
+	}],
+	rewards: [{
+		uid: "03e5ff0c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 2
+	}]
+}

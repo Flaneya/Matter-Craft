@@ -1,0 +1,16 @@
+filename = 'dynviewdist-1.12-1.3.jar'
+name = 'Dynamic View[Forge]'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12', '1.12.1', '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'ad8bc77d154402926f34065732b6532f1af4a935'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 2898681
+project-id = 366140

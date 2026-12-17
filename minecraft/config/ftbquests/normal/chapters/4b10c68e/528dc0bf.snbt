@@ -1,0 +1,30 @@
+{
+	title: "Наковальня &d8&f Уровня",
+	x: -1.0d,
+	y: 2.0d,
+	description: "8 Уровень - Всё тоже самое",
+	dependencies: [
+		"8fc57090"
+	],
+	tasks: [{
+		uid: "c85d8229",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:anvil_osmiridium"
+		}]
+	}],
+	rewards: [{
+		uid: "c30d4757",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_osmiridium"
+		},
+		count: 3
+	}]
+}

@@ -1,0 +1,22 @@
+{
+	x: 0.0d,
+	y: 2.0d,
+	shape: "diamond",
+	tasks: [{
+		uid: "2d6d36bf",
+		type: "item",
+		items: [{
+			item: "hbm:five_htp"
+		}]
+	}],
+	rewards: [{
+		uid: "40da9e28",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:five_htp"
+		}
+	}]
+}

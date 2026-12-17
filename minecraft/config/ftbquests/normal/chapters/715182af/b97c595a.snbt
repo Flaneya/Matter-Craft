@@ -1,0 +1,73 @@
+{
+	title: "Тепловой испаритель",
+	icon: {
+		Damage: 14s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "mekanism:basicblock"
+	},
+	x: -2.0d,
+	y: 1.0d,
+	description: "Структура &24x4x4&f &3контроллер&f ставить не по ребру структуры.",
+	text: [
+		"К &3вентилю&f тоже относиться.",
+		"Структура должна быть пустая и без крыши но со стенами и полом.",
+		"Можна подключить &3x4 Продвинутую солнечную панель&f по верхним ребрам структуры.",
+		"Вмещает слева &61 024 000Mb&f а справа &610 000Mb&f.",
+		"&3Вода&f --> &2Рассол&f.",
+		"&2Рассол&f --> &6Жидкий литий&f.",
+		"Можна увеличивать в &3высоту&f структуру."
+	],
+	dependencies: [
+		"754b7117"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "e03c13c5",
+		type: "item",
+		items: [{
+			item: "mekanism:basicblock 1 14"
+		}]
+	},
+	{
+		uid: "9b0748d1",
+		type: "item",
+		items: [{
+			item: "mekanism:basicblock 1 15"
+		}],
+		count: 2L
+	},
+	{
+		uid: "59e0e3b1",
+		type: "item",
+		items: [{
+			item: "mekanism:basicblock2"
+		}],
+		count: 49L
+	}],
+	rewards: [{
+		uid: "b4d4ece5",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 17
+	},
+	{
+		uid: "a5bf5375",
+		type: "item",
+		item: {
+			Damage: 5s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 4
+	}]
+}

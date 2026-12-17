@@ -1,0 +1,21 @@
+{
+	x: -1.5d,
+	y: 5.5d,
+	tasks: [{
+		uid: "e89802be",
+		type: "item",
+		items: [{
+			item: "hbm:radaway_flush"
+		}]
+	}],
+	rewards: [{
+		uid: "2053f315",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:radaway_flush"
+		}
+	}]
+}

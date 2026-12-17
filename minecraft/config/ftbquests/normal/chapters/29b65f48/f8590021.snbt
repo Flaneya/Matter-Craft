@@ -1,0 +1,23 @@
+{
+	x: 1.0d,
+	y: -1.0d,
+	shape: "diamond",
+	description: "Раскидывает шрапнель",
+	tasks: [{
+		uid: "42d135ba",
+		type: "item",
+		items: [{
+			item: "hbm:mine_shrap"
+		}]
+	}],
+	rewards: [{
+		uid: "c260066f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:mine_shrap"
+		}
+	}]
+}

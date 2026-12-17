@@ -1,0 +1,30 @@
+{
+	x: 0.0d,
+	y: 4.5d,
+	description: "Использует &3топливо&f для выроботки &5AE&f.",
+	dependencies: [
+		"58772768"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "58aca6f3",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:vibration_chamber"
+		}]
+	}],
+	rewards: [{
+		uid: "59b30946",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 3
+	}]
+}

@@ -1,0 +1,66 @@
+{
+	title: "&3Осмий",
+	icon: "mekanism:oreblock",
+	x: -4.0d,
+	y: 1.5d,
+	shape: "diamond",
+	description: "Y:&68&7-&640",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "3b411d75",
+		type: "item",
+		title: "Любой &3осмиевый &fслиток",
+		icon: "mekanism:ingot 1 1",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotOsmium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotOsmium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "d82dd0f5",
+		type: "item",
+		title: "Любая &3осмиевая &fруда",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:oreblock"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreOsmium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreOsmium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "3959e0ee",
+		type: "item",
+		title: "&3Осмиевый &fслиток",
+		item: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

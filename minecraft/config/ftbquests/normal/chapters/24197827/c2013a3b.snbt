@@ -1,0 +1,55 @@
+{
+	title: "&aВертеций",
+	icon: "hbm:ore_verticium",
+	x: 4.0d,
+	y: -0.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "5f2115ec",
+		type: "item",
+		title: "Долларовый зелёный материал",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreVerticium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreVerticium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "74f799b2",
+		type: "item",
+		title: "&aВертециевый&f слиток",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotVerticium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotVerticium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "059100d5",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_verticium"
+		}
+	}]
+}

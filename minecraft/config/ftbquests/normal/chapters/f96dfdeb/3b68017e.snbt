@@ -1,0 +1,43 @@
+{
+	x: -2.5d,
+	y: -3.0d,
+	description: "Запихнуть в &3редстоуновая печь",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"0450ee78"
+	],
+	tasks: [{
+		uid: "9d22dad6",
+		type: "item",
+		items: [{
+			Damage: 256s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalexpansion:augment"
+		}]
+	}],
+	rewards: [{
+		uid: "968dfea9",
+		type: "item",
+		item: {
+			Damage: 128s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 2
+	},
+	{
+		uid: "1050cf79",
+		type: "item",
+		item: {
+			Damage: 130s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

@@ -1,0 +1,33 @@
+{
+	x: -3.0d,
+	y: 4.0d,
+	description: "Использует &540RF/t&f",
+	text: [
+		"Максимально использует &5400RF/t&f",
+		"Для сохранения крафта нужна &3Формула создания&f."
+	],
+	dependencies: [
+		"754b7117"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "2cda68a5",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock3 1 5"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "319ab7c4",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		},
+		count: 2
+	}]
+}

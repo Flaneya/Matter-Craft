@@ -1,0 +1,58 @@
+{
+	title: "&4Редстоун",
+	icon: "minecraft:redstone_ore",
+	x: 3.5d,
+	y: -2.5d,
+	description: "Y:&61&7-&616",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "f41bb199",
+		type: "item",
+		title: "&4Редстоун",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "dustRedstone"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any dustRedstone"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "265e55d7",
+		type: "item",
+		title: "Руда &4редстоуна&f",
+		icon: "minecraft:redstone_ore",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreRedstone"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreRedstone"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "004b9331",
+		type: "item",
+		title: "&4Редстоун",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		}
+	}]
+}

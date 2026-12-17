@@ -1,0 +1,30 @@
+{
+	x: 2.0d,
+	y: -2.0d,
+	description: "Маленький взрыв, бывает бёт молния",
+	dependencies: [
+		"42641a60"
+	],
+	tasks: [{
+		uid: "998c4268",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_electric",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "bea1c45d",
+		type: "item",
+		item: {
+			id: "hbm:grenade_electric",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

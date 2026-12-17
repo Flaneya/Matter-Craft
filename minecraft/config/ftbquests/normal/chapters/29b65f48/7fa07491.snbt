@@ -1,0 +1,23 @@
+{
+	x: 6.5d,
+	y: -5.0d,
+	description: "Создаёт плазму в форме круга",
+	tasks: [{
+		uid: "b9b95a9c",
+		type: "item",
+		items: [{
+			item: "hbm:grenade_plasma"
+		}]
+	}],
+	rewards: [{
+		uid: "2cc2afa3",
+		type: "item",
+		item: {
+			id: "hbm:grenade_plasma",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	x: -4.0d,
+	y: 4.0d,
+	tasks: [{
+		uid: "8303b70e",
+		type: "item",
+		items: [{
+			item: "hbm:gas_mask_filter"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "aaa8b3bb",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

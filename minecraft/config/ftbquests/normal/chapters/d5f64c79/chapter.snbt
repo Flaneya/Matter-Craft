@@ -1,0 +1,13 @@
+{
+	title: "Финал",
+	icon: {
+		Damage: 32000s,
+		tag: {
+			Accessible: 1b
+		},
+		id: "thermalexpansion:satchel"
+	},
+	always_invisible: 0b,
+	group: 0,
+	default_quest_shape: "rsquare"
+}

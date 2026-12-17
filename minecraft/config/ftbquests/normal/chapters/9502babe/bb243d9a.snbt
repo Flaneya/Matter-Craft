@@ -1,0 +1,29 @@
+{
+	title: "Omniwand",
+	icon: {
+		tag: {},
+		id: "omniwand:wand"
+	},
+	x: 1.0d,
+	y: 2.0d,
+	text: [
+		"Собирать по 1 инструменту в меню крафтов",
+		"Правым кликом можно выбрать инструмент что в посохе",
+		"Shift + левый клик (или просто левый клик) по воздуху вернёт посох"
+	],
+	dependencies: [
+		"c544e37f"
+	],
+	tasks: [{
+		uid: "421709a1",
+		type: "checkmark"
+	}],
+	rewards: [{
+		uid: "230e5904",
+		type: "item",
+		item: {
+			tag: {},
+			id: "omniwand:wand"
+		}
+	}]
+}

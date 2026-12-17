@@ -1,0 +1,19 @@
+{
+	x: -3.5d,
+	y: -3.5d,
+	description: "Используют как палки",
+	tasks: [{
+		uid: "5e05f0e5",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:bamboo"
+		}],
+		count: 64L
+	}],
+	rewards: [{
+		uid: "9bddb235",
+		type: "item",
+		item: "biomesoplenty:bamboo",
+		count: 64
+	}]
+}

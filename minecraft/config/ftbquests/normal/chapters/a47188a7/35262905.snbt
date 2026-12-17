@@ -1,0 +1,34 @@
+{
+	x: -4.0d,
+	y: -2.0d,
+	shape: "diamond",
+	dependencies: [
+		"60764b88"
+	],
+	tasks: [{
+		uid: "3f42c03b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				charge: 100000000L
+			},
+			id: "hbm:fau_helmet"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "ed1f9222",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_desh"
+		},
+		count: 2
+	}]
+}

@@ -1,0 +1,28 @@
+{
+	icon: "hbm:ore_malachite",
+	x: 0.0d,
+	y: -0.5d,
+	text: [
+		"Малахит можна переделать в медь"
+	],
+	or_tasks: 1b,
+	tasks: [{
+		uid: "3777696e",
+		type: "item",
+		items: [{
+			item: "hbm:ore_malachite"
+		}]
+	},
+	{
+		uid: "31eb6e07",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:gem 1 5"
+		}]
+	}],
+	rewards: [{
+		uid: "9648aeb4",
+		type: "item",
+		item: "hbm:ingot_copper"
+	}]
+}

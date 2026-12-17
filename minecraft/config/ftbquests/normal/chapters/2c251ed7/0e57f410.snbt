@@ -1,0 +1,27 @@
+{
+	x: 2.0d,
+	y: -2.5d,
+	description: "Переплавляет предметы и блоки",
+	text: [
+		"Можно &3улучшить&f",
+		"Принимает вёдра лавы"
+	],
+	size: 1.5d,
+	tasks: [{
+		uid: "d10783bc",
+		type: "item",
+		items: [{
+			item: "minecraft:furnace"
+		}]
+	}],
+	rewards: [{
+		uid: "bd022a74",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:furnace"
+		}
+	}]
+}

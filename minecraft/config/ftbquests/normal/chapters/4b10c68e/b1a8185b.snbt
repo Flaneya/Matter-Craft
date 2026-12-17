@@ -1,0 +1,24 @@
+{
+	x: -0.5d,
+	y: 7.0d,
+	dependencies: [
+		"70df330f"
+	],
+	tasks: [{
+		uid: "75fb43bd",
+		type: "item",
+		items: [{
+			item: "hbm:machine_fluidtank"
+		}]
+	}],
+	rewards: [{
+		uid: "4b13bd2f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:machine_fluidtank"
+		}
+	}]
+}

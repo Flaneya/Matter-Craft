@@ -1,0 +1,22 @@
+{
+	x: -2.0d,
+	y: 3.0d,
+	text: [
+		"Нужен для создание разнообразных плат"
+	],
+	dependencies: [
+		"61136aad"
+	],
+	tasks: [{
+		uid: "3828b19c",
+		type: "item",
+		items: [{
+			item: "hbm:machine_soldering_station"
+		}]
+	}],
+	rewards: [{
+		uid: "9424db36",
+		type: "item",
+		item: "hbm:ingot_copper"
+	}]
+}

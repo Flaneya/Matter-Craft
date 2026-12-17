@@ -1,0 +1,44 @@
+{
+	x: 0.5d,
+	y: 2.5d,
+	description: "Нужен для создания &3Обсидиановый&f и &3Светокаменый&f слитки.",
+	dependencies: [
+		"754b7117",
+		"7778e3cd"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "83a54177",
+		type: "item",
+		items: [{
+			Damage: 1s,
+			tag: {
+				mekData: {}
+			},
+			id: "mekanism:machineblock"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "c7ae8562",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		},
+		count: 2
+	},
+	{
+		uid: "1463dc34",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

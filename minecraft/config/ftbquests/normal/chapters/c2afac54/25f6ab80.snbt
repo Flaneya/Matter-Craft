@@ -1,0 +1,35 @@
+{
+	x: 5.0d,
+	y: 4.0d,
+	description: "&3Хранит&7 твои личные вещи",
+	text: [
+		"Можно &3усилить&f набором обновлений."
+	],
+	dependencies: [
+		"a77ed13f"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "ad397bd4",
+		type: "item",
+		items: [{
+			tag: {
+				Facing: 3b,
+				Level: 0b
+			},
+			id: "thermalexpansion:strongbox"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "da66bff8",
+		type: "item",
+		item: {
+			Damage: 129s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

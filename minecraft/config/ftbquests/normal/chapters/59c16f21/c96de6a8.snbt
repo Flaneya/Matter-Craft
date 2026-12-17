@@ -1,0 +1,30 @@
+{
+	x: 4.5d,
+	y: 1.5d,
+	description: "Для отлики предметов",
+	dependencies: [
+		"51faa69c"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "2c530666",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:casting"
+		}]
+	}],
+	rewards: [{
+		uid: "fdc76977",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:materials"
+		},
+		count: 2
+	}]
+}

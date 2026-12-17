@@ -1,0 +1,29 @@
+{
+	x: -4.5d,
+	y: -5.5d,
+	dependencies: [
+		"bc28f3e2"
+	],
+	tasks: [{
+		uid: "e4a51c82",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:meteorite_sword_bred"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "93b42d86",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:nugget_polonium"
+		}
+	}]
+}

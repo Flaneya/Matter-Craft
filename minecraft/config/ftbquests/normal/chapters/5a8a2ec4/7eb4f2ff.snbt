@@ -1,0 +1,21 @@
+{
+	x: 0.0d,
+	y: 5.5d,
+	tasks: [{
+		uid: "0297760e",
+		type: "item",
+		items: [{
+			item: "hbm:can_luna"
+		}]
+	}],
+	rewards: [{
+		uid: "3f51b101",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:can_luna"
+		}
+	}]
+}

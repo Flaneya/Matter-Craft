@@ -1,0 +1,38 @@
+{
+	x: 4.5d,
+	y: 3.0d,
+	description: "Использует &580 RF/t&f",
+	text: [
+		"Максимально использует &5800 RF/t&f.",
+		"&6Любая руда&f + &5Кислород&f --> &2Глыба&f.",
+		"&6Гравий&f + &5Кислород&f --> &2Кремень&f."
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"5936eaee"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "4e47e9ab",
+		type: "item",
+		items: [{
+			Damage: 9s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:machineblock"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "9ef2bed5",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		},
+		count: 2
+	}]
+}

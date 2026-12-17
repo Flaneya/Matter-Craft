@@ -1,0 +1,29 @@
+{
+	x: -2.0d,
+	y: -4.0d,
+	description: "Даёт &3скорость III&f",
+	dependencies: [
+		"99cd859f"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "d1e30c6a",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:speedplus_module"
+		}]
+	}],
+	rewards: [{
+		uid: "a55177a2",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

@@ -1,0 +1,38 @@
+{
+	x: -4.5d,
+	y: -2.0d,
+	description: "Используются для передачи &3энергии&7",
+	text: [
+		"Ёмкость &e128 kRF/t&7"
+	],
+	dependencies: [
+		"5ad7b0ab"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "313d85ea",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				tier: 3
+			},
+			id: "mekanism:transmitter"
+		}]
+	}],
+	rewards: [{
+		uid: "f60e5ad7",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				tier: 3
+			},
+			id: "mekanism:transmitter"
+		}
+	}]
+}

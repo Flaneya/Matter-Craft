@@ -1,0 +1,25 @@
+{
+	x: -4.0d,
+	y: -2.5d,
+	description: "Можна брать &3жидкости",
+	text: [
+		"В будущем будут более ёмкие хранилища"
+	],
+	tasks: [{
+		uid: "65e5282c",
+		type: "item",
+		items: [{
+			item: "minecraft:bucket"
+		}]
+	}],
+	rewards: [{
+		uid: "0cb2f053",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

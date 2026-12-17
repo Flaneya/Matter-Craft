@@ -1,0 +1,37 @@
+{
+	x: -1.5d,
+	y: 0.5d,
+	description: "&3Конвертирует&7 однотипные предметы",
+	dependencies: [
+		"325ee34f",
+		"a940c39a",
+		"c3cdd909",
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "bfa45e55",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				Inventory: {}
+			},
+			id: "thermalfoundation:tome_lexicon"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6aedcb94",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:golden_apple"
+		}
+	}]
+}

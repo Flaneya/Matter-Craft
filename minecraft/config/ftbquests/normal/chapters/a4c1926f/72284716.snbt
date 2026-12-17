@@ -1,0 +1,22 @@
+{
+	x: 3.0d,
+	y: -1.5d,
+	description: "Нужно убить &3ифрита (Всполох)",
+	tasks: [{
+		uid: "1f83b850",
+		type: "item",
+		items: [{
+			item: "minecraft:blaze_rod"
+		}]
+	}],
+	rewards: [{
+		uid: "b4bf132f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:blaze_rod"
+		}
+	}]
+}

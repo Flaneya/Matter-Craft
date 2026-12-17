@@ -1,0 +1,32 @@
+{
+	x: 4.5d,
+	y: 2.0d,
+	description: "Вырабатывает примерно: &520RF/t&f",
+	dependencies: [
+		"ed20a1c1"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "e59eba4a",
+		type: "item",
+		items: [{
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanismgenerators:generator"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "1cbd3fee",
+		type: "item",
+		item: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanismgenerators:generator"
+		}
+	}]
+}

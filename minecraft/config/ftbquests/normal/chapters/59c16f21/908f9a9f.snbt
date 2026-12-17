@@ -1,0 +1,30 @@
+{
+	x: 5.5d,
+	y: -1.0d,
+	description: "Хранит лаву, нужен для расплавления руд",
+	dependencies: [
+		"51faa69c"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "abc7c6ae",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:seared_tank"
+		}]
+	}],
+	rewards: [{
+		uid: "cef02925",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:materials"
+		},
+		count: 2
+	}]
+}

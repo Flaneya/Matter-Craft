@@ -1,0 +1,38 @@
+{
+	x: 4.5d,
+	y: 1.0d,
+	description: "Хранит &516 MRF",
+	text: [
+		"У 1.78 больше хранит энергию."
+	],
+	dependencies: [
+		"7a006f51"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "f6df37dd",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 3s,
+			tag: {
+				Energy: 16000000
+			},
+			id: "thermalexpansion:capacitor"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "cc523ca6",
+		type: "item",
+		item: {
+			Damage: 165s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

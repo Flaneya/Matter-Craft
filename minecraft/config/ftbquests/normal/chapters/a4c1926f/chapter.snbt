@@ -1,0 +1,12 @@
+{
+	title: "Нижний мир или Незер",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:netherrack"
+	},
+	always_invisible: 0b,
+	group: 740630231,
+	default_quest_shape: "rsquare"
+}

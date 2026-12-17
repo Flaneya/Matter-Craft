@@ -1,0 +1,30 @@
+{
+	x: 5.0d,
+	y: -3.0d,
+	description: "Зажигает пол",
+	dependencies: [
+		"322d6f8d"
+	],
+	tasks: [{
+		uid: "af05cd3e",
+		type: "item",
+		items: [{
+			id: "hbm:grenade_fire",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "94b864f5",
+		type: "item",
+		item: {
+			id: "hbm:grenade_fire",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

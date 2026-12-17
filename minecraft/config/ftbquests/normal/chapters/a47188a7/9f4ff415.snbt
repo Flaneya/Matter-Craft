@@ -1,0 +1,30 @@
+{
+	x: 6.5d,
+	y: -2.0d,
+	dependencies: [
+		"cac1c149"
+	],
+	tasks: [{
+		uid: "c84903cc",
+		type: "item",
+		items: [{
+			id: "hbm:paa_helmet",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6a28768c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:billet_gh336"
+		}
+	}]
+}

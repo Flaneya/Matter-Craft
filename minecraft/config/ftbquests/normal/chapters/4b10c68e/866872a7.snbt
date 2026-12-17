@@ -1,0 +1,39 @@
+{
+	x: 1.5d,
+	y: 2.0d,
+	description: "Тот самый счётчик гейгер но в виде блока.",
+	dependencies: [
+		"825c9ef6"
+	],
+	tasks: [{
+		uid: "842ed7e9",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:radsensor"
+		}]
+	}],
+	rewards: [{
+		uid: "e79efe0c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_cerium"
+		},
+		count: 2
+	},
+	{
+		uid: "304c478d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:plate_lead"
+		}
+	}]
+}

@@ -1,0 +1,33 @@
+{
+	x: 5.5d,
+	y: 0.0d,
+	description: "Используется как &3стена&7 плавильни",
+	text: [
+		"Не может быть размещён как дно плавильни.",
+		"Даёт обзор на жидкости в плавильне."
+	],
+	dependencies: [
+		"51faa69c"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "862b749b",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:seared_glass"
+		}]
+	}],
+	rewards: [{
+		uid: "0ff8d962",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:materials"
+		}
+	}]
+}

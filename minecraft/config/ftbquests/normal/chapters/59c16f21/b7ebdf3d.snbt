@@ -1,0 +1,31 @@
+{
+	x: 0.5d,
+	y: 1.5d,
+	description: "Хранит только &b1&7 тип схем",
+	dependencies: [
+		"26bc5c6a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "178ba1bc",
+		type: "item",
+		items: [{
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:tooltables"
+		}]
+	}],
+	rewards: [{
+		uid: "0c86954a",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:planks"
+		},
+		count: 3
+	}]
+}

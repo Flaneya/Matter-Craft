@@ -1,0 +1,29 @@
+{
+	x: -4.0d,
+	y: -4.5d,
+	dependencies: [
+		"e01a6adf"
+	],
+	tasks: [{
+		uid: "3d866bb2",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:meteorite_sword_irradiated"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "31c0f84c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_steel"
+		}
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	x: 5.0d,
+	y: -0.5d,
+	shape: "rsquare",
+	description: "Усиливает &3чародейский стол&f",
+	tasks: [{
+		uid: "c7b0a4fd",
+		type: "item",
+		items: [{
+			item: "minecraft:bookshelf"
+		}]
+	}],
+	rewards: [{
+		uid: "52d55b28",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:bookshelf"
+		}
+	}]
+}

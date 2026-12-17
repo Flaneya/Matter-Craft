@@ -1,0 +1,32 @@
+{
+	x: 5.5d,
+	y: -2.5d,
+	description: "&3Ускоряет&7 любой механизм этого мода.",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"c3cdd909",
+		"bc7adb52"
+	],
+	tasks: [{
+		uid: "0fb5fcc0",
+		type: "item",
+		items: [{
+			Damage: 128s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalexpansion:augment"
+		}]
+	}],
+	rewards: [{
+		uid: "1596a79d",
+		type: "item",
+		item: {
+			Damage: 128s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalexpansion:augment"
+		}
+	}]
+}

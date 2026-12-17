@@ -1,0 +1,67 @@
+{
+	title: "&9Кобальт",
+	icon: "hbm:ore_cobalt",
+	x: 3.0d,
+	y: -1.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "e13921d5",
+		type: "item",
+		title: "Любая &9кобальтовая&f руда",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ore_cobalt"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreCobalt"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreCobalt"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "5548ccbd",
+		type: "item",
+		title: "Любой &9кобальтовый&f слиток",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_cobalt"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotCobalt"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotCobalt"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "b35dc4cf",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_cobalt"
+		}
+	}]
+}

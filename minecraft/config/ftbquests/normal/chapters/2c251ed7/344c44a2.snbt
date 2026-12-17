@@ -1,0 +1,20 @@
+{
+	x: 6.0d,
+	y: -2.5d,
+	text: [
+		"Синхронизируеться с такимже сундуком края у которого тот же цвет сверху",
+		"Три полоски можно красить"
+	],
+	tasks: [{
+		uid: "b252bd49",
+		type: "item",
+		items: [{
+			item: "enderstorage:ender_storage"
+		}]
+	}],
+	rewards: [{
+		uid: "4cdf59a2",
+		type: "item",
+		item: "minecraft:blaze_rod"
+	}]
+}

@@ -1,0 +1,27 @@
+{
+	x: 2.0d,
+	y: -1.5d,
+	description: "Нужен для &3дробилки&f или &3зарядника&f.",
+	text: [
+		"Чтоб использовать предмет нажмите ПКМ.",
+		"Для одной руды нажать 8 раз."
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "ac1b5f51",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:crank"
+		}]
+	}],
+	rewards: [{
+		uid: "dc82f178",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:crank"
+		}
+	}]
+}

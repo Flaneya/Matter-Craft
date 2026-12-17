@@ -1,0 +1,64 @@
+{
+	x: -0.5d,
+	y: 2.5d,
+	description: "Вмещает &6516 000&f газов.",
+	dependencies: [
+		"d3778f16"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "d4d543e6",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				tier: 3
+			},
+			id: "mekanism:gastank"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "618b6cc5",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:redstone"
+		}
+	},
+	{
+		uid: "9b0ce9eb",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		}
+	},
+	{
+		uid: "d51bdcb0",
+		type: "item",
+		item: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	},
+	{
+		uid: "f16983d0",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

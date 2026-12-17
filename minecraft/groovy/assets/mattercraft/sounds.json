@@ -1,0 +1,50 @@
+{
+  "pigstep": {
+    "sounds": [
+      {
+        "name": "mattercraft:pigstep",
+        "stream": true
+      }
+    ]
+  },
+  "otherside": {
+    "sounds": [
+      {
+        "name": "mattercraft:otherside",
+        "stream": true
+      }
+    ]
+  },
+  "relic": {
+    "sounds": [
+      {
+        "name": "mattercraft:relic",
+        "stream": true
+      }
+    ]
+  },
+  "creator": {
+    "sounds": [
+      {
+        "name": "mattercraft:creator",
+        "stream": true
+      }
+    ]
+  },
+  "creatorbox": {
+    "sounds": [
+      {
+        "name": "mattercraft:creatorbox",
+        "stream": true
+      }
+    ]
+  },
+  "precipice": {
+    "sounds": [
+      {
+        "name": "mattercraft:precipice",
+        "stream": true
+      }
+    ]
+  }
+}

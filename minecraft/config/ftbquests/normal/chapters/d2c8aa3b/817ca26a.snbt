@@ -1,0 +1,28 @@
+{
+	x: -2.0d,
+	y: 4.0d,
+	description: "Твой &3личный&f сундук никто не сможет посмотреть твой хлам.",
+	dependencies: [
+		"754b7117"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "45c52b28",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock 1 13"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "d0562cb2",
+		type: "item",
+		item: {
+			Damage: 4s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

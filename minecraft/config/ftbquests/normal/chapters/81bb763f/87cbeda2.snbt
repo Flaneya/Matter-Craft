@@ -1,0 +1,37 @@
+{
+	title: "Рюкзак &3свинозомби&f",
+	x: 1.0d,
+	y: 1.5d,
+	description: "Даёт ефект &3огнестойкость",
+	dependencies: [
+		"aac785f1"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "97be1533",
+		type: "kill",
+		title: "Убить x200 &3свинозомби&f",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 51s,
+			tag: {},
+			id: "travelersbackpack:travelers_backpack"
+		},
+		entity: "minecraft:zombie_pigman",
+		value: 200L
+	}],
+	rewards: [{
+		uid: "583c3a82",
+		type: "item",
+		title: "Рюкзак &3свинозомби&f",
+		item: {
+			Damage: 51s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "travelersbackpack:travelers_backpack"
+		}
+	}]
+}

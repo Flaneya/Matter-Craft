@@ -1,0 +1,33 @@
+{
+	x: 6.0d,
+	y: 3.0d,
+	description: "Использует &3шаблоны&f для крафта.",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"f16a7b03",
+		"a940c39a",
+		"5fa2b906",
+		"4b970a10"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "532b4e14",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:molecular_assembler"
+		}]
+	}],
+	rewards: [{
+		uid: "69e093da",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:molecular_assembler"
+		}
+	}]
+}

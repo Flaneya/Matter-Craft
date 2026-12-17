@@ -1,0 +1,23 @@
+{
+	x: -2.5d,
+	y: 2.5d,
+	description: "Находиться в &3Метеорите&f.",
+	tasks: [{
+		uid: "c7478580",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 15"
+		}]
+	}],
+	rewards: [{
+		uid: "8f3b8981",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 3
+	}]
+}

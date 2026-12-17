@@ -1,0 +1,72 @@
+{
+	title: "&7Бериллий",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "hbm:ore_beryllium"
+	},
+	x: 3.0d,
+	y: -2.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "1606600b",
+		type: "item",
+		title: "Любая &7бериллиум&f руда",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ore_beryllium"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreBeryllium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreBeryllium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "b4a81e97",
+		type: "item",
+		title: "Любой слиток &7бериллиума",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_beryllium"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotBeryllium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotBeryllium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "50b736a9",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_beryllium"
+		}
+	}]
+}

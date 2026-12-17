@@ -1,0 +1,42 @@
+{
+	x: 0.5d,
+	y: 0.5d,
+	description: "Через пиролитический преобразователь делать.",
+	tasks: [{
+		uid: "ad1c6b48",
+		type: "item",
+		title: "Любой &3коксовый&f уголь",
+		icon: {
+			Damage: 802s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "fuelCoke"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any fuelCoke"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "09e9eb01",
+		type: "item",
+		item: {
+			Damage: 802s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

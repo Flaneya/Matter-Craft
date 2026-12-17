@@ -1,0 +1,27 @@
+{
+	x: 12.0d,
+	y: -1.0d,
+	description: "Отсылка на &3Half-Life",
+	text: [
+		"Я должен тебе пиво."
+	],
+	tasks: [{
+		uid: "8b2bd9d5",
+		type: "item",
+		items: [{
+			item: "hbm:security_plate"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "7f967a00",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_polymer"
+		}
+	}]
+}

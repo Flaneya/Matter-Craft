@@ -1,0 +1,29 @@
+{
+	x: -2.0d,
+	y: -2.0d,
+	dependencies: [
+		"c3a7f8b0"
+	],
+	tasks: [{
+		uid: "abf3c47f",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:gun_vortex"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "aa8e21a4",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:crystal_trixite"
+		}
+	}]
+}

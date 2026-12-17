@@ -1,0 +1,30 @@
+{
+	x: -1.5d,
+	y: -5.0d,
+	description: "Даёт &3спешку III&f",
+	dependencies: [
+		"99cd859f"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "51b9bf5c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:hasteplus_module"
+		}]
+	}],
+	rewards: [{
+		uid: "30e259f9",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		},
+		count: 2
+	}]
+}

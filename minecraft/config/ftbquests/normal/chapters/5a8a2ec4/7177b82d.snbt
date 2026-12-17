@@ -1,0 +1,21 @@
+{
+	x: 2.5d,
+	y: 2.0d,
+	tasks: [{
+		uid: "df0ff5f9",
+		type: "item",
+		items: [{
+			item: "hbm:bio_wafer"
+		}]
+	}],
+	rewards: [{
+		uid: "9adfd7ca",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:bio_wafer"
+		}
+	}]
+}

@@ -1,0 +1,50 @@
+{
+	title: "Убийство &3визер-скелета",
+	icon: {
+		Damage: 1s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:skull"
+	},
+	x: 1.5d,
+	y: -0.5d,
+	shape: "diamond",
+	description: "Берёт из статистики персонажа",
+	can_repeat: 1b,
+	hide: 1b,
+	tasks: [{
+		uid: "232792d8",
+		type: "kill",
+		title: "Убийство &625 &3визер скелетов.",
+		icon: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:skull"
+		},
+		entity: "minecraft:wither_skeleton",
+		value: 25L
+	}],
+	rewards: [{
+		uid: "f80754fd",
+		type: "item",
+		auto: "enabled",
+		item: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:skull"
+		},
+		count: 3,
+		random_bonus: 7
+	},
+	{
+		uid: "e0a47f37",
+		type: "xp_levels",
+		auto: "enabled",
+		xp_levels: 1
+	}]
+}

@@ -1,0 +1,21 @@
+{
+	x: -9.0d,
+	y: 1.5d,
+	tasks: [{
+		uid: "f3932819",
+		type: "item",
+		items: [{
+			item: "hbm:coin_ufo"
+		}]
+	}],
+	rewards: [{
+		uid: "c9287c85",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:coin_ufo"
+		}
+	}]
+}

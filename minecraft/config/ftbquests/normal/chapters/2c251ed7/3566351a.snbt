@@ -1,0 +1,46 @@
+{
+	title: "Стекло",
+	icon: "minecraft:glass",
+	x: -2.5d,
+	y: -5.0d,
+	shape: "diamond",
+	description: "Многофункционален",
+	text: [
+		"Можно назад в песок вернуть"
+	],
+	tasks: [{
+		uid: "c7eb1cff",
+		type: "item",
+		title: "Любое &3стекло&f",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:glass"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "blockGlass"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any blockGlass"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "9965324b",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:glass"
+		}
+	}]
+}

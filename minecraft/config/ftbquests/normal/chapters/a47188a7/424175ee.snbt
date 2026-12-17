@@ -1,0 +1,40 @@
+{
+	x: -0.5d,
+	y: -4.0d,
+	dependencies: [
+		"57eed1d8"
+	],
+	tasks: [{
+		uid: "7a408f43",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {},
+			id: "hbm:jetpack_break"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "04244f3b",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_steel"
+		}
+	},
+	{
+		uid: "eb6c5c1e",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_aluminium"
+		}
+	}]
+}

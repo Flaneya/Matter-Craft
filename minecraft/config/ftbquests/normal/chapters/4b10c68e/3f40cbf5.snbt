@@ -1,0 +1,24 @@
+{
+	x: -3.5d,
+	y: 7.0d,
+	dependencies: [
+		"70df330f"
+	],
+	tasks: [{
+		uid: "098160fb",
+		type: "item",
+		items: [{
+			item: "hbm:machine_rtg_grey"
+		}]
+	}],
+	rewards: [{
+		uid: "3f658f9d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:machine_rtg_grey"
+		}
+	}]
+}

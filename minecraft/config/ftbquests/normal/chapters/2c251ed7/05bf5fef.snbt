@@ -1,0 +1,30 @@
+{
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:cobblestone"
+	},
+	x: 2.0d,
+	y: -1.0d,
+	description: "Основной ресурс.",
+	hide: 1b,
+	tasks: [{
+		uid: "fb88eb8d",
+		type: "item",
+		items: [{
+			item: "minecraft:cobblestone"
+		}],
+		consume_items: 0b
+	}],
+	rewards: [{
+		uid: "a5749f99",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:cobblestone"
+		}
+	}]
+}

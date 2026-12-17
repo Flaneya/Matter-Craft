@@ -1,0 +1,22 @@
+{
+	x: -1.5d,
+	y: -3.5d,
+	tasks: [{
+		uid: "2f062056",
+		type: "item",
+		items: [{
+			item: "hbm:grenade_if_generic"
+		}]
+	}],
+	rewards: [{
+		uid: "2552c0d2",
+		type: "item",
+		item: {
+			id: "hbm:grenade_if_generic",
+			Count: 1b,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			}
+		}
+	}]
+}

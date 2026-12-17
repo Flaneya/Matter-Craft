@@ -1,0 +1,72 @@
+{
+	title: "Колтан",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "hbm:ore_coltan"
+	},
+	x: 5.0d,
+	y: -1.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "ba1da21b",
+		type: "item",
+		title: "Любая руда колтана",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ore_coltan"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreColtan"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreColtan"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "40387415",
+		type: "item",
+		title: "Любой порошок калтана",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:powder_coltan_ore"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "dustColtan"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any dustColtan"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "4499757f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:powder_coltan_ore"
+		}
+	}]
+}

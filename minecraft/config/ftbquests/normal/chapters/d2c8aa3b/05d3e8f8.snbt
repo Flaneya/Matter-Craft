@@ -1,0 +1,42 @@
+{
+	icon: {
+		Damage: 3s,
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "mekanism:ingot"
+	},
+	x: 0.5d,
+	y: 2.0d,
+	description: "&3Осмиевый компресор&f --> &5Светокаменая пыль&f + &5Осмий&f.",
+	tasks: [{
+		uid: "f00002cb",
+		type: "item",
+		title: "Любой &3светокаменный слиток&f",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotRefinedGlowstone"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotRefinedGlowstone"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "7700705e",
+		type: "item",
+		item: {
+			Damage: 3s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "mekanism:ingot"
+		}
+	}]
+}

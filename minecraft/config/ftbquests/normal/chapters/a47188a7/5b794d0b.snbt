@@ -1,0 +1,20 @@
+{
+	x: 0.0d,
+	y: -1.0d,
+	shape: "diamond",
+	dependencies: [
+		"4515939e"
+	],
+	tasks: [{
+		uid: "abbae59c",
+		type: "item",
+		items: [{
+			tag: {
+				charge: 2500000L
+			},
+			id: "hbm:ajr_plate"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

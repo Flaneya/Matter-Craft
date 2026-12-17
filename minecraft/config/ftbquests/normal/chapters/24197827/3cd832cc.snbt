@@ -1,0 +1,68 @@
+{
+	title: "&8Торий",
+	icon: "hbm:ore_thorium",
+	x: -3.5d,
+	y: 1.0d,
+	shape: "diamond",
+	or_tasks: 1b,
+	tasks: [{
+		uid: "b00db63c",
+		type: "item",
+		title: "Любая &8торий&f руда",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ore_thorium"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreThorium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreThorium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "d911405f",
+		type: "item",
+		title: "Любой слиток &8тория",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_th232"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotThorium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotThorium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "76a08f30",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_th232"
+		}
+	}]
+}

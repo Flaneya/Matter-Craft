@@ -1,0 +1,36 @@
+{
+	x: -0.5d,
+	y: -3.5d,
+	description: "Настраевамый электрический &3маяк&f",
+	text: [
+		"Принимает в себя &67&f модулей с разными эфектами.",
+		"Скрафтите &3шприцы&f и бейте тех мобов которые нужны по крафту."
+	],
+	dependencies: [
+		"325ee34f",
+		"a940c39a",
+		"c3cdd909",
+		"caab4687"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "40afebe2",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:environmental_controller"
+		}]
+	}],
+	rewards: [{
+		uid: "8243209c",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:environmental_controller"
+		}
+	}]
+}

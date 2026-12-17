@@ -1,0 +1,36 @@
+{
+	x: -1.5d,
+	y: 0.0d,
+	description: "Раний полёт в сборке",
+	hide: 1b,
+	tasks: [{
+		uid: "4f8095e7",
+		type: "item",
+		title: "Желейная рогатка",
+		items: [{
+			item: "tconstruct:slimesling"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "e5d350f4",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:slime_ball"
+		},
+		count: 2
+	},
+	{
+		uid: "cdbdaa45",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:string"
+		}
+	}]
+}

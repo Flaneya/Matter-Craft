@@ -1,0 +1,42 @@
+{
+	x: 1.5d,
+	y: 2.5d,
+	description: "&3Lv&f3 предметов мода",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"a77ed13f",
+		"16663254",
+		"28f9d643"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "19ad5196",
+		type: "item",
+		title: "Любой &3ламиумовый слиток&f",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotLumium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotLumium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "a1fa32c6",
+		type: "item",
+		item: {
+			Damage: 166s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

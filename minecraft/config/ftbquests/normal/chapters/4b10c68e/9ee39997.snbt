@@ -1,0 +1,32 @@
+{
+	x: 0.5d,
+	y: 3.0d,
+	tasks: [{
+		uid: "29266026",
+		type: "item",
+		items: [{
+			item: "hbm:machine_armor_table"
+		}]
+	}],
+	rewards: [{
+		uid: "c35b5258",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_steel"
+		},
+		count: 4
+	},
+	{
+		uid: "78ac9d3e",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_tungsten"
+		}
+	}]
+}

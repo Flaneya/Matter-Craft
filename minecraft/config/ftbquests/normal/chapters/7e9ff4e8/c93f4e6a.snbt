@@ -1,0 +1,30 @@
+{
+	x: -3.0d,
+	y: -4.5d,
+	description: "В термоядерном реакторе на любой плазме положить в слот розмножителя",
+	dependencies: [
+		"6e055d25"
+	],
+	tasks: [{
+		uid: "864cb60c",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:meteorite_sword_fused"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "cbf6fead",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_steel"
+		}
+	}]
+}

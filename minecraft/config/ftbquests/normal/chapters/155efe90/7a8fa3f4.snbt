@@ -1,0 +1,17 @@
+{
+	x: -1.5d,
+	y: 0.0d,
+	tasks: [{
+		uid: "65974d95",
+		type: "item",
+		items: [{
+			item: "chisel:futura 1 2"
+		}]
+	}],
+	rewards: [{
+		uid: "900441e3",
+		type: "item",
+		item: "chisel:futura 1 2",
+		count: 8
+	}]
+}

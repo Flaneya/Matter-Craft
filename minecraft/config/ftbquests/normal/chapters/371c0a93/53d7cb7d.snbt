@@ -1,0 +1,29 @@
+{
+	x: -0.5d,
+	y: -2.0d,
+	description: "Даёт &3удачу&f",
+	dependencies: [
+		"99cd859f"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "dc567154",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:luck_module"
+		}]
+	}],
+	rewards: [{
+		uid: "691ed355",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:gold_ingot"
+		}
+	}]
+}

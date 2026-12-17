@@ -1,0 +1,16 @@
+filename = 'NE-1.12.2-Forge-1.1.1.jar'
+name = 'NoExpensive'
+side = 'both'
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '707b9fd00c9582c0b4cd556bba247f55dac6b684'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 2974483
+project-id = 387108

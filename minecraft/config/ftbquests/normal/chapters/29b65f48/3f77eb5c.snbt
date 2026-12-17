@@ -1,0 +1,23 @@
+{
+	x: 0.5d,
+	y: -0.5d,
+	shape: "diamond",
+	description: "Неломает блоки",
+	tasks: [{
+		uid: "c8577f94",
+		type: "item",
+		items: [{
+			item: "hbm:mine_ap"
+		}]
+	}],
+	rewards: [{
+		uid: "01ccf0a4",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:mine_ap"
+		}
+	}]
+}

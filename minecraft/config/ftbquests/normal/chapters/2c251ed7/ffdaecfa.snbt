@@ -1,0 +1,18 @@
+{
+	x: 1.0d,
+	y: 0.0d,
+	tasks: [{
+		uid: "2cd5eab4",
+		type: "item",
+		items: [{
+			item: "mattercraft:pigstep"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "1aedb2d0",
+		type: "item",
+		item: "minecraft:iron_ore"
+	}]
+}

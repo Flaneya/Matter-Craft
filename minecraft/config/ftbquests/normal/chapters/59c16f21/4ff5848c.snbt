@@ -1,0 +1,30 @@
+{
+	x: 1.0d,
+	y: 3.5d,
+	description: "Для создании &3инструментов&7 и &3оружии&7",
+	dependencies: [
+		"26bc5c6a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "33662655",
+		type: "item",
+		items: [{
+			Damage: 3s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:tooltables"
+		}]
+	}],
+	rewards: [{
+		uid: "386bd435",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "tconstruct:pattern"
+		}
+	}]
+}

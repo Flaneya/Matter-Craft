@@ -1,0 +1,29 @@
+{
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "rftools:dimensional_shard_ore"
+	},
+	x: 0.0d,
+	y: 1.0d,
+	description: "Нужен для крафта &3механизмов&f",
+	hide: 1b,
+	tasks: [{
+		uid: "46b350a4",
+		type: "item",
+		items: [{
+			item: "rftools:dimensional_shard"
+		}]
+	}],
+	rewards: [{
+		uid: "2fee13ec",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:dimensional_shard"
+		}
+	}]
+}

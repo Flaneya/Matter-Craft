@@ -1,0 +1,55 @@
+{
+	title: "&cРеиит",
+	icon: "hbm:ore_reiium",
+	x: 2.0d,
+	y: -0.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "65221cb9",
+		type: "item",
+		title: "&cРеиит",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreReiium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreReiium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "0f2a3433",
+		type: "item",
+		title: "&cРеиевый&f слиток",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotReiium"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotReiium"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "a4d64357",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_reiium"
+		}
+	}]
+}

@@ -1,0 +1,55 @@
+{
+	title: "Бура",
+	icon: "hbm:ore_depth_borax",
+	x: 4.0d,
+	y: 0.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "36d646cf",
+		type: "item",
+		title: "Глубинная руда бура",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreBorax"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreBorax"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "8f403f3e",
+		type: "item",
+		title: "Порошок бура",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "dustBorax"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any dustBorax"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "deaff613",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:powder_borax"
+		}
+	}]
+}

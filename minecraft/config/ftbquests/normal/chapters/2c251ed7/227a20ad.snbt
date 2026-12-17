@@ -1,0 +1,62 @@
+{
+	title: "&aИзумруд",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:emerald_ore"
+	},
+	x: 3.0d,
+	y: -1.5d,
+	description: "Y:&65&7-&632",
+	tasks: [{
+		uid: "f4cac104",
+		type: "item",
+		title: "&aИзумруд",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "gemEmerald"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any gemEmerald"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "74fe0552",
+		type: "item",
+		title: "Руда &aизумруда",
+		icon: "minecraft:emerald_ore",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreEmerald"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreEmerald"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "e140548a",
+		type: "item",
+		title: "&aИзумруд",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:emerald"
+		}
+	}]
+}

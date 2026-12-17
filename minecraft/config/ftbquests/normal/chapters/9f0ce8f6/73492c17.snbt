@@ -1,0 +1,33 @@
+{
+	x: 1.0d,
+	y: 1.0d,
+	description: "Быстре &3высекателя",
+	text: [
+		"Больше вмещает модификаторов.",
+		"Подлежит &3полной&f автоматизации."
+	],
+	dependencies: [
+		"32a8b3d7"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "192fc0b0",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ae2stuff:inscriber"
+		}]
+	}],
+	rewards: [{
+		uid: "adcc8c10",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "ae2stuff:inscriber"
+		}
+	}]
+}

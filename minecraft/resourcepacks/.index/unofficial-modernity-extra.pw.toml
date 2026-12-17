@@ -1,0 +1,18 @@
+filename = 'ModernityExtra-v1.1.2.zip'
+name = 'Modernity Extra (Unofficial)'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'ModernityExtra v1.1.2'
+
+[download]
+hash = '5aa03ea6159eba6b67e1463d415aa3eb97e31766'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8086445
+project-id = 1157219

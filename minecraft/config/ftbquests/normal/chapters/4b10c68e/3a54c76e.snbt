@@ -1,0 +1,21 @@
+{
+	x: -6.0d,
+	y: -4.0d,
+	tasks: [{
+		uid: "8271f65d",
+		type: "item",
+		items: [{
+			item: "hbm:red_cable"
+		}]
+	}],
+	rewards: [{
+		uid: "6092bce4",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:red_cable"
+		}
+	}]
+}

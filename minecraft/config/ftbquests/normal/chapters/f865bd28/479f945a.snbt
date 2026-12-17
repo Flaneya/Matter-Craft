@@ -1,0 +1,42 @@
+{
+	title: "Убийство &3визеров",
+	x: 0.5d,
+	y: 0.0d,
+	shape: "diamond",
+	description: "Берёт из статистики персонажа",
+	dependencies: [
+		"156692a1"
+	],
+	tasks: [{
+		uid: "18de7107",
+		type: "kill",
+		title: "Убить &65 &3визеров",
+		icon: {
+			Damage: 1s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:skull"
+		},
+		entity: "minecraft:wither",
+		value: 5L
+	}],
+	rewards: [{
+		uid: "678848e7",
+		type: "item",
+		auto: "enabled",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:nether_star"
+		},
+		random_bonus: 2
+	},
+	{
+		uid: "b5c1134d",
+		type: "xp_levels",
+		auto: "enabled",
+		xp_levels: 1
+	}]
+}

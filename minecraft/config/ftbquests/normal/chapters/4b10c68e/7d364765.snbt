@@ -1,0 +1,20 @@
+{
+	x: 1.5d,
+	y: 3.0d,
+	description: "Ест неплохо энергии",
+	text: [
+		"Автокрафтер как и есть положить сверху а снизу результат"
+	],
+	tasks: [{
+		uid: "b1242c0b",
+		type: "item",
+		items: [{
+			item: "hbm:machine_autocrafter"
+		}]
+	}],
+	rewards: [{
+		uid: "62c2125a",
+		type: "item",
+		item: "hbm:ingot_steel"
+	}]
+}

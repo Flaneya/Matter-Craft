@@ -1,0 +1,35 @@
+{
+	x: 1.5d,
+	y: 1.0d,
+	description: "Хранит &51 MRF",
+	text: [
+		"Хранит энергию."
+	],
+	dependencies: [
+		"f6bf2daa",
+		"5e74dfd5"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "e02c850e",
+		type: "item",
+		items: [{
+			tag: {
+				Energy: 1000000
+			},
+			id: "thermalexpansion:capacitor"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "282ab60f",
+		type: "item",
+		item: {
+			Damage: 131s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		}
+	}]
+}

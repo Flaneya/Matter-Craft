@@ -1,0 +1,17 @@
+{
+	x: -3.5d,
+	y: -1.5d,
+	description: "Используют как палки",
+	tasks: [{
+		uid: "7f869b74",
+		type: "item",
+		items: [{
+			item: "biomesoplenty:plant_1 1 5"
+		}]
+	}],
+	rewards: [{
+		uid: "8a15fa6c",
+		type: "item",
+		item: "biomesoplenty:plant_1 1 5"
+	}]
+}

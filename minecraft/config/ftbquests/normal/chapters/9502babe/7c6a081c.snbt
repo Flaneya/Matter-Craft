@@ -1,0 +1,33 @@
+{
+	x: -1.5d,
+	y: 1.0d,
+	text: [
+		"В разных биомах разная температура",
+		"Воду восполнять можна бутыльками, позже механически",
+		"Есть система времени года для растений нужна теплица."
+	],
+	dependencies: [
+		"c544e37f"
+	],
+	tasks: [{
+		uid: "3530d14c",
+		type: "checkmark",
+		title: "Система жажды и температура",
+		icon: {
+			tag: {
+				Potion: "minecraft:water"
+			},
+			id: "minecraft:potion"
+		}
+	}],
+	rewards: [{
+		uid: "985d226d",
+		type: "item",
+		item: {
+			tag: {
+				Potion: "minecraft:water"
+			},
+			id: "minecraft:potion"
+		}
+	}]
+}

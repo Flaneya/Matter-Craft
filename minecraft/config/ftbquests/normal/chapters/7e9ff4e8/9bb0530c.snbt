@@ -1,0 +1,29 @@
+{
+	x: -3.0d,
+	y: -6.5d,
+	dependencies: [
+		"cd895c9c"
+	],
+	tasks: [{
+		uid: "e525d2ec",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:meteorite_sword_seared"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "54e9e5b2",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:blade_meteorite"
+		}
+	}]
+}

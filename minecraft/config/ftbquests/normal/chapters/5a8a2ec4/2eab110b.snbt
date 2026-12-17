@@ -1,0 +1,21 @@
+{
+	x: -3.0d,
+	y: 0.5d,
+	tasks: [{
+		uid: "8b2a9b1d",
+		type: "item",
+		items: [{
+			item: "hbm:med_bag"
+		}]
+	}],
+	rewards: [{
+		uid: "fc8ebc8e",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:med_bag"
+		}
+	}]
+}

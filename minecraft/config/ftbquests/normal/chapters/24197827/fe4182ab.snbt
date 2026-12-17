@@ -1,0 +1,33 @@
+{
+	title: "&bТриксит",
+	icon: "hbm:ore_tikite",
+	x: 5.0d,
+	y: 1.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "9782a611",
+		type: "item",
+		title: "&bТриксит",
+		items: [{
+			item: "hbm:ore_tikite"
+		}]
+	},
+	{
+		uid: "d1f11667",
+		type: "item",
+		title: "Кристаллизованный &bтриксит",
+		items: [{
+			item: "hbm:crystal_trixite"
+		}]
+	}],
+	rewards: [{
+		uid: "a7612a8f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:crystal_trixite"
+		}
+	}]
+}

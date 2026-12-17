@@ -1,0 +1,46 @@
+{
+	x: 6.5d,
+	y: 1.5d,
+	shape: "diamond",
+	description: "Увеличивает количество получаемого опыта",
+	text: [
+		"Максимум имеет &63&f уровень.",
+		"Несовместимо с Шёлковым касанием."
+	],
+	dependencies: [
+		"4295dcdf"
+	],
+	tasks: [{
+		uid: "4da946f8",
+		type: "item",
+		title: "Озарение",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 44s
+				}]
+			},
+			id: "minecraft:enchanted_book"
+		}]
+	}],
+	rewards: [{
+		uid: "2dca1178",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			tag: {
+				StoredEnchantments: [{
+					lvl: 1s,
+					id: 44s
+				}]
+			},
+			id: "minecraft:enchanted_book"
+		}
+	}]
+}

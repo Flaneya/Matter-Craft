@@ -1,0 +1,39 @@
+{
+	version: 9,
+	title: "На крайняк",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:apple"
+	},
+	default_reward_team: 0b,
+	default_consume_items: 0b,
+	default_autoclaim_rewards: "disabled",
+	default_quest_shape: "circle",
+	default_quest_disable_jei: 0b,
+	emergency_items: [{
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "minecraft:potato"
+	},
+	{
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		tag: {
+			Potion: "minecraft:water"
+		},
+		id: "minecraft:potion"
+	}],
+	emergency_items_cooldown: "2m",
+	drop_loot_crates: 0b,
+	loot_crate_no_drop: {
+		passive: 4000,
+		monster: 600,
+		boss: 0
+	},
+	disable_gui: 0b,
+	grid_scale: 0.5d
+}

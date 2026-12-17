@@ -1,0 +1,32 @@
+{
+	x: 7.0d,
+	y: 3.0d,
+	description: "Использует &3шаблоны&f для &3автоматизации&f крафтов.",
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"f16a7b03",
+		"a940c39a",
+		"4b970a10"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "8f9edeb4",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:interface"
+		}]
+	}],
+	rewards: [{
+		uid: "90159fc1",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "appliedenergistics2:interface"
+		}
+	}]
+}

@@ -1,0 +1,38 @@
+{
+	x: 7.5d,
+	y: 1.0d,
+	description: "Использует &5140 RF/t&f",
+	text: [
+		"Использует &51.4 kRF/t&f."
+	],
+	dependencies: [
+		"90a10b6b"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "fb1caf89",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 7s,
+			tag: {
+				recipeType: 4
+			},
+			id: "mekanism:machineblock"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "488f286f",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:diamond"
+		},
+		count: 2
+	}]
+}

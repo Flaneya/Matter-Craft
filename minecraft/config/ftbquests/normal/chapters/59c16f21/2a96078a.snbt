@@ -1,0 +1,26 @@
+{
+	x: 2.0d,
+	y: -2.0d,
+	description: "Собирает над собой предметы",
+	text: [
+		"Медленее железной воронки."
+	],
+	tasks: [{
+		uid: "f31d5002",
+		type: "item",
+		items: [{
+			item: "tconstruct:wooden_hopper"
+		}]
+	}],
+	rewards: [{
+		uid: "cc1278a4",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:planks"
+		},
+		count: 3
+	}]
+}

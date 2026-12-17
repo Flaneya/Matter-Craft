@@ -1,0 +1,33 @@
+{
+	x: -1.0d,
+	y: 3.0d,
+	description: "Нужен для &3автоматизации&7 жидкости",
+	dependencies: [
+		"325ee34f",
+		"a940c39a",
+		"c3cdd909",
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "30b13fa1",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "rftools:liquid_monitor"
+		}]
+	}],
+	rewards: [{
+		uid: "f9291066",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		},
+		count: 3
+	}]
+}

@@ -1,0 +1,30 @@
+{
+	title: "Наковальня &61916169&f Уровня",
+	x: -2.0d,
+	y: 2.0d,
+	description: "Разблокированы рецепты DNT-усиленных глубинных кирпичей. Доступно создание Мрачных крыльев.",
+	dependencies: [
+		"61136aad"
+	],
+	tasks: [{
+		uid: "3cf2a410",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:anvil_murky"
+		}]
+	}],
+	rewards: [{
+		uid: "e70cd722",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:undefined"
+		},
+		count: 2
+	}]
+}

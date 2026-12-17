@@ -1,0 +1,16 @@
+filename = 'stacktochests-1.12.2.jar'
+name = 'Stack To Chests'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = '9786fe53fcf9d01dd375318c50a66061fe0d151d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7149399
+project-id = 1372280

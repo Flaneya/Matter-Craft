@@ -1,0 +1,16 @@
+filename = 'Backups-1.12.2-1.5.7.jar'
+name = 'Backups'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.12.2' ]
+x-prismlauncher-release-type = 'release'
+
+[download]
+hash = 'e926737ecdb0eae2373298ee520a890925f102cc'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 3404201
+project-id = 293610

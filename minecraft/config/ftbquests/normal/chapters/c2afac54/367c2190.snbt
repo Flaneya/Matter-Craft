@@ -1,0 +1,51 @@
+{
+	x: 3.0d,
+	y: 3.0d,
+	description: "Работает на всяком жидком &3горючеве",
+	dependencies: [
+		"d114e36c",
+		"a77ed13f",
+		"a940c39a",
+		"4f9e33b9"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "038d4334",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			Damage: 2s,
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Facing: 1b,
+				Level: 0b
+			},
+			id: "thermalexpansion:dynamo"
+		}]
+	}],
+	rewards: [{
+		uid: "84e56441",
+		type: "item",
+		item: {
+			Damage: 129s,
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "thermalfoundation:material"
+		},
+		count: 2
+	},
+	{
+		uid: "6fbf7d1d",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "minecraft:iron_ingot"
+		}
+	}]
+}

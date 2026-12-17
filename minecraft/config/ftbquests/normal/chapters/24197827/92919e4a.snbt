@@ -1,0 +1,72 @@
+{
+	title: "Асбест",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "hbm:ore_asbestos"
+	},
+	x: 0.0d,
+	y: -2.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "b4c52fa2",
+		type: "item",
+		title: "Любая асбестовая руда",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ore_asbestos"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreAsbestos"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreAsbestos"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "29fec02a",
+		type: "item",
+		title: "Любой асбест",
+		icon: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_asbestos"
+		},
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "ingotAsbestos"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any ingotAsbestos"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "39152e94",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:ingot_asbestos"
+		}
+	}]
+}

@@ -1,0 +1,62 @@
+{
+	title: "&lФлюорит",
+	icon: {
+		ForgeCaps: {
+			"customnpcs:itemscripteddata": {}
+		},
+		id: "hbm:ore_fluorite"
+	},
+	x: 1.0d,
+	y: -2.5d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "cedf4f47",
+		type: "item",
+		title: "&lФлюоритовая&f руда",
+		icon: "hbm:ore_fluorite",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "oreFluorite"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any oreFluorite"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	},
+	{
+		uid: "faaa1b09",
+		type: "item",
+		title: "&lФлюорит",
+		icon: "hbm:fluorite",
+		items: [{
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "dustFluorite"
+				}
+			},
+			tag: {
+				display: {
+					Name: "Any dustFluorite"
+				}
+			},
+			id: "itemfilters:filter"
+		}]
+	}],
+	rewards: [{
+		uid: "17d85cef",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:fluorite"
+		}
+	}]
+}

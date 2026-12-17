@@ -1,0 +1,28 @@
+{
+	x: 3.0d,
+	y: 2.0d,
+	dependencies: [
+		"7d7bd585",
+		"f0d1e082"
+	],
+	tasks: [{
+		uid: "84534c9d",
+		type: "item",
+		items: [{
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:dfc_emitter"
+		}]
+	}],
+	rewards: [{
+		uid: "ae3c56dd",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:dfc_emitter"
+		}
+	}]
+}

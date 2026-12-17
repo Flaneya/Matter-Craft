@@ -1,0 +1,26 @@
+{
+	x: -6.5d,
+	y: 5.5d,
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"70df330f"
+	],
+	tasks: [{
+		uid: "b49a1f09",
+		type: "item",
+		items: [{
+			item: "hbm:transition_seal"
+		}]
+	}],
+	rewards: [{
+		uid: "e7a64909",
+		type: "item",
+		item: {
+			ForgeCaps: {
+				"customnpcs:itemscripteddata": {}
+			},
+			id: "hbm:block_steel"
+		},
+		count: 8
+	}]
+}
